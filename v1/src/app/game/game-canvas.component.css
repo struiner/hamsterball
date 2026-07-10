@@ -1,0 +1,56 @@
+:host {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.game-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #06070b;
+}
+
+.game-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 20px;
+  color: #f9dcb4;
+  background: rgba(10, 15, 24, 0.94);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.back {
+  appearance: none;
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 8px;
+  padding: 8px 14px;
+  background: #285c85;
+  color: #fff8df;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.back:hover,
+.back:focus-visible {
+  outline: 2px solid #ffd67e;
+  outline-offset: 2px;
+}
+
+.atlas-status {
+  color: #94d8ff;
+  min-width: 112px;
+  text-align: right;
+}
+
+.game-canvas {
+  flex: 1;
+  width: 100%;
+  min-height: calc(100vh - 58px);
+  display: block;
+  background: #0f1420;
+}

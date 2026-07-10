@@ -1,0 +1,43 @@
+:host {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.menu-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 30px;
+  background:
+    linear-gradient(rgba(8, 12, 18, 0.45), rgba(8, 12, 18, 0.92)),
+    repeating-linear-gradient(90deg, #1e2a36 0 68px, #223140 68px 136px);
+}
+
+.menu-panel {
+  width: min(900px, 100%);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.42);
+}
+
+.logo-canvas {
+  width: 100%;
+  height: 280px;
+  display: block;
+  border-radius: 8px;
+  background: #101722;
+}
+
+.button-stack {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  justify-items: center;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.status {
+  margin: 18px 0 0;
+  color: #9dd6ff;
+  font-size: 0.95rem;
+  font-weight: 700;
+}

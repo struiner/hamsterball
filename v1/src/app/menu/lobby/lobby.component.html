@@ -1,0 +1,37 @@
+<section class="flow-shell">
+  <app-sprite-panel class="flow-panel">
+    <div class="panel-header">
+      <h1>{{ title }}</h1>
+      <button type="button" class="text-button" (click)="close()">Menu</button>
+    </div>
+
+    <p class="status">Connection: {{ status$ | async }}</p>
+
+    <ng-container *ngIf="mode === 'host'; else joinMode">
+      <app-sprite-button spriteId="button.accent.blue.join" (pressed)="createOffer()">Create Offer</app-sprite-button>
+      <label>
+        Local Signal
+        <textarea readonly [ngModel]="localSignal"></textarea>
+      </label>
+      <label>
+        Remote Answer
+        <textarea [(ngModel)]="remoteSignal"></textarea>
+      </label>
+      <app-sprite-button spriteId="button.control.confirm" (pressed)="acceptAnswer()">Accept Answer</app-sprite-button>
+    </ng-container>
+
+    <ng-template #joinMode>
+      <label>
+        Remote Offer
+        <textarea [(ngModel)]="remoteSignal"></textarea>
+      </label>
+      <app-sprite-button spriteId="button.accent.pink.ready" (pressed)="joinOffer()">Join Offer</app-sprite-button>
+      <label>
+        Local Answer
+        <textarea readonly [ngModel]="localSignal"></textarea>
+      </label>
+    </ng-template>
+
+    <p *ngIf="error" class="error">{{ error }}</p>
+  </app-sprite-panel>
+</section>

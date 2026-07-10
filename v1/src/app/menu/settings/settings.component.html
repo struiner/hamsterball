@@ -1,0 +1,27 @@
+<section class="flow-shell">
+  <app-sprite-panel class="flow-panel">
+    <div class="panel-header">
+      <h1>Settings</h1>
+      <button type="button" class="text-button" (click)="save(); back.emit()">Menu</button>
+    </div>
+
+    <label>
+      Volume
+      <input type="range" min="0" max="1" step="0.05" [(ngModel)]="settings.masterVolume" (change)="save()">
+    </label>
+
+    <label class="row">
+      <input type="checkbox" [(ngModel)]="settings.fullscreen" (change)="save()">
+      Fullscreen preference
+    </label>
+
+    <label>
+      Minimap Scale
+      <select [(ngModel)]="settings.minimapScale" (change)="save()">
+        <option [ngValue]="0.85">Compact</option>
+        <option [ngValue]="1">Standard</option>
+        <option [ngValue]="1.15">Large</option>
+      </select>
+    </label>
+  </app-sprite-panel>
+</section>

@@ -1,0 +1,8 @@
+<section class="game-shell">
+  <div class="game-toolbar">
+    <button type="button" class="back" (click)="backToMenu()">Menu</button>
+    <span>{{ statusText }}</span>
+    <span class="atlas-status">Sprites: {{ atlasStatus }}</span>
+  </div>
+  <canvas #gameCanvas class="game-canvas"></canvas>
+</section>

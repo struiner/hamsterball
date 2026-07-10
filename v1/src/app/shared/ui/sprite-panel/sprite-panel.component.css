@@ -1,0 +1,23 @@
+:host {
+  display: block;
+}
+
+.sprite-panel {
+  position: relative;
+  min-height: 120px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.panel-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.panel-content {
+  position: relative;
+  z-index: 1;
+  padding: 24px;
+}
