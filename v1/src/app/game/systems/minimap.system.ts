@@ -11,8 +11,8 @@ export interface Camera {
 
 export function cameraForPlayer(player: PlayerState, viewportWidth: number, viewportHeight: number, state: GameState): Camera {
   return {
-    x: clamp(player.x - viewportWidth / 2, 0, state.arena.width - viewportWidth),
-    y: clamp(player.y - viewportHeight / 2, 0, state.arena.height - viewportHeight),
+    x: clamp(player.x - viewportWidth / 2, 0, state.map.width - viewportWidth),
+    y: clamp(player.y - viewportHeight / 2, 0, state.map.height - viewportHeight),
     w: viewportWidth,
     h: viewportHeight
   };

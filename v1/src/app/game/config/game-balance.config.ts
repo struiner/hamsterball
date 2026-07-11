@@ -1,0 +1,1 @@
+export const GAME_BALANCE={playerSpeed:235,slowMultiplier:.56,jamSlowMs:700,mineArmingMs:700,splatRadius:54,splatLifetimeMs:3200,impactLifetimeMs:360,respawnMs:1200,defaultPlayerHp:5,weaponPickupRespawnMs:9000,maxPlayerHp:9} as const;

@@ -1,5 +1,7 @@
 import { GameState } from '../models/game-state.model';
 import { PLAYER_IDS } from '../models/player.model';
+import { BOOSTERS } from '../models/booster.model';
+import { addVisualEffect } from './effects.system';
 
 const PICKUP_RESPAWN_MS = 9000;
 
@@ -22,9 +24,18 @@ export function updatePickups(state: GameState, dtMs: number): void {
 
       const distance = Math.hypot(player.x - pickup.x, player.y - pickup.y);
       if (distance < player.radius + pickup.radius) {
-        player.weaponId = pickup.weaponId;
+        if (pickup.kind === 'booster'&&pickup.boosterId) {
+          const booster=BOOSTERS[pickup.boosterId];
+          if (booster.healAmount) player.hp=Math.min(player.maxHp,player.hp+booster.healAmount);
+          if (pickup.boosterId==='shield')player.invincibleTimerMs=booster.durationMs??0;
+          if (pickup.boosterId==='max-heart'){player.maxHp=Math.min(9,player.maxHp+(booster.maxHpIncrease??1));player.hp=player.maxHp;}
+          if (pickup.boosterId==='speed')player.speedBoostTimerMs=booster.durationMs??0;
+        } else {
+          player.weaponId = pickup.weaponId;
+        }
         pickup.taken = true;
-        pickup.respawnTimerMs = PICKUP_RESPAWN_MS;
+        addVisualEffect(state.visualEffects,'pickup-sparkle',pickup.x,pickup.y,pickup.kind==='booster'?'#b8ff72':'#7ee7ff',480,1);
+        pickup.respawnTimerMs = pickup.boosterId ? BOOSTERS[pickup.boosterId].respawnMs : PICKUP_RESPAWN_MS;
         break;
       }
     }

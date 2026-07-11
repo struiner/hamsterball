@@ -9,6 +9,20 @@
       Volume
       <input type="range" min="0" max="1" step="0.05" [(ngModel)]="settings.masterVolume" (change)="save()">
     </label>
+    <label>SFX Volume <input type="range" min="0" max="1" step="0.05" [(ngModel)]="settings.sfxVolume" (change)="save()"></label>
+    <label class="row"><input type="checkbox" [(ngModel)]="settings.muted" (change)="save()"> Mute audio</label>
+    <h2>Accessibility</h2>
+    <label class="row"><input type="checkbox" [(ngModel)]="settings.accessibility.reducedMotion" (change)="save()"> Reduced motion</label>
+    <label class="row"><input type="checkbox" [(ngModel)]="settings.accessibility.screenShake" (change)="save()"> Screen shake</label>
+    <label class="row"><input type="checkbox" [(ngModel)]="settings.accessibility.highContrastUi" (change)="save()"> High contrast UI</label>
+
+    <h2>Map generation</h2>
+    <label>Size <select [(ngModel)]="settings.map.size" (change)="save()"><option value="compact">Compact</option><option value="medium">Medium</option><option value="large">Large</option></select></label>
+    <label>Theme <select [(ngModel)]="settings.map.theme" (change)="save()"><option value="mixed-home">Mixed home</option><option value="living-room">Living room</option><option value="kitchen">Kitchen</option></select></label>
+    <label>Seed <input type="number" [(ngModel)]="settings.map.seed" (change)="save()"></label>
+    <label>Furniture <select [(ngModel)]="settings.map.furnitureDensity" (change)="save()"><option value="low">Low</option><option value="normal">Normal</option><option value="high">High</option></select></label>
+    <label>Clutter <select [(ngModel)]="settings.map.clutterDensity" (change)="save()"><option value="low">Low</option><option value="normal">Normal</option><option value="high">High</option></select></label>
+    <label>Hiding places <select [(ngModel)]="settings.map.hidingDensity" (change)="save()"><option value="low">Low</option><option value="normal">Normal</option><option value="high">High</option></select></label>
 
     <label class="row">
       <input type="checkbox" [(ngModel)]="settings.fullscreen" (change)="save()">

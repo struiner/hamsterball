@@ -3,6 +3,7 @@ import { EMPTY_INPUT, PlayerInputMap } from '../models/player.model';
 export class InputTracker {
   private readonly keys = new Set<string>();
   private listening = false;
+  private pauseRequested=false;
 
   start(): void {
     if (this.listening) {
@@ -41,9 +42,11 @@ export class InputTracker {
       }
     };
   }
+  consumePauseRequest():boolean{const value=this.pauseRequested;this.pauseRequested=false;return value;}
 
   private handleKeyDown = (event: KeyboardEvent): void => {
     this.keys.add(event.code);
+    if(event.code==='Escape'&&!event.repeat)this.pauseRequested=true;
     if (this.shouldPreventDefault(event.code)) {
       event.preventDefault();
     }

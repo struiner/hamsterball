@@ -18,6 +18,12 @@ export class PlayerRenderer {
     context.beginPath();
     context.arc(player.x, player.y, player.radius + pulse, 0, Math.PI * 2);
     context.fill();
+
+    if (player.invincibleTimerMs > 0) {
+      context.globalAlpha = 0.72 + Math.sin(player.animation.wobble * 3) * 0.16;
+      context.strokeStyle = '#7ee7ff'; context.lineWidth = 5; context.shadowColor = '#7ee7ff'; context.shadowBlur = 14;
+      context.beginPath(); context.arc(player.x, player.y, player.radius + 14, 0, Math.PI * 2); context.stroke();
+    }
     context.stroke();
 
     context.shadowBlur = 0;

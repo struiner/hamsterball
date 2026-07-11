@@ -54,3 +54,5 @@
   display: block;
   background: #0f1420;
 }
+.game-shell{position:relative}.match-overlay{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);z-index:5;padding:28px 40px;border:2px solid #7ee7ff;border-radius:16px;background:#101820e8;color:#fff2c8;text-align:center}.match-overlay>strong{font-size:5rem}.match-overlay.menu{display:grid;gap:12px;min-width:280px}.match-overlay button{padding:10px;border-radius:8px;color:#fff;background:#285c85;border:1px solid #7ee7ff}
+.game-shell.high-contrast .match-overlay{background:#000;color:#fff;border-width:4px}

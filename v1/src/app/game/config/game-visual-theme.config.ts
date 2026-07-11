@@ -1,0 +1,1 @@
+export const GAME_VISUAL_THEME={players:{blue:'#66b5ff',pink:'#ff7bb8'},projectiles:{bubble:'#b6ecff',jam:'#ff73b7',crumb:'#f2c878'},boosters:{health:'#ff6b8a',shield:'#7ee7ff','max-heart':'#ff9ac8',speed:'#b8ff72'},minimap:{backgroundColor:'#101820',obstacleColor:'#bb9768',hidingColor:'#6db79e',p1Color:'#55b7ff',p2Color:'#ff73b7'}} as const;

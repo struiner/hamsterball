@@ -6,7 +6,7 @@ import { updateWeapons } from './weapon.system';
 describe('weapon and respawn systems', () => {
   it('projectile hit reduces HP', () => {
     const state = createInitialGameState(1234);
-    state.arena.obstacles = [];
+    state.map.collisionRects = [];
     state.players.p1.x = 300;
     state.players.p1.y = 300;
     state.players.p1.aimX = 1;

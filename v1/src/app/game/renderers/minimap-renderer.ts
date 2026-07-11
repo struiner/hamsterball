@@ -28,14 +28,14 @@ export class MinimapRenderer {
     context.strokeRect(map.x, map.y, map.w, map.h);
 
     context.fillStyle = 'rgba(187, 151, 104, 0.72)';
-    for (const obstacle of state.arena.obstacles) {
-      const rect = projectRectToMinimap(obstacle, state.arena.width, state.arena.height, map);
+    for (const obstacle of state.map.collisionRects) {
+      const rect = projectRectToMinimap(obstacle, state.map.width, state.map.height, map);
       context.fillRect(rect.x, rect.y, Math.max(1, rect.w), Math.max(1, rect.h));
     }
 
     context.fillStyle = 'rgba(109, 183, 158, 0.48)';
-    for (const spot of state.arena.hidingSpots) {
-      const rect = projectRectToMinimap(spot, state.arena.width, state.arena.height, map);
+    for (const spot of state.map.hidingZones) {
+      const rect = projectRectToMinimap(spot, state.map.width, state.map.height, map);
       context.fillRect(rect.x, rect.y, Math.max(2, rect.w), Math.max(2, rect.h));
     }
 
@@ -43,13 +43,13 @@ export class MinimapRenderer {
       if (pickup.taken) {
         continue;
       }
-      const point = projectToMinimap(pickup.x, pickup.y, state.arena.width, state.arena.height, map);
-      context.fillStyle = pickup.weaponId === 'jam' ? '#ff7bb8' : pickup.weaponId === 'bubble' ? '#7bdcff' : '#f0ca75';
+      const point = projectToMinimap(pickup.x, pickup.y, state.map.width, state.map.height, map);
+      context.fillStyle = pickup.kind === 'booster' ? (pickup.boosterId === 'health' ? '#ff6b8a' : pickup.boosterId === 'shield' ? '#7ee7ff' : pickup.boosterId==='speed'?'#b8ff72':'#ff9ac8') : pickup.weaponId === 'jam' ? '#ff7bb8' : pickup.weaponId === 'bubble' ? '#7bdcff' : '#f0ca75';
       context.fillRect(point.x - 2, point.y - 2, 4, 4);
     }
 
-    this.drawCamera(context, projectRectToMinimap(cameras.p1, state.arena.width, state.arena.height, map), '#55b7ff');
-    this.drawCamera(context, projectRectToMinimap(cameras.p2, state.arena.width, state.arena.height, map), '#ff73b7');
+    this.drawCamera(context, projectRectToMinimap(cameras.p1, state.map.width, state.map.height, map), '#55b7ff');
+    this.drawCamera(context, projectRectToMinimap(cameras.p2, state.map.width, state.map.height, map), '#ff73b7');
 
     this.drawPlayer(context, state, 'p1', map, '#55b7ff');
     this.drawPlayer(context, state, 'p2', map, '#ff73b7');
@@ -64,7 +64,7 @@ export class MinimapRenderer {
 
   private drawPlayer(context: CanvasRenderingContext2D, state: GameState, id: 'p1' | 'p2', map: Rect, color: string): void {
     const player = state.players[id];
-    const point = projectToMinimap(player.x, player.y, state.arena.width, state.arena.height, map);
+    const point = projectToMinimap(player.x, player.y, state.map.width, state.map.height, map);
     context.globalAlpha = player.hidden ? 0.42 : 1;
     context.fillStyle = color;
     context.beginPath();

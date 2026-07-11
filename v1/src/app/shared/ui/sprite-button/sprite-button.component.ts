@@ -1,6 +1,7 @@
 import { AfterViewInit, Component, ElementRef, EventEmitter, Input, OnChanges, Output, SimpleChanges, ViewChild } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { SpriteAtlasService } from '../../../game/services/sprite-atlas.service';
+import { AudioService } from '../../../game/audio/audio.service';
 
 @Component({
   selector: 'app-sprite-button',
@@ -12,7 +13,7 @@ import { SpriteAtlasService } from '../../../game/services/sprite-atlas.service'
       class="sprite-button"
       [class.selected]="selected"
       [disabled]="disabled"
-      (click)="pressed.emit()">
+      (click)="activate()">
       <canvas #canvas class="button-bg"></canvas>
       <span class="button-content"><ng-content></ng-content></span>
     </button>
@@ -26,7 +27,8 @@ export class SpriteButtonComponent implements AfterViewInit, OnChanges {
   @Input() disabled = false;
   @Output() pressed = new EventEmitter<void>();
 
-  constructor(private readonly atlas: SpriteAtlasService) {}
+  constructor(private readonly atlas: SpriteAtlasService,private readonly audio:AudioService) {}
+  activate():void{this.audio.play('ui.click');this.pressed.emit();}
 
   ngAfterViewInit(): void {
     void this.atlas.whenReady().then(() => this.draw());

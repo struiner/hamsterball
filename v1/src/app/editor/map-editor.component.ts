@@ -1,0 +1,2 @@
+import { Component,EventEmitter,Output } from '@angular/core';
+@Component({selector:'app-map-editor',standalone:true,template:`<section class="flow-shell"><div class="flow-panel"><button (click)="back.emit()">Back</button><h1>Map Editor</h1><p>Coming soon:</p><ul><li>Place furniture and paint floors</li><li>Edit collision and spawns</li><li>Place pickups and test maps</li><li>Save or export JSON</li></ul></div></section>`}) export class MapEditorComponent{@Output()back=new EventEmitter<void>();}

@@ -3,6 +3,9 @@ import { PickupState } from '../models/game-state.model';
 import { PlayerId } from '../models/player.model';
 import { WeaponId } from '../models/weapon.model';
 import { circleRectOverlap } from './collision.system';
+import { MapGenerationService } from '../services/map-generation.service';
+import { MapGenerationSettings } from '../models/map-settings.model';
+import { GeneratedMap } from '../models/map.model';
 
 const WORLD_WIDTH = 2400;
 const WORLD_HEIGHT = 1600;
@@ -24,33 +27,35 @@ export function mulberry32(seed: number): () => number {
   };
 }
 
-export function generateArena(seed = 20260709): ArenaState {
-  for (let attempt = 0; attempt < 20; attempt += 1) {
-    const arena = buildArena(seed + attempt);
-    const validation = validateArena(arena);
-    if (validation.valid) {
-      return arena;
-    }
-  }
-
-  return buildArena(seed);
+export function generateArena(input: number|MapGenerationSettings = 20260709): ArenaState {
+  const map = new MapGenerationService().generateMap(typeof input==='number'?{ seed:input }:input);
+  return generatedMapToArena(map);
+}
+export function generatedMapToArena(map:GeneratedMap):ArenaState {
+  return {
+    width: map.width, height: map.height, seed: map.seed,
+    floorTiles: map.floorLayers.map(f => ({ id:f.id, spriteId:f.spriteId, spriteSheet:f.spriteSheet, x:f.x, y:f.y, w:f.w, h:f.h, zone:f.tags.includes('kitchen')?'kitchen':'living-room' })),
+    obstacles: map.collisionRects.map(c => { const source=map.objectLayers.find(o=>o.id===c.sourceObjectId); return { id:c.id, x:c.x, y:c.y, w:c.w, h:c.h, type: assetToObstacle(source?.assetType), spriteId:source?.spriteId, spriteSheet:source?.spriteSheet, zIndex:source?.zIndex, visualX:source?.x, visualY:source?.y, visualW:source?.w, visualH:source?.h }; }),
+    hidingSpots: map.hidingZones.map(h => ({ id:h.id,x:h.x,y:h.y,w:h.w,h:h.h,type:'plant_shadow',spriteId:map.objectLayers.find(o=>h.id.startsWith(o.id))?.spriteId })),
+    spawns: { p1:{id:'p1',x:map.playerSpawns[0].x,y:map.playerSpawns[0].y}, p2:{id:'p2',x:map.playerSpawns[1].x,y:map.playerSpawns[1].y} }
+  };
 }
 
-export function createInitialPickups(): PickupState[] {
-  const data: Array<{ x: number; y: number; weaponId: WeaponId }> = [
-    { x: 470, y: 620, weaponId: 'bubble' },
-    { x: WORLD_WIDTH - 500, y: 640, weaponId: 'jam' },
-    { x: WORLD_WIDTH / 2, y: WORLD_HEIGHT / 2, weaponId: 'crumb' },
-    { x: WORLD_WIDTH / 2 - 310, y: WORLD_HEIGHT / 2 + 290, weaponId: 'bubble' },
-    { x: WORLD_WIDTH / 2 + 340, y: WORLD_HEIGHT / 2 - 280, weaponId: 'jam' }
-  ];
+function assetToObstacle(type: string | undefined): ArenaObstacle['type'] { switch(type){case'sofa':return'sofa';case'table':return'table';case'cabinet':return'counter';case'plant':return'plant';case'toy':return'toy';case'snack':return'snack';default:return'books';} }
 
-  return data.map((pickup, index) => ({
-    id: `pickup-${index}`,
+export function createInitialPickups(input: number|MapGenerationSettings = 20260709): PickupState[] {
+  const generated = new MapGenerationService().generateMap(typeof input==='number'?{ seed:input }:input);
+  return pickupsFromGeneratedMap(generated);
+}
+export function pickupsFromGeneratedMap(generated:GeneratedMap):PickupState[]{
+  return generated.pickupSpawns.map((pickup, index) => ({
+    id: pickup.id,
     x: pickup.x,
     y: pickup.y,
-    radius: 18,
-    weaponId: pickup.weaponId,
+    radius: pickup.radius,
+    weaponId: pickup.weaponType ?? 'bubble',
+    kind: pickup.kind,
+    boosterId: pickup.boosterType,
     taken: false,
     respawnTimerMs: 0,
     bobMs: index * 130
@@ -168,6 +173,7 @@ function buildArena(seed: number): ArenaState {
     width: WORLD_WIDTH,
     height: WORLD_HEIGHT,
     seed,
+    floorTiles: [],
     obstacles,
     spawns,
     hidingSpots: [

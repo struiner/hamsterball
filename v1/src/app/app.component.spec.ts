@@ -30,11 +30,12 @@ describe('AppComponent', () => {
     const app = fixture.componentInstance;
 
     app.onMenuAction('play-local');
-    expect(app.screen).toBe('game');
+    expect(app.screen).toBe('map-select');
 
     app.returnToMenu();
     app.onMenuAction('host-game');
-    expect(app.screen).toBe('host');
+    expect(app.screen).toBe('map-select');
+    expect(app.selectingHostMap).toBeTrue();
 
     app.returnToMenu();
     app.onMenuAction('settings');

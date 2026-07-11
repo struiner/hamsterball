@@ -1,0 +1,2 @@
+import { PickupState } from '../models/game-state.model';import { PlayerState } from '../models/player.model';import { ProjectileState,ImpactEffect,SplatState } from '../models/projectile.model';import { VisualEffectState } from '../models/effect.model';
+export interface SerializableRuntimeState{mapId:string;tick:number;elapsedMs:number;players:Record<'p1'|'p2',PlayerState>;projectiles:ProjectileState[];pickups:PickupState[];effects:{impacts:ImpactEffect[];splats:SplatState[];visual:VisualEffectState[]};score:{p1:number;p2:number};}

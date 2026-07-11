@@ -1,7 +1,8 @@
-import { ArenaState } from './arena.model';
+import { GeneratedMap, BoosterPickupType, PickupKind } from './map.model';
 import { PlayerId, PlayerState } from './player.model';
 import { ProjectileState, SplatState, ImpactEffect } from './projectile.model';
 import { WeaponId } from './weapon.model';
+import { VisualEffectState } from './effect.model';
 
 export interface PickupState {
   id: string;
@@ -9,6 +10,8 @@ export interface PickupState {
   y: number;
   radius: number;
   weaponId: WeaponId;
+  kind: PickupKind;
+  boosterId?: BoosterPickupType;
   taken: boolean;
   respawnTimerMs: number;
   bobMs: number;
@@ -17,12 +20,13 @@ export interface PickupState {
 export interface GameState {
   tick: number;
   elapsedMs: number;
-  arena: ArenaState;
+  map: GeneratedMap;
   players: Record<PlayerId, PlayerState>;
   pickups: PickupState[];
   projectiles: ProjectileState[];
   splats: SplatState[];
   impacts: ImpactEffect[];
+  visualEffects:VisualEffectState[];
 }
 
 export interface SerializableGameState {

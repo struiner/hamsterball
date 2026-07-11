@@ -1,17 +1,10 @@
 import { Injectable } from '@angular/core';
 import { BehaviorSubject, Subject } from 'rxjs';
-import { PlayerInput } from '../models/player.model';
-import { SerializableGameState } from '../models/game-state.model';
+import { NETWORK_CONFIG } from '../config/network.config';
+import { MultiplayerMessage } from '../network/multiplayer-protocol.model';
+import { parseNetworkMessage,validateNetworkMessage } from '../network/network-message.validator';
 
 export type MultiplayerConnectionStatus = 'offline' | 'connecting' | 'connected' | 'failed' | 'closed';
-
-export type MultiplayerMessage =
-  | { type: 'hello'; version: number }
-  | { type: 'arena-seed'; seed: number }
-  | { type: 'input'; playerId: string; input: PlayerInput; tick: number }
-  | { type: 'state'; tick: number; state: SerializableGameState }
-  | { type: 'ping'; t: number }
-  | { type: 'pong'; t: number };
 
 @Injectable({ providedIn: 'root' })
 export class MultiplayerService {
@@ -25,7 +18,7 @@ export class MultiplayerService {
     this.close();
     this.status$.next('connecting');
     const peer = this.createPeer();
-    this.channel = peer.createDataChannel('hamsterball');
+    this.channel = peer.createDataChannel(NETWORK_CONFIG.dataChannelName);
     this.bindChannel(this.channel);
     const offer = await peer.createOffer();
     await peer.setLocalDescription(offer);
@@ -73,7 +66,7 @@ export class MultiplayerService {
 
   private createPeer(): RTCPeerConnection {
     const peer = new RTCPeerConnection({
-      iceServers: [{ urls: 'stun:stun.l.google.com:19302' }]
+      iceServers: [...NETWORK_CONFIG.iceServers]
     });
     peer.onconnectionstatechange = () => {
       if (peer.connectionState === 'connected') {
@@ -91,12 +84,11 @@ export class MultiplayerService {
   private bindChannel(channel: RTCDataChannel): void {
     channel.onopen = () => {
       this.status$.next('connected');
-      this.send({ type: 'hello', version: 1 });
     };
     channel.onclose = () => this.status$.next('closed');
     channel.onerror = () => this.status$.next('failed');
     channel.onmessage = (event: MessageEvent<string>) => {
-      const message = parseMultiplayerMessage(event.data);
+      const message = parseNetworkMessage(event.data);
       if (message) {
         this.messages$.next(message);
       }
@@ -109,7 +101,7 @@ export class MultiplayerService {
     }
 
     return new Promise((resolve) => {
-      const timeout = window.setTimeout(resolve, 1500);
+      const timeout = window.setTimeout(resolve, NETWORK_CONFIG.iceGatheringTimeoutMs);
       const handleStateChange = () => {
         if (peer.iceGatheringState === 'complete') {
           window.clearTimeout(timeout);
@@ -123,41 +115,10 @@ export class MultiplayerService {
 }
 
 export function parseMultiplayerMessage(text: string): MultiplayerMessage | null {
-  try {
-    return validateMultiplayerMessage(JSON.parse(text));
-  } catch {
-    return null;
-  }
+  return parseNetworkMessage(text);
 }
 
-export function validateMultiplayerMessage(value: unknown): MultiplayerMessage | null {
-  if (!isRecord(value) || typeof value['type'] !== 'string') {
-    return null;
-  }
-
-  switch (value['type']) {
-    case 'hello':
-      return typeof value['version'] === 'number' ? { type: 'hello', version: value['version'] } : null;
-    case 'arena-seed':
-      return typeof value['seed'] === 'number' ? { type: 'arena-seed', seed: value['seed'] } : null;
-    case 'input':
-      return typeof value['playerId'] === 'string' &&
-        typeof value['tick'] === 'number' &&
-        isPlayerInput(value['input'])
-        ? { type: 'input', playerId: value['playerId'], input: value['input'], tick: value['tick'] }
-        : null;
-    case 'state':
-      return typeof value['tick'] === 'number' && isRecord(value['state'])
-        ? ({ type: 'state', tick: value['tick'], state: value['state'] as unknown as SerializableGameState })
-        : null;
-    case 'ping':
-      return typeof value['t'] === 'number' ? { type: 'ping', t: value['t'] } : null;
-    case 'pong':
-      return typeof value['t'] === 'number' ? { type: 'pong', t: value['t'] } : null;
-    default:
-      return null;
-  }
-}
+export const validateMultiplayerMessage=validateNetworkMessage;
 
 function parseSessionDescription(text: string, expectedType: RTCSdpType): RTCSessionDescriptionInit {
   const value = JSON.parse(text) as Partial<RTCSessionDescriptionInit>;
@@ -165,19 +126,4 @@ function parseSessionDescription(text: string, expectedType: RTCSdpType): RTCSes
     throw new Error(`Expected a valid ${expectedType} session description.`);
   }
   return { type: value.type, sdp: value.sdp };
-}
-
-function isPlayerInput(value: unknown): value is PlayerInput {
-  return (
-    isRecord(value) &&
-    typeof value['up'] === 'boolean' &&
-    typeof value['down'] === 'boolean' &&
-    typeof value['left'] === 'boolean' &&
-    typeof value['right'] === 'boolean' &&
-    typeof value['fire'] === 'boolean'
-  );
-}
-
-function isRecord(value: unknown): value is Record<string, unknown> {
-  return Boolean(value) && typeof value === 'object';
 }

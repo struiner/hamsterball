@@ -1,7 +1,6 @@
 import { GameState } from '../models/game-state.model';
 import { PlayerId, PLAYER_IDS, otherPlayerId } from '../models/player.model';
-
-const RESPAWN_MS = 1200;
+import { GAME_BALANCE } from '../config/game-balance.config';
 
 export function resolveDefeats(state: GameState): void {
   for (const playerId of PLAYER_IDS) {
@@ -18,13 +17,14 @@ export function resolveDefeats(state: GameState): void {
 
 export function respawnPlayer(state: GameState, playerId: PlayerId): void {
   const player = state.players[playerId];
-  const spawn = state.arena.spawns[playerId];
+  const spawn = state.map.playerSpawns.find(candidate=>candidate.id===playerId);
+  if(!spawn)throw new Error(`Missing ${playerId} spawn`);
   player.x = spawn.x;
   player.y = spawn.y;
   player.vx = 0;
   player.vy = 0;
   player.hp = player.maxHp;
-  player.respawnTimerMs = RESPAWN_MS;
+  player.respawnTimerMs = GAME_BALANCE.respawnMs;
   player.cooldownMs = 0;
   player.slowTimerMs = 0;
   player.hidden = false;

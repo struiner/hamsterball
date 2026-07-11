@@ -1,0 +1,5 @@
+{"maps":[
+{"id":"couch-canyon","name":"Couch Canyon","path":"assets/maps/premade/couch-canyon.json","size":"compact","theme":"living-room","difficulty":"easy","description":"A tight duel around sofa cover and rug lanes."},
+{"id":"kitchen-crossfire","name":"Kitchen Crossfire","path":"assets/maps/premade/kitchen-crossfire.json","size":"medium","theme":"mixed-home","difficulty":"normal","description":"Long counter lanes built for bubble ricochets."},
+{"id":"carpet-catacombs","name":"Carpet Catacombs","path":"assets/maps/premade/carpet-catacombs.json","size":"medium","theme":"living-room","difficulty":"tricky","description":"Rug shadows reward chase-and-ambush play."},
+{"id":"snack-attack","name":"Snack Attack","path":"assets/maps/premade/snack-attack.json","size":"large","theme":"mixed-home","difficulty":"chaotic","description":"Clutter, side routes, and plentiful pickups."}]}

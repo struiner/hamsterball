@@ -21,6 +21,13 @@ export type ObstacleType =
 export interface ArenaObstacle extends Rect {
   id: string;
   type: ObstacleType;
+  spriteId?: string;
+  spriteSheet?: string;
+  zIndex?: number;
+  visualX?: number;
+  visualY?: number;
+  visualW?: number;
+  visualH?: number;
 }
 
 export type HidingSpotType = 'rug' | 'plant_shadow' | 'cereal_box' | 'blanket';
@@ -28,6 +35,14 @@ export type HidingSpotType = 'rug' | 'plant_shadow' | 'cereal_box' | 'blanket';
 export interface HidingSpot extends Rect {
   id: string;
   type: HidingSpotType;
+  spriteId?: string;
+}
+
+export interface FloorPlacement extends Rect {
+  id: string;
+  spriteId: string;
+  spriteSheet: string;
+  zone: 'living-room' | 'kitchen';
 }
 
 export interface SpawnPoint {
@@ -42,5 +57,6 @@ export interface ArenaState {
   seed: number;
   obstacles: ArenaObstacle[];
   hidingSpots: HidingSpot[];
+  floorTiles: FloorPlacement[];
   spawns: Record<PlayerId, SpawnPoint>;
 }

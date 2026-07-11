@@ -1,4 +1,4 @@
-import { ArenaObstacle, Rect } from '../models/arena.model';
+import { Rect } from '../models/arena.model';
 import { PlayerState } from '../models/player.model';
 
 export function clamp(value: number, min: number, max: number): number {
@@ -21,7 +21,7 @@ export function circleAnyObstacleOverlap(
   x: number,
   y: number,
   radius: number,
-  obstacles: readonly ArenaObstacle[]
+  obstacles: readonly Rect[]
 ): boolean {
   return obstacles.some((obstacle) => circleRectOverlap(x, y, radius, obstacle));
 }
@@ -32,7 +32,7 @@ export function movePlayerWithCollision(
   dy: number,
   worldWidth: number,
   worldHeight: number,
-  obstacles: readonly ArenaObstacle[]
+  obstacles: readonly Rect[]
 ): void {
   const oldX = player.x;
   const oldY = player.y;

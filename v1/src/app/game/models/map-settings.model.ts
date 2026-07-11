@@ -1,0 +1,7 @@
+import { MapTheme } from './map.model';
+export type MapSize = 'compact'|'medium'|'large';
+export type Density = 'low'|'normal'|'high';
+export interface MapGenerationSettings { seed:number; size:MapSize; theme:MapTheme; tileSize:number; furnitureDensity:Density; clutterDensity:Density; hidingDensity:Density; allowKitchenZone:boolean; allowLivingRoomZone:boolean; allowPlayCornerZone:boolean; allowHallwayZone:boolean; useAllFurniturePool:boolean; requireAssetVariety:boolean; minPathWidth:number; playerRadius:number; pickupRespawnMs:number; }
+export const MAP_SIZE_PRESETS={compact:{width:1600,height:1000,targetMajorFurniture:6,targetMediumFurniture:10,targetClutter:24,targetHidingZones:6,pickupCount:5},medium:{width:2400,height:1600,targetMajorFurniture:10,targetMediumFurniture:18,targetClutter:42,targetHidingZones:10,pickupCount:8},large:{width:3400,height:2200,targetMajorFurniture:16,targetMediumFurniture:28,targetClutter:70,targetHidingZones:16,pickupCount:12}} as const;
+export const DEFAULT_MAP_SETTINGS:MapGenerationSettings={seed:1337,size:'medium',theme:'mixed-home',tileSize:48,furnitureDensity:'normal',clutterDensity:'normal',hidingDensity:'normal',allowKitchenZone:true,allowLivingRoomZone:true,allowPlayCornerZone:true,allowHallwayZone:true,useAllFurniturePool:true,requireAssetVariety:true,minPathWidth:96,playerRadius:26,pickupRespawnMs:9000};
+export const DENSITY_MULTIPLIER={low:.7,normal:1,high:1.35} as const;

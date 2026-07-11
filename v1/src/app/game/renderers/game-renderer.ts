@@ -7,6 +7,7 @@ import { PlayerRenderer } from './player-renderer';
 import { ProjectileRenderer } from './projectile-renderer';
 import { UiRenderer } from './ui-renderer';
 import { WorldRenderer } from './world-renderer';
+import { EffectsRenderer } from './effects-renderer';
 
 interface Viewport extends Rect {
   camera: Camera;
@@ -17,10 +18,11 @@ export class GameRenderer {
   private readonly worldRenderer: WorldRenderer;
   private readonly playerRenderer = new PlayerRenderer();
   private readonly projectileRenderer = new ProjectileRenderer();
+  private readonly effectsRenderer=new EffectsRenderer();
   private readonly minimapRenderer: MinimapRenderer;
   private readonly uiRenderer: UiRenderer;
 
-  constructor(atlas: SpriteAtlasService) {
+  constructor(atlas: SpriteAtlasService,private readonly motion={reducedMotion:false,screenShake:true}) {
     this.worldRenderer = new WorldRenderer(atlas);
     this.minimapRenderer = new MinimapRenderer(atlas);
     this.uiRenderer = new UiRenderer(atlas);
@@ -62,14 +64,13 @@ export class GameRenderer {
     context.clip();
 
     context.translate(viewport.x - viewport.camera.x, viewport.y - viewport.camera.y);
+    const shake=state.visualEffects.find(e=>e.type==='screen-shake');if(shake&&this.motion.screenShake&&!this.motion.reducedMotion){const power=(1-shake.ageMs/shake.lifeMs)*5*shake.intensity;context.translate(Math.sin(shake.ageMs*.11)*power,Math.cos(shake.ageMs*.13)*power);}
     this.worldRenderer.drawFloor(context, state);
     this.worldRenderer.drawHidingSpots(context, state);
 
     for (const splat of state.splats) {
       this.projectileRenderer.drawSplat(context, splat);
     }
-
-    this.worldRenderer.drawObstacles(context, state);
 
     for (const pickup of state.pickups) {
       this.worldRenderer.drawPickup(context, pickup);
@@ -83,9 +84,14 @@ export class GameRenderer {
       this.playerRenderer.draw(context, player);
     }
 
+    // Furniture canopies render over actors so traversing their concealment
+    // zones genuinely hides an entire hamsterball.
+    this.worldRenderer.drawObstacles(context, state);
+
     for (const impact of state.impacts) {
       this.projectileRenderer.drawImpact(context, impact);
     }
+    for(const effect of state.visualEffects)this.effectsRenderer.draw(context,effect);
 
     context.restore();
 

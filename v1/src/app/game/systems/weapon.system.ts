@@ -3,8 +3,8 @@ import { ProjectileState, SplatState } from '../models/projectile.model';
 import { PlayerInputMap, PLAYER_IDS, otherPlayerId } from '../models/player.model';
 import { WEAPONS } from '../models/weapon.model';
 import { circleRectOverlap } from './collision.system';
-
-const JAM_SLOW_MS = 700;
+import { GAME_BALANCE } from '../config/game-balance.config';
+import { addVisualEffect } from './effects.system';
 
 export function updateWeapons(state: GameState, inputs: PlayerInputMap, dtMs: number): void {
   for (const playerId of PLAYER_IDS) {
@@ -43,7 +43,7 @@ export function fireWeapon(state: GameState, playerId: 'p1' | 'p2'): void {
       lifeMs: config.lifeMs,
       damage: config.damage,
       bouncesRemaining: 0,
-      armedAtMs: state.elapsedMs + 700
+      armedAtMs: state.elapsedMs + GAME_BALANCE.mineArmingMs
     });
   } else {
     state.projectiles.push({
@@ -81,7 +81,7 @@ function updateProjectiles(state: GameState, dtMs: number): void {
       continue;
     }
 
-    const obstacle = state.arena.obstacles.find((candidate) =>
+    const obstacle = state.map.collisionRects.find((candidate) =>
       circleRectOverlap(projectile.x, projectile.y, projectile.radius, candidate)
     );
     if (obstacle) {
@@ -111,10 +111,15 @@ function updateProjectiles(state: GameState, dtMs: number): void {
       target.respawnTimerMs === 0 &&
       Math.hypot(target.x - projectile.x, target.y - projectile.y) < target.radius + projectile.radius
     ) {
+      if (target.invincibleTimerMs > 0) {
+        addImpact(state, projectile.x, projectile.y, '#7ee7ff');
+        state.projectiles.splice(index, 1);
+        continue;
+      }
       target.hp -= projectile.damage;
       target.animation.hitFlashMs = 180;
       if (projectile.weaponId === 'jam') {
-        target.slowTimerMs = JAM_SLOW_MS;
+        target.slowTimerMs = GAME_BALANCE.jamSlowMs;
         addSplat(state, projectile.x, projectile.y);
       }
       addImpact(state, projectile.x, projectile.y, projectile.weaponId === 'bubble' ? '#b6ecff' : '#ff73b7');
@@ -126,8 +131,8 @@ function updateProjectiles(state: GameState, dtMs: number): void {
       projectile.lifeMs <= 0 ||
       projectile.x < -80 ||
       projectile.y < -80 ||
-      projectile.x > state.arena.width + 80 ||
-      projectile.y > state.arena.height + 80
+      projectile.x > state.map.width + 80 ||
+      projectile.y > state.map.height + 80
     ) {
       state.projectiles.splice(index, 1);
     }
@@ -146,8 +151,9 @@ function handleMine(state: GameState, mine: ProjectileState, index: number): voi
   }
 
   if (Math.hypot(enemy.x - mine.x, enemy.y - mine.y) < enemy.radius + mine.radius + 6) {
+    if (enemy.invincibleTimerMs > 0) { addImpact(state, mine.x, mine.y, '#7ee7ff'); state.projectiles.splice(index, 1); return; }
     enemy.hp -= mine.damage;
-    enemy.slowTimerMs = JAM_SLOW_MS;
+    enemy.slowTimerMs = GAME_BALANCE.jamSlowMs;
     enemy.animation.hitFlashMs = 220;
     addSplat(state, mine.x, mine.y);
     addImpact(state, mine.x, mine.y, '#f2c878');
@@ -191,20 +197,21 @@ function addSplat(state: GameState, x: number, y: number): SplatState {
     id: `splat-${state.tick}-${state.splats.length}`,
     x,
     y,
-    radius: 54,
-    expiresAtMs: state.elapsedMs + 3200
+    radius: GAME_BALANCE.splatRadius,
+    expiresAtMs: state.elapsedMs + GAME_BALANCE.splatLifetimeMs
   };
   state.splats.push(splat);
   return splat;
 }
 
 function addImpact(state: GameState, x: number, y: number, color: string): void {
+  addVisualEffect(state.visualEffects,'hit-burst',x,y,color,360,1);addVisualEffect(state.visualEffects,'screen-shake',x,y,color,180,1);
   state.impacts.push({
     id: `impact-${state.tick}-${state.impacts.length}`,
     x,
     y,
     color,
     ageMs: 0,
-    lifeMs: 360
+    lifeMs: GAME_BALANCE.impactLifetimeMs
   });
 }

@@ -1,0 +1,2 @@
+import { GeneratedMap } from '../models/map.model';import { SpriteAtlasService } from '../services/sprite-atlas.service';import { ValidationResult } from './map-schema.validator';
+export function validateMapAssets(map:GeneratedMap,atlas:SpriteAtlasService):ValidationResult{const errors:string[]=[];for(const item of [...map.floorLayers,...map.objectLayers])if(!atlas.has(item.spriteId))errors.push(`unknown sprite: ${item.spriteId}`);return{valid:errors.length===0,errors};}

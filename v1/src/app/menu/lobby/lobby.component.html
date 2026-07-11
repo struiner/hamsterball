@@ -6,6 +6,12 @@
     </div>
 
     <p class="status">Connection: {{ status$ | async }}</p>
+    <div class="readiness">
+      <p>Map: {{ mapSelection?.premade?.mapId || mapSelection?.procedural?.settings?.theme || (match.selectedMap$ | async) || 'Waiting for host' }}</p>
+      <p>Map validation: {{ (match.mapVerified$ | async) ? 'Valid / hash verified' : 'Pending' }}</p>
+      <p>Host: {{ (match.ready$ | async)?.p1 ? 'Ready' : 'Waiting' }}</p>
+      <p>Guest: {{ (match.ready$ | async)?.p2 ? 'Ready' : 'Waiting' }}</p>
+    </div>
 
     <ng-container *ngIf="mode === 'host'; else joinMode">
       <app-sprite-button spriteId="button.accent.blue.join" (pressed)="createOffer()">Create Offer</app-sprite-button>
@@ -33,5 +39,6 @@
     </ng-template>
 
     <p *ngIf="error" class="error">{{ error }}</p>
+    <app-sprite-button spriteId="button.primary.play" (pressed)="startMatch()">{{mode === 'host' ? 'Start Online Match' : 'Enter Online Match'}}</app-sprite-button>
   </app-sprite-panel>
 </section>

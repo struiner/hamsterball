@@ -33,6 +33,8 @@ export interface PlayerState {
   respawnTimerMs: number;
   cooldownMs: number;
   slowTimerMs: number;
+  invincibleTimerMs: number;
+  speedBoostTimerMs: number;
   animation: PlayerAnimationState;
 }
 

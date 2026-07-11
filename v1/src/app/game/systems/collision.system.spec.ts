@@ -7,9 +7,9 @@ describe('collision system', () => {
     const player = state.players.p1;
     player.x = 100;
     player.y = 100;
-    state.arena.obstacles = [{ id: 'test', x: 126, y: 76, w: 100, h: 80, type: 'table' }];
+    state.map.collisionRects = [{ id: 'test', x: 126, y: 76, w: 100, h: 80, kind:'solid' }];
 
-    movePlayerWithCollision(player, 34, 0, state.arena.width, state.arena.height, state.arena.obstacles);
+    movePlayerWithCollision(player, 34, 0, state.map.width, state.map.height, state.map.collisionRects);
 
     expect(player.x).toBe(100);
     expect(player.y).toBe(100);

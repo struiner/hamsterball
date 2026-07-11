@@ -1,8 +1,7 @@
 import { GameState } from '../models/game-state.model';
 import { PlayerId, PlayerInputMap, PLAYER_IDS } from '../models/player.model';
 import { movePlayerWithCollision, pointInRect } from './collision.system';
-
-const BASE_SPEED = 235;
+import { GAME_BALANCE } from '../config/game-balance.config';
 
 export function updateMovement(state: GameState, inputs: PlayerInputMap, dtMs: number): void {
   const dt = dtMs / 1000;
@@ -34,9 +33,9 @@ export function updateMovement(state: GameState, inputs: PlayerInputMap, dtMs: n
       player.aimY = ay;
     }
 
-    const slowScale = player.slowTimerMs > 0 ? 0.56 : 1;
-    player.vx = ax * BASE_SPEED * slowScale;
-    player.vy = ay * BASE_SPEED * slowScale;
+    const slowScale = player.slowTimerMs > 0 ? GAME_BALANCE.slowMultiplier : 1, boostScale=player.speedBoostTimerMs>0?1.3:1;
+    player.vx = ax * GAME_BALANCE.playerSpeed * slowScale*boostScale;
+    player.vy = ay * GAME_BALANCE.playerSpeed * slowScale*boostScale;
     player.slowTimerMs = Math.max(0, player.slowTimerMs - dtMs);
     player.animation.hitFlashMs = Math.max(0, player.animation.hitFlashMs - dtMs);
     player.animation.wobble += dtMs * (player.vx || player.vy ? 0.007 : 0.002);
@@ -45,9 +44,9 @@ export function updateMovement(state: GameState, inputs: PlayerInputMap, dtMs: n
       player,
       player.vx * dt,
       player.vy * dt,
-      state.arena.width,
-      state.arena.height,
-      state.arena.obstacles
+      state.map.width,
+      state.map.height,
+      state.map.collisionRects
     );
 
     player.hidden = isPlayerHidden(state, playerId);
@@ -56,5 +55,5 @@ export function updateMovement(state: GameState, inputs: PlayerInputMap, dtMs: n
 
 export function isPlayerHidden(state: GameState, playerId: PlayerId): boolean {
   const player = state.players[playerId];
-  return state.arena.hidingSpots.some((spot) => pointInRect(player.x, player.y, spot));
+  return state.map.hidingZones.some((spot) => pointInRect(player.x, player.y, spot));
 }

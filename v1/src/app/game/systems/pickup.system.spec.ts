@@ -7,6 +7,7 @@ describe('pickup system', () => {
     const player = state.players.p1;
     state.pickups = [{
       id: 'test-pickup',
+      kind: 'weapon',
       x: player.x,
       y: player.y,
       radius: 18,

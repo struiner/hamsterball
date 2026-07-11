@@ -1,5 +1,6 @@
 import { Injectable } from '@angular/core';
 import { BehaviorSubject } from 'rxjs';
+import { ASSET_MANIFEST } from '../config/asset-manifest.config';
 
 export interface SpriteAtlasEntry {
   id: string;
@@ -8,6 +9,7 @@ export interface SpriteAtlasEntry {
   y: number;
   width: number;
   height: number;
+  sheet?: string;
 }
 
 export interface DrawSpriteOptions {
@@ -21,7 +23,8 @@ export interface DrawSpriteOptions {
 }
 
 interface AtlasData {
-  sprites: SpriteAtlasEntry[];
+  sprites?: SpriteAtlasEntry[];
+  assets?: SpriteAtlasEntry[];
 }
 
 export type SpriteAtlasLoadStatus = 'idle' | 'loading' | 'ready' | 'error';
@@ -30,10 +33,11 @@ export type SpriteAtlasLoadStatus = 'idle' | 'loading' | 'ready' | 'error';
 export class SpriteAtlasService {
   readonly status$ = new BehaviorSubject<SpriteAtlasLoadStatus>('idle');
 
-  private readonly atlasUrl = 'assets/primary_spritesheet.json';
-  private readonly imageUrl = 'assets/primary_spritesheet.png';
+  private readonly atlasUrl = ASSET_MANIFEST.primary.atlasUrl;
+  private readonly imageUrl = ASSET_MANIFEST.primary.imageUrl;
   private readonly spriteMap = new Map<string, SpriteAtlasEntry>();
   private image: HTMLImageElement | null = null;
+  private readonly worldImages = new Map<string, HTMLImageElement>();
   private readyPromise: Promise<boolean> | null = null;
   private lastErrorMessage = '';
 
@@ -51,13 +55,14 @@ export class SpriteAtlasService {
     }
 
     this.status$.next('loading');
-    this.readyPromise = this.loadAtlas()
-      .then((atlas) => this.loadImage(this.imageUrl).then((image) => ({ atlas, image })))
-      .then(({ atlas, image }) => {
+    this.readyPromise = Promise.all([this.loadAtlas(this.atlasUrl), this.loadAtlas(ASSET_MANIFEST.worldAtlasUrl), this.loadImage(this.imageUrl), ...ASSET_MANIFEST.worldSheets.map(sheet => this.loadImage(sheet.url).then(image => ({id:sheet.id,image})))])
+      .then(([primary, world, image, ...worldImages]) => {
         this.spriteMap.clear();
-        for (const sprite of atlas.sprites) {
+        for (const sprite of primary.sprites ?? primary.assets ?? []) {
           this.spriteMap.set(sprite.id, sprite);
         }
+        for (const sprite of world.sprites ?? world.assets ?? []) this.spriteMap.set(sprite.id, sprite);
+        this.worldImages.clear(); for (const item of worldImages as Array<{id:string;image:HTMLImageElement}>) this.worldImages.set(item.id,item.image);
         this.image = image;
         this.status$.next('ready');
         this.lastErrorMessage = '';
@@ -94,7 +99,8 @@ export class SpriteAtlasService {
     const fallbackWidth = options.fallbackWidth ?? options.width ?? 64;
     const fallbackHeight = options.fallbackHeight ?? options.height ?? 32;
 
-    if (!sprite || !this.image) {
+    const image = sprite?.sheet ? this.worldImages.get(sprite.sheet) : this.image;
+    if (!sprite || !image) {
       this.drawFallback(context, id, dx, dy, fallbackWidth, fallbackHeight, options.opacity ?? 1);
       return;
     }
@@ -108,9 +114,9 @@ export class SpriteAtlasService {
     if (options.flipX) {
       context.translate(dx + width, dy);
       context.scale(-1, 1);
-      context.drawImage(this.image, sprite.x, sprite.y, sprite.width, sprite.height, 0, 0, width, height);
+      context.drawImage(image, sprite.x, sprite.y, sprite.width, sprite.height, 0, 0, width, height);
     } else {
-      context.drawImage(this.image, sprite.x, sprite.y, sprite.width, sprite.height, dx, dy, width, height);
+      context.drawImage(image, sprite.x, sprite.y, sprite.width, sprite.height, dx, dy, width, height);
     }
     context.restore();
   }
@@ -132,24 +138,24 @@ export class SpriteAtlasService {
     });
   }
 
-  private async loadAtlas(): Promise<AtlasData> {
-    const response = await fetch(this.atlasUrl);
+  private async loadAtlas(url: string): Promise<AtlasData> {
+    const response = await fetch(url);
     if (!response.ok) {
       throw new Error(`Sprite atlas request failed: ${response.status} ${response.statusText}`);
     }
 
     const data = (await response.json()) as Partial<AtlasData>;
-    if (!Array.isArray(data.sprites)) {
-      throw new Error('Sprite atlas is malformed: missing sprites array');
+    if (!Array.isArray(data.sprites) && !Array.isArray(data.assets)) {
+      throw new Error('Sprite atlas is malformed: missing sprites/assets array');
     }
 
-    return { sprites: data.sprites.filter(isSpriteEntry) };
+    return { sprites: data.sprites?.filter(isSpriteEntry), assets: data.assets?.filter(isSpriteEntry) };
   }
 
   private loadImage(src: string): Promise<HTMLImageElement> {
     return new Promise((resolve, reject) => {
       const image = new Image();
-      const timeout = window.setTimeout(() => reject(new Error(`Sprite image timed out: ${src}`)), 5000);
+      const timeout = window.setTimeout(() => reject(new Error(`Sprite image timed out: ${src}`)), ASSET_MANIFEST.imageTimeoutMs);
       image.onload = () => {
         window.clearTimeout(timeout);
         resolve(image);

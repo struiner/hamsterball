@@ -1,8 +1,15 @@
-<section class="game-shell">
+<section class="game-shell" [class.high-contrast]="highContrast">
   <div class="game-toolbar">
     <button type="button" class="back" (click)="backToMenu()">Menu</button>
     <span>{{ statusText }}</span>
     <span class="atlas-status">Sprites: {{ atlasStatus }}</span>
+    <span *ngIf="networkStatus !== 'idle'">Network: {{networkStatus}} · {{latencyMs === null ? '—' : (latencyMs | number:'1.0-0') + ' ms'}}</span>
   </div>
-  <canvas #gameCanvas class="game-canvas"></canvas>
+  <div class="startup-error" *ngIf="startupError"><strong>Match could not start.</strong> {{startupError}} <button (click)="backToMenu()">Back</button></div>
+  <canvas #gameCanvas class="game-canvas" [hidden]="startupError"></canvas>
+  <div class="match-overlay" *ngIf="lifecycleState?.phase === 'countdown'">
+    <strong>{{ (lifecycleState.countdownMs ?? 0) > 0 ? (((lifecycleState.countdownMs ?? 0) / 1000) | number:'1.0-0') : 'SQUEAK!' }}</strong>
+  </div>
+  <div class="match-overlay menu" *ngIf="lifecycleState?.phase === 'paused'"><h2>Paused</h2><button (click)="togglePause()">Resume</button><button (click)="rematch()">Restart / Rematch</button><button (click)="goToLobby()">Return to Lobby</button><button (click)="backToMenu()">Main Menu</button></div>
+  <div class="match-overlay menu" *ngIf="lifecycleState?.phase === 'match-over'"><h2>{{lifecycleState.winnerId === 'p1' ? 'Nibbles' : 'Pickles'}} wins!</h2><p>{{lifecycleState.winnerId}} reached {{lifecycleState.winningScore}}</p><button (click)="rematch()">{{peerRematchRequested ? 'Accept Rematch' : 'Rematch'}}</button><button (click)="goToLobby()">Return to Lobby</button><button (click)="backToMenu()">Main Menu</button></div>
 </section>
