@@ -6,7 +6,9 @@
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test --watch=false --browsers=ChromeHeadless --progress=true"
+    "test": "ng test --watch=false --browsers=ChromeHeadless --progress=true",
+    "signaling": "node server/signaling-server.mjs",
+    "test:signaling": "node server/signaling-server.test.mjs"
   },
   "private": true,
   "dependencies": {
@@ -20,7 +22,8 @@
     "@angular/router": "^19.1.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
-    "zone.js": "~0.15.0"
+    "zone.js": "~0.15.0",
+    "ws": "^8.18.3"
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^19.1.2",

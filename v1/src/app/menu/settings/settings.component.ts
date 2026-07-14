@@ -22,4 +22,5 @@ export class SettingsComponent {
   save(): void {
     this.storage.save(this.settings);
   }
+  resetVerticalTutorial():void{this.settings.verticalTutorialDismissed=false;this.save();}
 }

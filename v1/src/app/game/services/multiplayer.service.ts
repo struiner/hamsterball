@@ -1,8 +1,10 @@
 import { Injectable } from '@angular/core';
-import { BehaviorSubject, Subject } from 'rxjs';
+import { BehaviorSubject, Subject,filter,firstValueFrom } from 'rxjs';
 import { NETWORK_CONFIG } from '../config/network.config';
 import { MultiplayerMessage } from '../network/multiplayer-protocol.model';
 import { parseNetworkMessage,validateNetworkMessage } from '../network/network-message.validator';
+import { SignalingClientService } from '../network/signaling/signaling-client.service';
+import { ConnectionDiagnostics } from '../network/connection-diagnostics.model';
 
 export type MultiplayerConnectionStatus = 'offline' | 'connecting' | 'connected' | 'failed' | 'closed';
 
@@ -10,9 +12,17 @@ export type MultiplayerConnectionStatus = 'offline' | 'connecting' | 'connected'
 export class MultiplayerService {
   readonly status$ = new BehaviorSubject<MultiplayerConnectionStatus>('offline');
   readonly messages$ = new Subject<MultiplayerMessage>();
+  readonly diagnostics$=new BehaviorSubject<ConnectionDiagnostics>({webrtcState:'none',iceState:'none',dataChannelState:'none',signalingState:'idle',roomCode:null,role:null,protocolVersion:NETWORK_CONFIG.protocolVersion});
 
   private peer: RTCPeerConnection | null = null;
   private channel: RTCDataChannel | null = null;
+  constructor(private signaling:SignalingClientService){signaling.state$.subscribe(s=>this.diagnostics$.next({...this.diagnostics$.value,signalingState:s.status,roomCode:s.roomCode,role:s.role}));}
+
+  async createAutomatedHostConnection():Promise<string>{const created=firstValueFrom(this.signaling.messages$.pipe(filter(m=>m.type==='room-created')));await this.signaling.createRoom();const room=(await created).roomCode;await firstValueFrom(this.signaling.messages$.pipe(filter(m=>m.type==='peer-joined'&&m.roomCode===room)));const offer=JSON.parse(await this.createHostOffer()) as RTCSessionDescriptionInit;const answer=firstValueFrom(this.signaling.messages$.pipe(filter(m=>m.type==='answer'&&m.roomCode===room)));this.signaling.send({type:'offer',roomCode:room,sdp:offer});const answerMessage=await answer;if(answerMessage.type!=='answer')throw new Error('Signaling server returned an invalid answer.');await this.acceptAnswer(JSON.stringify(answerMessage.sdp));return room;}
+
+  async joinAutomatedConnection(roomCode:string):Promise<void>{const offerPromise=firstValueFrom(this.signaling.messages$.pipe(filter(m=>m.type==='offer')));await this.signaling.joinRoom(roomCode);const offer=await offerPromise;const answer=JSON.parse(await this.joinOffer(JSON.stringify(offer.sdp))) as RTCSessionDescriptionInit;this.signaling.send({type:'answer',roomCode:offer.roomCode,sdp:answer});}
+  async retryAutomatedHostConnection():Promise<string>{this.close();await new Promise(resolve=>setTimeout(resolve,NETWORK_CONFIG.signaling.reconnectDelayMs));return this.createAutomatedHostConnection();}
+  async retryAutomatedGuestConnection(roomCode:string):Promise<void>{this.close();await new Promise(resolve=>setTimeout(resolve,NETWORK_CONFIG.signaling.reconnectDelayMs));return this.joinAutomatedConnection(roomCode);}
 
   async createHostOffer(): Promise<string> {
     this.close();
@@ -55,6 +65,7 @@ export class MultiplayerService {
   }
 
   close(): void {
+    this.signaling.leave();
     this.channel?.close();
     this.peer?.close();
     this.channel = null;
@@ -69,6 +80,7 @@ export class MultiplayerService {
       iceServers: [...NETWORK_CONFIG.iceServers]
     });
     peer.onconnectionstatechange = () => {
+      this.updateDiagnostics(peer);
       if (peer.connectionState === 'connected') {
         this.status$.next('connected');
       } else if (peer.connectionState === 'failed' || peer.connectionState === 'disconnected') {
@@ -77,6 +89,7 @@ export class MultiplayerService {
         this.status$.next('closed');
       }
     };
+    peer.oniceconnectionstatechange=()=>this.updateDiagnostics(peer);
     this.peer = peer;
     return peer;
   }
@@ -84,9 +97,10 @@ export class MultiplayerService {
   private bindChannel(channel: RTCDataChannel): void {
     channel.onopen = () => {
       this.status$.next('connected');
+      this.updateDiagnostics();
     };
-    channel.onclose = () => this.status$.next('closed');
-    channel.onerror = () => this.status$.next('failed');
+    channel.onclose = () => {this.status$.next('closed');this.updateDiagnostics();};
+    channel.onerror = () => {this.status$.next('failed');this.updateDiagnostics();};
     channel.onmessage = (event: MessageEvent<string>) => {
       const message = parseNetworkMessage(event.data);
       if (message) {
@@ -112,6 +126,7 @@ export class MultiplayerService {
       peer.addEventListener('icegatheringstatechange', handleStateChange);
     });
   }
+  private updateDiagnostics(peer=this.peer){this.diagnostics$.next({...this.diagnostics$.value,webrtcState:peer?.connectionState??'none',iceState:peer?.iceConnectionState??'none',dataChannelState:this.channel?.readyState??'none'});}
 }
 
 export function parseMultiplayerMessage(text: string): MultiplayerMessage | null {

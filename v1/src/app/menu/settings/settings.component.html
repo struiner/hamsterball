@@ -15,6 +15,14 @@
     <label class="row"><input type="checkbox" [(ngModel)]="settings.accessibility.reducedMotion" (change)="save()"> Reduced motion</label>
     <label class="row"><input type="checkbox" [(ngModel)]="settings.accessibility.screenShake" (change)="save()"> Screen shake</label>
     <label class="row"><input type="checkbox" [(ngModel)]="settings.accessibility.highContrastUi" (change)="save()"> High contrast UI</label>
+    <label class="row"><input type="checkbox" [(ngModel)]="settings.debugOverlay" (change)="save()"> Performance/debug overlay (F3)</label>
+    <h2>Vertical play</h2>
+    <label>Height badges <select [(ngModel)]="settings.heightBadges.mode" (change)="save()"><option value="always">Always</option><option value="on-change">On height change</option><option value="off">Off</option></select></label>
+    <label>Transition hints <select [(ngModel)]="settings.verticalEffects.transitionHints" (change)="save()"><option value="normal">Normal</option><option value="reduced">Reduced</option><option value="off">Off</option></select></label>
+    <label>Height mismatch feedback <select [(ngModel)]="settings.verticalEffects.heightMismatchFeedback" (change)="save()"><option value="normal">Normal</option><option value="reduced">Reduced</option><option value="off">Off</option></select></label>
+    <label>Bounce shake <select [(ngModel)]="settings.verticalEffects.bounceShake" (change)="save()"><option value="normal">Normal</option><option value="reduced">Reduced</option><option value="off">Off</option></select></label>
+    <label class="row"><input type="checkbox" [(ngModel)]="settings.showVerticalStatsAfterMatch" (change)="save()"> Show vertical stats after matches</label>
+    <button type="button" (click)="resetVerticalTutorial()">Reset vertical-map tutorial</button>
 
     <h2>Map generation</h2>
     <label>Size <select [(ngModel)]="settings.map.size" (change)="save()"><option value="compact">Compact</option><option value="medium">Medium</option><option value="large">Large</option></select></label>

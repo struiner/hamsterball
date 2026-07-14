@@ -1,1 +1,2686 @@
 [1m[33mComponent HMR has been enabled, see https://angular.dev/hmr for more info.[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'floorTiles' is missing in type '{ width: number; height: number; seed: number; obstacles: ArenaObstacle[]; spawns: Record<PlayerId, SpawnPoint>; hidingSpots: ({ id: string; ... 4 more ...; type: "rug"; } | { ...; } | { ...; })[]; }' but required in type 'ArenaState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/arena-generation.system.ts:167:2:
+[37m      167 │   [32mreturn[37m {
+          ╵   [32m~~~~~~[0m
+
+  'floorTiles' is declared here.
+
+    src/app/game/models/arena.model.ts:56:2:
+[37m      56 │   [32mfloorTiles[37m: FloorPlacement[];
+         ╵   [32m~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'requireMapGenerator'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:75:82:
+[37m      75 │ ...tings){const map=new ([32mrequireMapGenerator[37m())().generateMap(sett...
+         ╵                          [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2552: Cannot find name 'generatedMapToArena'. Did you mean 'generateArena'?[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:75:136:
+[37m      75 │ ...rator())().generateMap(settings);return [32mgeneratedMapToArena[37m(map);}
+         ╵                                            [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:31:33:
+[37m      31 │     for (const obstacle of state.[32marena[37m.obstacles) {
+         ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:32:56:
+[37m      32 │ ...ectToMinimap(obstacle, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:32:75:
+[37m      32 │ ...ctToMinimap(obstacle, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:37:29:
+[37m      37 │     for (const spot of state.[32marena[37m.hidingSpots) {
+         ╵                              [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:38:52:
+[37m      38 │ ...ectRectToMinimap(spot, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:38:71:
+[37m      38 │ ...ctRectToMinimap(spot, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:46:63:
+[37m      46 │ ...ap(pickup.x, pickup.y, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:46:82:
+[37m      46 │ ...p(pickup.x, pickup.y, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:51:68:
+[37m      51 │ ...tToMinimap(cameras.p1, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:51:87:
+[37m      51 │ ...meras.p1, state.arena.width, state.[32marena[37m.height, map), '#55b7ff');
+         ╵                                       [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:52:68:
+[37m      52 │ ...tToMinimap(cameras.p2, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:52:87:
+[37m      52 │ ...meras.p2, state.arena.width, state.[32marena[37m.height, map), '#ff73b7');
+         ╵                                       [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:67:61:
+[37m      67 │ ...ap(player.x, player.y, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:67:80:
+[37m      67 │ ...p(player.x, player.y, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:10:33:
+[37m      10 │     context.fillRect(0, 0, state.[32marena[37m.width, state.arena.height);
+         ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:10:52:
+[37m      10 │     context.fillRect(0, 0, state.arena.width, state.[32marena[37m.height);
+         ╵                                                     [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:12:29:
+[37m      12 │     for (const tile of state.[32marena[37m.floorTiles) {
+         ╵                              [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:18:31:
+[37m      18 │     for (let x = 0; x <= state.[32marena[37m.width; x += 80) {
+         ╵                                [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:21:30:
+[37m      21 │       context.lineTo(x, state.[32marena[37m.height);
+         ╵                               [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:24:31:
+[37m      24 │     for (let y = 0; y <= state.[32marena[37m.height; y += 80) {
+         ╵                                [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:27:27:
+[37m      27 │       context.lineTo(state.[32marena[37m.width, y);
+         ╵                            [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:38:33:
+[37m      38 │     for (const obstacle of state.[32marena[37m.obstacles) {
+         ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2367: This comparison appears to be unintentional because the types '"health" | "max-heart" | "speed" | undefined' and '"maxheart"' have no overlap.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:76:47:
+[37m      76 │ ...,pickup.x,y); if([32mpickup.boosterId==='maxheart'[37m){context.fillSty...
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2353: Object literal may only specify known properties, and 'arena' does not exist in type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:59:118:
+[37m      59 │ ...p);return{tick:0,elapsedMs:0,[32marena[37m,players:{p1:createPlayer('p1...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2353: Object literal may only specify known properties, and 'arena' does not exist in type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:67:4:
+[37m      67 │     [32marena[37m,
+         ╵     [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'speedBoostTimerMs' is missing in type '{ id: PlayerId; name: string; color: PlayerColor; x: number; y: number; vx: number; vy: number; radius: number; aimX: number; aimY: number; hp: number; maxHp: number; score: number; ... 6 more ...; animation: { ...; }; }' but required in type 'PlayerState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:88:2:
+[37m      88 │   [32mreturn[37m {
+         ╵   [32m~~~~~~[0m
+
+  'speedBoostTimerMs' is declared here.
+
+    src/app/game/models/player.model.ts:37:2:
+[37m      37 │   [32mspeedBoostTimerMs[37m: number;
+         ╵   [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type '{ id: string; x: number; y: number; weaponType: "bubble" | "jam" | "crumb"; respawnMs: number; }' is not assignable to parameter of type 'PickupSpawn'.
+  Type '{ id: string; x: number; y: number; weaponType: "bubble" | "jam" | "crumb"; respawnMs: number; }' is missing the following properties from type 'PickupSpawn': kind, radius, tags[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/map-generation.service.ts:19:281:
+[37m      19 │ ...awns.push([32m{id:`pickup-${weapon}-${i}`,x,y,weaponType:weapon,res[37m...
+         ╵              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2322: Type '{ x: number; y: number; weaponId: WeaponId | undefined; }[]' is not assignable to type '{ x: number; y: number; weaponId: WeaponId; kind?: "weapon" | "booster" | undefined; boosterId?: "health" | "shield" | "maxheart" | undefined; }[]'.
+  Type '{ x: number; y: number; weaponId: WeaponId | undefined; }' is not assignable to type '{ x: number; y: number; weaponId: WeaponId; kind?: "weapon" | "booster" | undefined; boosterId?: "health" | "shield" | "maxheart" | undefined; }'.
+    Types of property 'weaponId' are incompatible.
+      Type 'WeaponId | undefined' is not assignable to type 'WeaponId'.
+        Type 'undefined' is not assignable to type 'WeaponId'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/arena-generation.system.ts:51:8:
+[37m      51 │   const [32mdata[37m: Array<{ x: number; y: number; weaponId: WeaponId; ki...
+         ╵         [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2322: Type '{ id: string; x: number; y: number; radius: number; weaponId: WeaponId; kind: "weapon" | "booster"; boosterId: "health" | "shield" | "maxheart" | undefined; taken: false; respawnTimerMs: number; bobMs: number; }[]' is not assignable to type 'PickupState[]'.
+  Type '{ id: string; x: number; y: number; radius: number; weaponId: WeaponId; kind: "weapon" | "booster"; boosterId: "health" | "shield" | "maxheart" | undefined; taken: false; respawnTimerMs: number; bobMs: number; }' is not assignable to type 'PickupState'.
+    Types of property 'boosterId' are incompatible.
+      Type '"health" | "shield" | "maxheart" | undefined' is not assignable to type 'BoosterPickupType | undefined'.
+        Type '"maxheart"' is not assignable to type 'BoosterPickupType | undefined'. Did you mean '"max-heart"'?[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/arena-generation.system.ts:62:2:
+[37m      62 │   [32mreturn[37m data.map((pickup, index) => ({
+         ╵   [32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/minimap.system.ts:14:52:
+[37m      14 │ ...ayer.x - viewportWidth / 2, 0, state.[32marena[37m.width - viewportWidth),
+         ╵                                         [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/minimap.system.ts:15:53:
+[37m      15 │ ...r.y - viewportHeight / 2, 0, state.[32marena[37m.height - viewportHeight),
+         ╵                                       [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:48:12:
+[37m      48 │       state.[32marena[37m.width,
+         ╵             [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:49:12:
+[37m      49 │       state.[32marena[37m.height,
+         ╵             [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:50:12:
+[37m      50 │       state.[32marena[37m.obstacles
+         ╵             [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:59:15:
+[37m      59 │   return state.[32marena[37m.hidingSpots.some((spot) => pointInRect(player...
+         ╵                [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'spot' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:59:39:
+[37m      59 │ ...state.arena.hidingSpots.some(([32mspot[37m) => pointInRect(player.x, pl...
+         ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2367: This comparison appears to be unintentional because the types 'BoosterPickupType | undefined' and '"maxheart"' have no overlap.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/pickup.system.ts:28:14:
+[37m      28 │           if ([32mpickup.boosterId === 'maxheart'[37m) { player.maxHp = Ma...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2367: This comparison appears to be unintentional because the types 'BoosterPickupType | undefined' and '"maxheart"' have no overlap.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/pickup.system.ts:33:32:
+[37m      33 │ ...espawnTimerMs = [32mpickup.boosterId === 'maxheart'[37m ? 24000 : picku...
+         ╵                    [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/respawn.system.ts:21:22:
+[37m      21 │   const spawn = state.[32marena[37m.spawns[playerId];
+         ╵                       [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:84:27:
+[37m      84 │     const obstacle = state.[32marena[37m.obstacles.find((candidate) =>
+         ╵                            [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'candidate' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:84:49:
+[37m      84 │     const obstacle = state.arena.obstacles.find(([32mcandidate[37m) =>
+         ╵                                                  [32m~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:134:27:
+[37m      134 │       projectile.x > state.[32marena[37m.width + 80 ||
+          ╵                            [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:135:27:
+[37m      135 │       projectile.y > state.[32marena[37m.height + 80
+          ╵                            [32m~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:31:33:
+[37m      31 │     for (const obstacle of state.[32marena[37m.obstacles) {
+         ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:32:56:
+[37m      32 │ ...ectToMinimap(obstacle, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:32:75:
+[37m      32 │ ...ctToMinimap(obstacle, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:37:29:
+[37m      37 │     for (const spot of state.[32marena[37m.hidingSpots) {
+         ╵                              [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:38:52:
+[37m      38 │ ...ectRectToMinimap(spot, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:38:71:
+[37m      38 │ ...ctRectToMinimap(spot, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:46:63:
+[37m      46 │ ...ap(pickup.x, pickup.y, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:46:82:
+[37m      46 │ ...p(pickup.x, pickup.y, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:51:68:
+[37m      51 │ ...tToMinimap(cameras.p1, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:51:87:
+[37m      51 │ ...meras.p1, state.arena.width, state.[32marena[37m.height, map), '#55b7ff');
+         ╵                                       [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:52:68:
+[37m      52 │ ...tToMinimap(cameras.p2, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:52:87:
+[37m      52 │ ...meras.p2, state.arena.width, state.[32marena[37m.height, map), '#ff73b7');
+         ╵                                       [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:67:61:
+[37m      67 │ ...ap(player.x, player.y, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:67:80:
+[37m      67 │ ...p(player.x, player.y, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:10:33:
+[37m      10 │     context.fillRect(0, 0, state.[32marena[37m.width, state.arena.height);
+         ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:10:52:
+[37m      10 │     context.fillRect(0, 0, state.arena.width, state.[32marena[37m.height);
+         ╵                                                     [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:12:29:
+[37m      12 │     for (const tile of state.[32marena[37m.floorTiles) {
+         ╵                              [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:18:31:
+[37m      18 │     for (let x = 0; x <= state.[32marena[37m.width; x += 80) {
+         ╵                                [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:21:30:
+[37m      21 │       context.lineTo(x, state.[32marena[37m.height);
+         ╵                               [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:24:31:
+[37m      24 │     for (let y = 0; y <= state.[32marena[37m.height; y += 80) {
+         ╵                                [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:27:27:
+[37m      27 │       context.lineTo(state.[32marena[37m.width, y);
+         ╵                            [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:38:33:
+[37m      38 │     for (const obstacle of state.[32marena[37m.obstacles) {
+         ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2367: This comparison appears to be unintentional because the types '"health" | "max-heart" | "speed" | undefined' and '"maxheart"' have no overlap.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:76:47:
+[37m      76 │ ...,pickup.x,y); if([32mpickup.boosterId==='maxheart'[37m){context.fillSty...
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2353: Object literal may only specify known properties, and 'arena' does not exist in type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:59:118:
+[37m      59 │ ...p);return{tick:0,elapsedMs:0,[32marena[37m,players:{p1:createPlayer('p1...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2353: Object literal may only specify known properties, and 'arena' does not exist in type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:67:4:
+[37m      67 │     [32marena[37m,
+         ╵     [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'speedBoostTimerMs' is missing in type '{ id: PlayerId; name: string; color: PlayerColor; x: number; y: number; vx: number; vy: number; radius: number; aimX: number; aimY: number; hp: number; maxHp: number; score: number; ... 6 more ...; animation: { ...; }; }' but required in type 'PlayerState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:88:2:
+[37m      88 │   [32mreturn[37m {
+         ╵   [32m~~~~~~[0m
+
+  'speedBoostTimerMs' is declared here.
+
+    src/app/game/models/player.model.ts:37:2:
+[37m      37 │   [32mspeedBoostTimerMs[37m: number;
+         ╵   [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/minimap.system.ts:14:52:
+[37m      14 │ ...ayer.x - viewportWidth / 2, 0, state.[32marena[37m.width - viewportWidth),
+         ╵                                         [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/minimap.system.ts:15:53:
+[37m      15 │ ...r.y - viewportHeight / 2, 0, state.[32marena[37m.height - viewportHeight),
+         ╵                                       [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:48:12:
+[37m      48 │       state.[32marena[37m.width,
+         ╵             [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:49:12:
+[37m      49 │       state.[32marena[37m.height,
+         ╵             [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:50:12:
+[37m      50 │       state.[32marena[37m.obstacles
+         ╵             [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:59:15:
+[37m      59 │   return state.[32marena[37m.hidingSpots.some((spot) => pointInRect(player...
+         ╵                [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'spot' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:59:39:
+[37m      59 │ ...state.arena.hidingSpots.some(([32mspot[37m) => pointInRect(player.x, pl...
+         ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2367: This comparison appears to be unintentional because the types 'BoosterPickupType | undefined' and '"maxheart"' have no overlap.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/pickup.system.ts:28:14:
+[37m      28 │           if ([32mpickup.boosterId === 'maxheart'[37m) { player.maxHp = Ma...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2367: This comparison appears to be unintentional because the types 'BoosterPickupType | undefined' and '"maxheart"' have no overlap.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/pickup.system.ts:33:32:
+[37m      33 │ ...espawnTimerMs = [32mpickup.boosterId === 'maxheart'[37m ? 24000 : picku...
+         ╵                    [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/respawn.system.ts:21:22:
+[37m      21 │   const spawn = state.[32marena[37m.spawns[playerId];
+         ╵                       [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:84:27:
+[37m      84 │     const obstacle = state.[32marena[37m.obstacles.find((candidate) =>
+         ╵                            [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'candidate' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:84:49:
+[37m      84 │     const obstacle = state.arena.obstacles.find(([32mcandidate[37m) =>
+         ╵                                                  [32m~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:134:27:
+[37m      134 │       projectile.x > state.[32marena[37m.width + 80 ||
+          ╵                            [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:135:27:
+[37m      135 │       projectile.y > state.[32marena[37m.height + 80
+          ╵                            [32m~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:31:33:
+[37m      31 │     for (const obstacle of state.[32marena[37m.obstacles) {
+         ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:32:56:
+[37m      32 │ ...ectToMinimap(obstacle, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:32:75:
+[37m      32 │ ...ctToMinimap(obstacle, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:37:29:
+[37m      37 │     for (const spot of state.[32marena[37m.hidingSpots) {
+         ╵                              [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:38:52:
+[37m      38 │ ...ectRectToMinimap(spot, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:38:71:
+[37m      38 │ ...ctRectToMinimap(spot, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:46:63:
+[37m      46 │ ...ap(pickup.x, pickup.y, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:46:82:
+[37m      46 │ ...p(pickup.x, pickup.y, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:51:68:
+[37m      51 │ ...tToMinimap(cameras.p1, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:51:87:
+[37m      51 │ ...meras.p1, state.arena.width, state.[32marena[37m.height, map), '#55b7ff');
+         ╵                                       [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:52:68:
+[37m      52 │ ...tToMinimap(cameras.p2, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:52:87:
+[37m      52 │ ...meras.p2, state.arena.width, state.[32marena[37m.height, map), '#ff73b7');
+         ╵                                       [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:67:61:
+[37m      67 │ ...ap(player.x, player.y, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:67:80:
+[37m      67 │ ...p(player.x, player.y, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:10:33:
+[37m      10 │     context.fillRect(0, 0, state.[32marena[37m.width, state.arena.height);
+         ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:10:52:
+[37m      10 │     context.fillRect(0, 0, state.arena.width, state.[32marena[37m.height);
+         ╵                                                     [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:12:29:
+[37m      12 │     for (const tile of state.[32marena[37m.floorTiles) {
+         ╵                              [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:18:31:
+[37m      18 │     for (let x = 0; x <= state.[32marena[37m.width; x += 80) {
+         ╵                                [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:21:30:
+[37m      21 │       context.lineTo(x, state.[32marena[37m.height);
+         ╵                               [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:24:31:
+[37m      24 │     for (let y = 0; y <= state.[32marena[37m.height; y += 80) {
+         ╵                                [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:27:27:
+[37m      27 │       context.lineTo(state.[32marena[37m.width, y);
+         ╵                            [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:38:33:
+[37m      38 │     for (const obstacle of state.[32marena[37m.obstacles) {
+         ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2367: This comparison appears to be unintentional because the types '"health" | "max-heart" | "speed" | undefined' and '"maxheart"' have no overlap.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:76:47:
+[37m      76 │ ...,pickup.x,y); if([32mpickup.boosterId==='maxheart'[37m){context.fillSty...
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/minimap.system.ts:14:52:
+[37m      14 │ ...ayer.x - viewportWidth / 2, 0, state.[32marena[37m.width - viewportWidth),
+         ╵                                         [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/minimap.system.ts:15:53:
+[37m      15 │ ...r.y - viewportHeight / 2, 0, state.[32marena[37m.height - viewportHeight),
+         ╵                                       [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:48:12:
+[37m      48 │       state.[32marena[37m.width,
+         ╵             [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:49:12:
+[37m      49 │       state.[32marena[37m.height,
+         ╵             [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:50:12:
+[37m      50 │       state.[32marena[37m.obstacles
+         ╵             [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:59:15:
+[37m      59 │   return state.[32marena[37m.hidingSpots.some((spot) => pointInRect(player...
+         ╵                [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'spot' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:59:39:
+[37m      59 │ ...state.arena.hidingSpots.some(([32mspot[37m) => pointInRect(player.x, pl...
+         ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2367: This comparison appears to be unintentional because the types 'BoosterPickupType | undefined' and '"maxheart"' have no overlap.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/pickup.system.ts:28:14:
+[37m      28 │           if ([32mpickup.boosterId === 'maxheart'[37m) { player.maxHp = Ma...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2367: This comparison appears to be unintentional because the types 'BoosterPickupType | undefined' and '"maxheart"' have no overlap.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/pickup.system.ts:33:32:
+[37m      33 │ ...espawnTimerMs = [32mpickup.boosterId === 'maxheart'[37m ? 24000 : picku...
+         ╵                    [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/respawn.system.ts:21:22:
+[37m      21 │   const spawn = state.[32marena[37m.spawns[playerId];
+         ╵                       [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:84:27:
+[37m      84 │     const obstacle = state.[32marena[37m.obstacles.find((candidate) =>
+         ╵                            [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'candidate' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:84:49:
+[37m      84 │     const obstacle = state.arena.obstacles.find(([32mcandidate[37m) =>
+         ╵                                                  [32m~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:134:27:
+[37m      134 │       projectile.x > state.[32marena[37m.width + 80 ||
+          ╵                            [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:135:27:
+[37m      135 │       projectile.y > state.[32marena[37m.height + 80
+          ╵                            [32m~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:31:33:
+[37m      31 │     for (const obstacle of state.[32marena[37m.obstacles) {
+         ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:32:56:
+[37m      32 │ ...ectToMinimap(obstacle, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:32:75:
+[37m      32 │ ...ctToMinimap(obstacle, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:37:29:
+[37m      37 │     for (const spot of state.[32marena[37m.hidingSpots) {
+         ╵                              [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:38:52:
+[37m      38 │ ...ectRectToMinimap(spot, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:38:71:
+[37m      38 │ ...ctRectToMinimap(spot, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:46:63:
+[37m      46 │ ...ap(pickup.x, pickup.y, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:46:82:
+[37m      46 │ ...p(pickup.x, pickup.y, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:51:68:
+[37m      51 │ ...tToMinimap(cameras.p1, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:51:87:
+[37m      51 │ ...meras.p1, state.arena.width, state.[32marena[37m.height, map), '#55b7ff');
+         ╵                                       [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:52:68:
+[37m      52 │ ...tToMinimap(cameras.p2, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:52:87:
+[37m      52 │ ...meras.p2, state.arena.width, state.[32marena[37m.height, map), '#ff73b7');
+         ╵                                       [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:67:61:
+[37m      67 │ ...ap(player.x, player.y, state.[32marena[37m.width, state.arena.height, m...
+         ╵                                 [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/minimap-renderer.ts:67:80:
+[37m      67 │ ...p(player.x, player.y, state.arena.width, state.[32marena[37m.height, map);
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:10:33:
+[37m      10 │     context.fillRect(0, 0, state.[32marena[37m.width, state.arena.height);
+         ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:10:52:
+[37m      10 │     context.fillRect(0, 0, state.arena.width, state.[32marena[37m.height);
+         ╵                                                     [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:12:29:
+[37m      12 │     for (const tile of state.[32marena[37m.floorTiles) {
+         ╵                              [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:18:31:
+[37m      18 │     for (let x = 0; x <= state.[32marena[37m.width; x += 80) {
+         ╵                                [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:21:30:
+[37m      21 │       context.lineTo(x, state.[32marena[37m.height);
+         ╵                               [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:24:31:
+[37m      24 │     for (let y = 0; y <= state.[32marena[37m.height; y += 80) {
+         ╵                                [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:27:27:
+[37m      27 │       context.lineTo(state.[32marena[37m.width, y);
+         ╵                            [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'arena' does not exist on type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:38:33:
+[37m      38 │     for (const obstacle of state.[32marena[37m.obstacles) {
+         ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2367: This comparison appears to be unintentional because the types '"health" | "max-heart" | "speed" | undefined' and '"maxheart"' have no overlap.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:76:47:
+[37m      76 │ ...,pickup.x,y); if([32mpickup.boosterId==='maxheart'[37m){context.fillSty...
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type 'CollisionRect[]' is not assignable to parameter of type 'readonly ArenaObstacle[]'.
+  Property 'type' is missing in type 'CollisionRect' but required in type 'ArenaObstacle'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:50:6:
+[37m      50 │       [32mstate.map.collisionRects[37m
+         ╵       [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  'type' is declared here.
+
+    src/app/game/models/arena.model.ts:23:2:
+[37m      23 │   [32mtype[37m: ObstacleType;
+         ╵   [32m~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2367: This comparison appears to be unintentional because the types '"health" | "max-heart" | "speed" | undefined' and '"maxheart"' have no overlap.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/renderers/world-renderer.ts:64:47:
+[37m      64 │ ...,pickup.x,y); if([32mpickup.boosterId==='maxheart'[37m){context.fillSty...
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type 'CollisionRect[]' is not assignable to parameter of type 'readonly ArenaObstacle[]'.
+  Property 'type' is missing in type 'CollisionRect' but required in type 'ArenaObstacle'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:50:6:
+[37m      50 │       [32mstate.map.collisionRects[37m
+         ╵       [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  'type' is declared here.
+
+    src/app/game/models/arena.model.ts:23:2:
+[37m      23 │   [32mtype[37m: ObstacleType;
+         ╵   [32m~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type 'CollisionRect[]' is not assignable to parameter of type 'readonly ArenaObstacle[]'.
+  Property 'type' is missing in type 'CollisionRect' but required in type 'ArenaObstacle'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:50:6:
+[37m      50 │       [32mstate.map.collisionRects[37m
+         ╵       [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  'type' is declared here.
+
+    src/app/game/models/arena.model.ts:23:2:
+[37m      23 │   [32mtype[37m: ObstacleType;
+         ╵   [32m~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type 'CollisionRect[]' is not assignable to parameter of type 'readonly ArenaObstacle[]'.
+  Property 'type' is missing in type 'CollisionRect' but required in type 'ArenaObstacle'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/movement.system.ts:50:6:
+[37m      50 │       [32mstate.map.collisionRects[37m
+         ╵       [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  'type' is declared here.
+
+    src/app/game/models/arena.model.ts:23:2:
+[37m      23 │   [32mtype[37m: ObstacleType;
+         ╵   [32m~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'zones' is missing in type '{ id: string; seed: number; theme: MapTheme; width: number; height: number; tileSize: number; floorLayers: never[]; objectLayers: never[]; collisionRects: never[]; hidingZones: never[]; playerSpawns: ({ ...; } | { ...; })[]; pickupSpawns: never[]; minimap: { ...; }; }' but required in type 'GeneratedMap'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/map-generation.service.ts:14:138:
+[37m      14 │ ...rng=new SeededRandom(o.seed), [32mmap[37m:GeneratedMap={id:`${o.theme}-...
+         ╵                                  [32m~~~[0m
+
+  'zones' is declared here.
+
+    src/app/game/models/map.model.ts:16:409:
+[37m      16 │ ...pawns: PickupSpawn[]; minimap:MinimapMetadata; [32mzones[37m:RoomZone[]; }
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'zones' is missing in type '{ id: string; seed: number; collisionRects: CollisionRect[]; hidingZones: never[]; theme: MapTheme; minimap: { backgroundColor: string; obstacleColor: string; hidingColor: string; p1Color: string; p2Color: string; }; ... 11 more ...; editorMetadata: { gridVisible: boolean; snapToGrid: boolean; selectedLayer: string;...' but required in type 'GeneratedMap'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/map-library.service.ts:11:147:
+[37m      11 │ ... map not found: ${id}`);const [32mmap[37m:GeneratedMap={...d,id:d.id,se...
+         ╵                                  [32m~~~[0m
+
+  'zones' is declared here.
+
+    src/app/game/models/map.model.ts:16:409:
+[37m      16 │ ...pawns: PickupSpawn[]; minimap:MinimapMetadata; [32mzones[37m:RoomZone[]; }
+         ╵                                                   [32m~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'zones' is missing in type '{ id: string; seed: number; theme: MapTheme; width: number; height: number; tileSize: number; floorLayers: never[]; objectLayers: never[]; collisionRects: never[]; hidingZones: never[]; playerSpawns: ({ ...; } | { ...; })[]; pickupSpawns: never[]; minimap: { ...; }; }' but required in type 'GeneratedMap'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/map-generation.service.ts:14:138:
+[37m      14 │ ...rng=new SeededRandom(o.seed), [32mmap[37m:GeneratedMap={id:`${o.theme}-...
+         ╵                                  [32m~~~[0m
+
+  'zones' is declared here.
+
+    src/app/game/models/map.model.ts:16:409:
+[37m      16 │ ...pawns: PickupSpawn[]; minimap:MinimapMetadata; [32mzones[37m:RoomZone[]; }
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'zones' is missing in type '{ id: string; seed: number; collisionRects: CollisionRect[]; hidingZones: never[]; theme: MapTheme; minimap: { backgroundColor: string; obstacleColor: string; hidingColor: string; p1Color: string; p2Color: string; }; ... 11 more ...; editorMetadata: { gridVisible: boolean; snapToGrid: boolean; selectedLayer: string;...' but required in type 'GeneratedMap'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/map-library.service.ts:11:147:
+[37m      11 │ ... map not found: ${id}`);const [32mmap[37m:GeneratedMap={...d,id:d.id,se...
+         ╵                                  [32m~~~[0m
+
+  'zones' is declared here.
+
+    src/app/game/models/map.model.ts:16:409:
+[37m      16 │ ...pawns: PickupSpawn[]; minimap:MinimapMetadata; [32mzones[37m:RoomZone[]; }
+         ╵                                                   [32m~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'zones' is missing in type '{ id: string; seed: number; theme: MapTheme; width: number; height: number; tileSize: number; floorLayers: never[]; objectLayers: never[]; collisionRects: never[]; hidingZones: never[]; playerSpawns: ({ ...; } | { ...; })[]; pickupSpawns: never[]; minimap: { ...; }; }' but required in type 'GeneratedMap'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/map-generation.service.ts:14:138:
+[37m      14 │ ...rng=new SeededRandom(o.seed), [32mmap[37m:GeneratedMap={id:`${o.theme}-...
+         ╵                                  [32m~~~[0m
+
+  'zones' is declared here.
+
+    src/app/game/models/map.model.ts:16:409:
+[37m      16 │ ...pawns: PickupSpawn[]; minimap:MinimapMetadata; [32mzones[37m:RoomZone[]; }
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'zones' is missing in type '{ id: string; seed: number; collisionRects: CollisionRect[]; hidingZones: never[]; theme: MapTheme; minimap: { backgroundColor: string; obstacleColor: string; hidingColor: string; p1Color: string; p2Color: string; }; ... 11 more ...; editorMetadata: { gridVisible: boolean; snapToGrid: boolean; selectedLayer: string;...' but required in type 'GeneratedMap'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/map-library.service.ts:12:147:
+[37m      12 │ ... map not found: ${id}`);const [32mmap[37m:GeneratedMap={...d,id:d.id,se...
+         ╵                                  [32m~~~[0m
+
+  'zones' is declared here.
+
+    src/app/game/models/map.model.ts:16:409:
+[37m      16 │ ...pawns: PickupSpawn[]; minimap:MinimapMetadata; [32mzones[37m:RoomZone[]; }
+         ╵                                                   [32m~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'zones' is missing in type '{ id: string; seed: number; theme: MapTheme; width: number; height: number; tileSize: number; floorLayers: never[]; objectLayers: never[]; collisionRects: never[]; hidingZones: never[]; playerSpawns: ({ ...; } | { ...; })[]; pickupSpawns: never[]; minimap: { ...; }; }' but required in type 'GeneratedMap'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/map-generation.service.ts:14:138:
+[37m      14 │ ...rng=new SeededRandom(o.seed), [32mmap[37m:GeneratedMap={id:`${o.theme}-...
+         ╵                                  [32m~~~[0m
+
+  'zones' is declared here.
+
+    src/app/game/models/map.model.ts:16:409:
+[37m      16 │ ...pawns: PickupSpawn[]; minimap:MinimapMetadata; [32mzones[37m:RoomZone[]; }
+         ╵                                                   [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'zones' is missing in type '{ id: string; seed: number; collisionRects: CollisionRect[]; hidingZones: never[]; theme: MapTheme; minimap: { backgroundColor: string; obstacleColor: string; hidingColor: string; p1Color: string; p2Color: string; }; ... 11 more ...; editorMetadata: { gridVisible: boolean; snapToGrid: boolean; selectedLayer: string;...' but required in type 'GeneratedMap'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/map-library.service.ts:12:147:
+[37m      12 │ ... map not found: ${id}`);const [32mmap[37m:GeneratedMap={...d,id:d.id,se...
+         ╵                                  [32m~~~[0m
+
+  'zones' is declared here.
+
+    src/app/game/models/map.model.ts:16:409:
+[37m      16 │ ...pawns: PickupSpawn[]; minimap:MinimapMetadata; [32mzones[37m:RoomZone[]; }
+         ╵                                                   [32m~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'zones' is missing in type '{ id: string; seed: number; collisionRects: CollisionRect[]; hidingZones: never[]; theme: MapTheme; minimap: { backgroundColor: string; obstacleColor: string; hidingColor: string; p1Color: string; p2Color: string; }; ... 11 more ...; editorMetadata: { gridVisible: boolean; snapToGrid: boolean; selectedLayer: string;...' but required in type 'GeneratedMap'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/map-library.service.ts:12:147:
+[37m      12 │ ... map not found: ${id}`);const [32mmap[37m:GeneratedMap={...d,id:d.id,se...
+         ╵                                  [32m~~~[0m
+
+  'zones' is declared here.
+
+    src/app/game/models/map.model.ts:16:409:
+[37m      16 │ ...pawns: PickupSpawn[]; minimap:MinimapMetadata; [32mzones[37m:RoomZone[]; }
+         ╵                                                   [32m~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'type' comes from an index signature, so it must be accessed with ['type'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:95:
+[37m      4 │ ...age|null{if(!rec(v)||typeof v.[32mtype[37m!=='string')return null;switch...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'type' comes from an index signature, so it must be accessed with ['type'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:132:
+[37m      4 │ ...'string')return null;switch(v.[32mtype[37m){case'hello':return finite(v....
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'version' comes from an index signature, so it must be accessed with ['version'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:166:
+[37m      4 │ ...{case'hello':return finite(v.[32mversion[37m)&&['host','guest'].includes...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'role' comes from an index signature, so it must be accessed with ['role'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:211:
+[37m      4 │ ...t','guest'].includes(String(v.[32mrole[37m))&&v.version===NETWORK_CONFIG...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'version' comes from an index signature, so it must be accessed with ['version'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:221:
+[37m      4 │ ....includes(String(v.role))&&v.[32mversion[37m===NETWORK_CONFIG.protocolVe...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'selection' comes from an index signature, so it must be accessed with ['selection'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:335:
+[37m      4 │ ...on':return validSelection(v.[32mselection[37m)?v as MultiplayerMessage:n...
+        ╵                                [32m~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'mapId' comes from an index signature, so it must be accessed with ['mapId'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:407:
+[37m      4 │ ...se'map-ready':return typeof v.[32mmapId[37m==='string'&&typeof v.mapHash...
+        ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'mapHash' comes from an index signature, so it must be accessed with ['mapHash'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:434:
+[37m      4 │ ...v.mapId==='string'&&typeof v.[32mmapHash[37m==='string'&&validSelection(...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'selection' comes from an index signature, so it must be accessed with ['selection'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:471:
+[37m      4 │ ...='string'&&validSelection(v.[32mselection[37m)?v as MultiplayerMessage:n...
+        ╵                                [32m~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'playerId' comes from an index signature, so it must be accessed with ['playerId'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:559:
+[37m      4 │ ...p1','p2'].includes(String(v.[32mplayerId[37m))&&finite(v.tick)&&validInp...
+        ╵                                [32m~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'tick' comes from an index signature, so it must be accessed with ['tick'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:580:
+[37m      4 │ ...String(v.playerId))&&finite(v.[32mtick[37m)&&validInput(v.input)?v as Mu...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'input' comes from an index signature, so it must be accessed with ['input'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:600:
+[37m      4 │ ...&finite(v.tick)&&validInput(v.[32minput[37m)?v as MultiplayerMessage:nul...
+        ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'tick' comes from an index signature, so it must be accessed with ['tick'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:667:
+[37m      4 │ ...ase'snapshot':return finite(v.[32mtick[37m)&&validSnapshot(v.state)?v as...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'state' comes from an index signature, so it must be accessed with ['state'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:690:
+[37m      4 │ ...nite(v.tick)&&validSnapshot(v.[32mstate[37m)?v as MultiplayerMessage:nul...
+        ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 't' comes from an index signature, so it must be accessed with ['t'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:764:
+[37m      4 │ ...ing':case'pong':return finite(v.[32mt[37m)?v as MultiplayerMessage:null;...
+        ╵                                    [32m^[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'code' comes from an index signature, so it must be accessed with ['code'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:824:
+[37m      4 │ ...l;case'error':return typeof v.[32mcode[37m==='string'&&typeof v.message=...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'message' comes from an index signature, so it must be accessed with ['message'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:850:
+[37m      4 │ ... v.code==='string'&&typeof v.[32mmessage[37m==='string'?v as Multiplayer...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'aimX' comes from an index signature, so it must be accessed with ['aimX'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:126:
+[37m      5 │ ...f v[k]==='boolean')&&finite(v.[32maimX[37m)&&finite(v.aimY);}function va...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'aimY' comes from an index signature, so it must be accessed with ['aimY'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:142:
+[37m      5 │ ...n')&&finite(v.aimX)&&finite(v.[32maimY[37m);}function validSelection(v:u...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'sourceType' comes from an index signature, so it must be accessed with ['sourceType'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:251:
+[37m      5 │ ...custom'].includes(String(v.[32msourceType[37m));}function validSnapshot(...
+        ╵                               [32m~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'mapId' comes from an index signature, so it must be accessed with ['mapId'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:323:
+[37m      5 │ ...nown){return rec(v)&&typeof v.[32mmapId[37m==='string'&&finite(v.tick)&&...
+        ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'tick' comes from an index signature, so it must be accessed with ['tick'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:350:
+[37m      5 │ ... v.mapId==='string'&&finite(v.[32mtick[37m)&&rec(v.players)&&Array.isArr...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'players' comes from an index signature, so it must be accessed with ['players'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:363:
+[37m      5 │ ...ring'&&finite(v.tick)&&rec(v.[32mplayers[37m)&&Array.isArray(v.projectil...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'projectiles' comes from an index signature, so it must be accessed with ['projectiles'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:389:
+[37m      5 │ ....players)&&Array.isArray(v.[32mprojectiles[37m)&&Array.isArray(v.pickups...
+        ╵                               [32m~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'pickups' comes from an index signature, so it must be accessed with ['pickups'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:419:
+[37m      5 │ ...rojectiles)&&Array.isArray(v.[32mpickups[37m)&&rec(v.effects);}function ...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'effects' comes from an index signature, so it must be accessed with ['effects'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:435:
+[37m      5 │ ...ay.isArray(v.pickups)&&rec(v.[32meffects[37m);}function rec(v:unknown):v...
+        ╵                                 [32m~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'type' comes from an index signature, so it must be accessed with ['type'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:95:
+[37m      4 │ ...age|null{if(!rec(v)||typeof v.[32mtype[37m!=='string')return null;switch...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'type' comes from an index signature, so it must be accessed with ['type'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:132:
+[37m      4 │ ...'string')return null;switch(v.[32mtype[37m){case'hello':return finite(v....
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'version' comes from an index signature, so it must be accessed with ['version'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:166:
+[37m      4 │ ...{case'hello':return finite(v.[32mversion[37m)&&['host','guest'].includes...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'role' comes from an index signature, so it must be accessed with ['role'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:211:
+[37m      4 │ ...t','guest'].includes(String(v.[32mrole[37m))&&v.version===NETWORK_CONFIG...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'version' comes from an index signature, so it must be accessed with ['version'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:221:
+[37m      4 │ ....includes(String(v.role))&&v.[32mversion[37m===NETWORK_CONFIG.protocolVe...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'selection' comes from an index signature, so it must be accessed with ['selection'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:335:
+[37m      4 │ ...on':return validSelection(v.[32mselection[37m)?v as MultiplayerMessage:n...
+        ╵                                [32m~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'mapId' comes from an index signature, so it must be accessed with ['mapId'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:407:
+[37m      4 │ ...se'map-ready':return typeof v.[32mmapId[37m==='string'&&typeof v.mapHash...
+        ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'mapHash' comes from an index signature, so it must be accessed with ['mapHash'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:434:
+[37m      4 │ ...v.mapId==='string'&&typeof v.[32mmapHash[37m==='string'&&validSelection(...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'selection' comes from an index signature, so it must be accessed with ['selection'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:471:
+[37m      4 │ ...='string'&&validSelection(v.[32mselection[37m)?v as MultiplayerMessage:n...
+        ╵                                [32m~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'playerId' comes from an index signature, so it must be accessed with ['playerId'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:559:
+[37m      4 │ ...p1','p2'].includes(String(v.[32mplayerId[37m))&&finite(v.tick)&&validInp...
+        ╵                                [32m~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'tick' comes from an index signature, so it must be accessed with ['tick'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:580:
+[37m      4 │ ...String(v.playerId))&&finite(v.[32mtick[37m)&&validInput(v.input)?v as Mu...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'input' comes from an index signature, so it must be accessed with ['input'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:600:
+[37m      4 │ ...&finite(v.tick)&&validInput(v.[32minput[37m)?v as MultiplayerMessage:nul...
+        ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'tick' comes from an index signature, so it must be accessed with ['tick'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:667:
+[37m      4 │ ...ase'snapshot':return finite(v.[32mtick[37m)&&validSnapshot(v.state)?v as...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'state' comes from an index signature, so it must be accessed with ['state'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:690:
+[37m      4 │ ...nite(v.tick)&&validSnapshot(v.[32mstate[37m)?v as MultiplayerMessage:nul...
+        ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 't' comes from an index signature, so it must be accessed with ['t'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:764:
+[37m      4 │ ...ing':case'pong':return finite(v.[32mt[37m)?v as MultiplayerMessage:null;...
+        ╵                                    [32m^[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'code' comes from an index signature, so it must be accessed with ['code'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:824:
+[37m      4 │ ...l;case'error':return typeof v.[32mcode[37m==='string'&&typeof v.message=...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'message' comes from an index signature, so it must be accessed with ['message'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:850:
+[37m      4 │ ... v.code==='string'&&typeof v.[32mmessage[37m==='string'?v as Multiplayer...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'aimX' comes from an index signature, so it must be accessed with ['aimX'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:126:
+[37m      5 │ ...f v[k]==='boolean')&&finite(v.[32maimX[37m)&&finite(v.aimY);}function va...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'aimY' comes from an index signature, so it must be accessed with ['aimY'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:142:
+[37m      5 │ ...n')&&finite(v.aimX)&&finite(v.[32maimY[37m);}function validSelection(v:u...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'sourceType' comes from an index signature, so it must be accessed with ['sourceType'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:251:
+[37m      5 │ ...custom'].includes(String(v.[32msourceType[37m));}function validSnapshot(...
+        ╵                               [32m~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'mapId' comes from an index signature, so it must be accessed with ['mapId'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:323:
+[37m      5 │ ...nown){return rec(v)&&typeof v.[32mmapId[37m==='string'&&finite(v.tick)&&...
+        ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'tick' comes from an index signature, so it must be accessed with ['tick'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:350:
+[37m      5 │ ... v.mapId==='string'&&finite(v.[32mtick[37m)&&rec(v.players)&&Array.isArr...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'players' comes from an index signature, so it must be accessed with ['players'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:363:
+[37m      5 │ ...ring'&&finite(v.tick)&&rec(v.[32mplayers[37m)&&Array.isArray(v.projectil...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'projectiles' comes from an index signature, so it must be accessed with ['projectiles'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:389:
+[37m      5 │ ....players)&&Array.isArray(v.[32mprojectiles[37m)&&Array.isArray(v.pickups...
+        ╵                               [32m~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'pickups' comes from an index signature, so it must be accessed with ['pickups'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:419:
+[37m      5 │ ...rojectiles)&&Array.isArray(v.[32mpickups[37m)&&rec(v.effects);}function ...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'effects' comes from an index signature, so it must be accessed with ['effects'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:435:
+[37m      5 │ ...ay.isArray(v.pickups)&&rec(v.[32meffects[37m);}function rec(v:unknown):v...
+        ╵                                 [32m~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'type' comes from an index signature, so it must be accessed with ['type'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:95:
+[37m      4 │ ...age|null{if(!rec(v)||typeof v.[32mtype[37m!=='string')return null;switch...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'type' comes from an index signature, so it must be accessed with ['type'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:132:
+[37m      4 │ ...'string')return null;switch(v.[32mtype[37m){case'hello':return finite(v....
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'version' comes from an index signature, so it must be accessed with ['version'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:166:
+[37m      4 │ ...{case'hello':return finite(v.[32mversion[37m)&&['host','guest'].includes...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'role' comes from an index signature, so it must be accessed with ['role'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:211:
+[37m      4 │ ...t','guest'].includes(String(v.[32mrole[37m))&&v.version===NETWORK_CONFIG...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'version' comes from an index signature, so it must be accessed with ['version'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:221:
+[37m      4 │ ....includes(String(v.role))&&v.[32mversion[37m===NETWORK_CONFIG.protocolVe...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'selection' comes from an index signature, so it must be accessed with ['selection'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:335:
+[37m      4 │ ...on':return validSelection(v.[32mselection[37m)?v as MultiplayerMessage:n...
+        ╵                                [32m~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'mapId' comes from an index signature, so it must be accessed with ['mapId'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:407:
+[37m      4 │ ...se'map-ready':return typeof v.[32mmapId[37m==='string'&&typeof v.mapHash...
+        ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'mapHash' comes from an index signature, so it must be accessed with ['mapHash'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:434:
+[37m      4 │ ...v.mapId==='string'&&typeof v.[32mmapHash[37m==='string'&&validSelection(...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'selection' comes from an index signature, so it must be accessed with ['selection'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:471:
+[37m      4 │ ...='string'&&validSelection(v.[32mselection[37m)?v as MultiplayerMessage:n...
+        ╵                                [32m~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'playerId' comes from an index signature, so it must be accessed with ['playerId'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:559:
+[37m      4 │ ...p1','p2'].includes(String(v.[32mplayerId[37m))&&finite(v.tick)&&validInp...
+        ╵                                [32m~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'tick' comes from an index signature, so it must be accessed with ['tick'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:580:
+[37m      4 │ ...String(v.playerId))&&finite(v.[32mtick[37m)&&validInput(v.input)?v as Mu...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'input' comes from an index signature, so it must be accessed with ['input'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:600:
+[37m      4 │ ...&finite(v.tick)&&validInput(v.[32minput[37m)?v as MultiplayerMessage:nul...
+        ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'tick' comes from an index signature, so it must be accessed with ['tick'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:667:
+[37m      4 │ ...ase'snapshot':return finite(v.[32mtick[37m)&&validSnapshot(v.state)?v as...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'state' comes from an index signature, so it must be accessed with ['state'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:690:
+[37m      4 │ ...nite(v.tick)&&validSnapshot(v.[32mstate[37m)?v as MultiplayerMessage:nul...
+        ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 't' comes from an index signature, so it must be accessed with ['t'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:764:
+[37m      4 │ ...ing':case'pong':return finite(v.[32mt[37m)?v as MultiplayerMessage:null;...
+        ╵                                    [32m^[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'code' comes from an index signature, so it must be accessed with ['code'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:824:
+[37m      4 │ ...l;case'error':return typeof v.[32mcode[37m==='string'&&typeof v.message=...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'message' comes from an index signature, so it must be accessed with ['message'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:4:850:
+[37m      4 │ ... v.code==='string'&&typeof v.[32mmessage[37m==='string'?v as Multiplayer...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'aimX' comes from an index signature, so it must be accessed with ['aimX'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:126:
+[37m      5 │ ...f v[k]==='boolean')&&finite(v.[32maimX[37m)&&finite(v.aimY);}function va...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'aimY' comes from an index signature, so it must be accessed with ['aimY'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:142:
+[37m      5 │ ...n')&&finite(v.aimX)&&finite(v.[32maimY[37m);}function validSelection(v:u...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'sourceType' comes from an index signature, so it must be accessed with ['sourceType'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:251:
+[37m      5 │ ...custom'].includes(String(v.[32msourceType[37m));}function validSnapshot(...
+        ╵                               [32m~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'mapId' comes from an index signature, so it must be accessed with ['mapId'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:323:
+[37m      5 │ ...nown){return rec(v)&&typeof v.[32mmapId[37m==='string'&&finite(v.tick)&&...
+        ╵                                  [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'tick' comes from an index signature, so it must be accessed with ['tick'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:350:
+[37m      5 │ ... v.mapId==='string'&&finite(v.[32mtick[37m)&&rec(v.players)&&Array.isArr...
+        ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'players' comes from an index signature, so it must be accessed with ['players'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:363:
+[37m      5 │ ...ring'&&finite(v.tick)&&rec(v.[32mplayers[37m)&&Array.isArray(v.projectil...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'projectiles' comes from an index signature, so it must be accessed with ['projectiles'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:389:
+[37m      5 │ ....players)&&Array.isArray(v.[32mprojectiles[37m)&&Array.isArray(v.pickups...
+        ╵                               [32m~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'pickups' comes from an index signature, so it must be accessed with ['pickups'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:419:
+[37m      5 │ ...rojectiles)&&Array.isArray(v.[32mpickups[37m)&&rec(v.effects);}function ...
+        ╵                                 [32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'effects' comes from an index signature, so it must be accessed with ['effects'].[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/network/network-message.validator.ts:5:435:
+[37m      5 │ ...ay.isArray(v.pickups)&&rec(v.[32meffects[37m);}function rec(v:unknown):v...
+        ╵                                 [32m~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'handleLifecycleMessage' does not exist on type 'GameCanvasComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:58:349:
+[37m      58 │ ...k.lifecycleMessages$.subscribe(m=>this.[32mhandleLifecycleMessage[37m(m));
+         ╵                                           [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'togglePause' does not exist on type 'GameCanvasComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:69:86:
+[37m      69 │ ...onsumePauseRequest())this.[32mtogglePause[37m();if(this.lifecycle.state...
+         ╵                              [32m~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'visualEffects' is missing in type '{ tick: number; elapsedMs: number; map: GeneratedMap; players: { p1: PlayerState; p2: PlayerState; }; pickups: PickupState[]; projectiles: never[]; splats: never[]; impacts: never[]; }' but required in type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:62:152:
+[37m      62 │ ...Spawns.find(s=>s.id==='p2')!;[32mreturn[37m{tick:0,elapsedMs:0,map,play...
+         ╵                                 [32m~~~~~~[0m
+
+  'visualEffects' is declared here.
+
+    src/app/game/models/game-state.model.ts:29:2:
+[37m      29 │   [32mvisualEffects[37m:VisualEffectState[];
+         ╵   [32m~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'visualEffects' is missing in type '{ tick: number; elapsedMs: number; map: GeneratedMap; players: { p1: PlayerState; p2: PlayerState; }; pickups: PickupState[]; projectiles: never[]; splats: never[]; impacts: never[]; }' but required in type 'GameState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:66:152:
+[37m      66 │ ...Spawns.find(s=>s.id==='p2')!;[32mreturn[37m{tick:0,elapsedMs:0,map,play...
+         ╵                                 [32m~~~~~~[0m
+
+  'visualEffects' is declared here.
+
+    src/app/game/models/game-state.model.ts:29:2:
+[37m      29 │   [32mvisualEffects[37m:VisualEffectState[];
+         ╵   [32m~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'radius' does not exist on type 'EditableItem'.
+  Property 'radius' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:384:
+[37m      6 │ ..."number" [(ngModel)]="s.item.[32mradius[37m" (change)="updateSelected()"...
+        ╵                                 [32m~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'radius' does not exist on type 'EditableItem'.
+  Property 'radius' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:384:
+[37m      6 │ ..."number" [(ngModel)]="s.item.[32mradius[37m" (change)="updateSelected()"...
+        ╵                                 [32m~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'concealment' does not exist on type 'EditableItem'.
+  Property 'concealment' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:546:
+[37m      6 │ ...p=".1" [(ngModel)]="s.item.[32mconcealment[37m" (change)="updateSelected...
+        ╵                               [32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'concealment' does not exist on type 'EditableItem'.
+  Property 'concealment' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:546:
+[37m      6 │ ...p=".1" [(ngModel)]="s.item.[32mconcealment[37m" (change)="updateSelected...
+        ╵                               [32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2729: Property 'storage' is used before its initialization.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:6:445:
+[37m      6 │ ...lt;message='';savedMaps=this.[32mstorage[37m.listMaps();private renderer...
+        ╵                                 [32m~~~~~~~[0m
+
+  'storage' is declared here.
+
+    src/app/editor/map-editor.component.ts:8:48:
+[37m      8 │ ...StateService,[32mprivate storage:MapEditorStorageService[37m,private ser...
+        ╵                 [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'width' does not exist on type 'CanvasRenderingContext2D'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:34:124:
+[37m      34 │ ...s.renderer.draw(c,this.document,this.selection,c.[32mwidth[37m,c.height);}
+         ╵                                                     [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'height' does not exist on type 'CanvasRenderingContext2D'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:34:132:
+[37m      34 │ ...s.renderer.draw(c,this.document,this.selection,c.width,c.[32mheight[37m);}
+         ╵                                                             [32m~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'radius' does not exist on type 'EditableItem'.
+  Property 'radius' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:384:
+[37m      6 │ ..."number" [(ngModel)]="s.item.[32mradius[37m" (change)="updateSelected()"...
+        ╵                                 [32m~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'radius' does not exist on type 'EditableItem'.
+  Property 'radius' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:384:
+[37m      6 │ ..."number" [(ngModel)]="s.item.[32mradius[37m" (change)="updateSelected()"...
+        ╵                                 [32m~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'concealment' does not exist on type 'EditableItem'.
+  Property 'concealment' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:546:
+[37m      6 │ ...p=".1" [(ngModel)]="s.item.[32mconcealment[37m" (change)="updateSelected...
+        ╵                               [32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'concealment' does not exist on type 'EditableItem'.
+  Property 'concealment' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:546:
+[37m      6 │ ...p=".1" [(ngModel)]="s.item.[32mconcealment[37m" (change)="updateSelected...
+        ╵                               [32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2729: Property 'storage' is used before its initialization.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:6:445:
+[37m      6 │ ...lt;message='';savedMaps=this.[32mstorage[37m.listMaps();private renderer...
+        ╵                                 [32m~~~~~~~[0m
+
+  'storage' is declared here.
+
+    src/app/editor/map-editor.component.ts:8:48:
+[37m      8 │ ...StateService,[32mprivate storage:MapEditorStorageService[37m,private ser...
+        ╵                 [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'width' does not exist on type 'CanvasRenderingContext2D'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:34:124:
+[37m      34 │ ...s.renderer.draw(c,this.document,this.selection,c.[32mwidth[37m,c.height);}
+         ╵                                                     [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'height' does not exist on type 'CanvasRenderingContext2D'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:34:132:
+[37m      34 │ ...s.renderer.draw(c,this.document,this.selection,c.width,c.[32mheight[37m);}
+         ╵                                                             [32m~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'radius' does not exist on type 'EditableItem'.
+  Property 'radius' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:384:
+[37m      6 │ ..."number" [(ngModel)]="s.item.[32mradius[37m" (change)="updateSelected()"...
+        ╵                                 [32m~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'radius' does not exist on type 'EditableItem'.
+  Property 'radius' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:384:
+[37m      6 │ ..."number" [(ngModel)]="s.item.[32mradius[37m" (change)="updateSelected()"...
+        ╵                                 [32m~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'concealment' does not exist on type 'EditableItem'.
+  Property 'concealment' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:546:
+[37m      6 │ ...p=".1" [(ngModel)]="s.item.[32mconcealment[37m" (change)="updateSelected...
+        ╵                               [32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'concealment' does not exist on type 'EditableItem'.
+  Property 'concealment' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:546:
+[37m      6 │ ...p=".1" [(ngModel)]="s.item.[32mconcealment[37m" (change)="updateSelected...
+        ╵                               [32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2729: Property 'storage' is used before its initialization.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:6:445:
+[37m      6 │ ...lt;message='';savedMaps=this.[32mstorage[37m.listMaps();private renderer...
+        ╵                                 [32m~~~~~~~[0m
+
+  'storage' is declared here.
+
+    src/app/editor/map-editor.component.ts:8:48:
+[37m      8 │ ...StateService,[32mprivate storage:MapEditorStorageService[37m,private ser...
+        ╵                 [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'width' does not exist on type 'CanvasRenderingContext2D'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:34:124:
+[37m      34 │ ...s.renderer.draw(c,this.document,this.selection,c.[32mwidth[37m,c.height);}
+         ╵                                                     [32m~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'height' does not exist on type 'CanvasRenderingContext2D'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:34:132:
+[37m      34 │ ...s.renderer.draw(c,this.document,this.selection,c.width,c.[32mheight[37m);}
+         ╵                                                             [32m~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'radius' does not exist on type 'EditableItem'.
+  Property 'radius' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:384:
+[37m      6 │ ..."number" [(ngModel)]="s.item.[32mradius[37m" (change)="updateSelected()"...
+        ╵                                 [32m~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'radius' does not exist on type 'EditableItem'.
+  Property 'radius' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:384:
+[37m      6 │ ..."number" [(ngModel)]="s.item.[32mradius[37m" (change)="updateSelected()"...
+        ╵                                 [32m~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'concealment' does not exist on type 'EditableItem'.
+  Property 'concealment' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:546:
+[37m      6 │ ...p=".1" [(ngModel)]="s.item.[32mconcealment[37m" (change)="updateSelected...
+        ╵                               [32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'concealment' does not exist on type 'EditableItem'.
+  Property 'concealment' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:546:
+[37m      6 │ ...p=".1" [(ngModel)]="s.item.[32mconcealment[37m" (change)="updateSelected...
+        ╵                               [32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'radius' does not exist on type 'EditableItem'.
+  Property 'radius' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:384:
+[37m      6 │ ..."number" [(ngModel)]="s.item.[32mradius[37m" (change)="updateSelected()"...
+        ╵                                 [32m~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'radius' does not exist on type 'EditableItem'.
+  Property 'radius' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:384:
+[37m      6 │ ..."number" [(ngModel)]="s.item.[32mradius[37m" (change)="updateSelected()"...
+        ╵                                 [32m~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'concealment' does not exist on type 'EditableItem'.
+  Property 'concealment' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:546:
+[37m      6 │ ...p=".1" [(ngModel)]="s.item.[32mconcealment[37m" (change)="updateSelected...
+        ╵                               [32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'concealment' does not exist on type 'EditableItem'.
+  Property 'concealment' does not exist on type 'FloorTilePlacement'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:546:
+[37m      6 │ ...p=".1" [(ngModel)]="s.item.[32mconcealment[37m" (change)="updateSelected...
+        ╵                               [32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:3:135:
+[37m      3 │ ...vice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+        ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'export' does not exist on type 'MapEditorComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:2:516:
+[37m      2 │ ...File($event)"><button (click)[32m="expo[37mrt()">Export</button><button ...
+        ╵                                 [32m~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:26:156:
+[37m      26 │ ...ice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'updateSelected' does not exist on type 'MapEditorComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:3:539:
+[37m      3 │ ...a.gridVisible" (change)="[32mupdateSelected[37m()"> Grid</label><label><...
+        ╵                             [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:26:156:
+[37m      26 │ ...ice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'updateSelected' does not exist on type 'MapEditorComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:3:662:
+[37m      3 │ ...showCollision" (change)="[32mupdateSelected[37m()"> Collision</label><la...
+        ╵                             [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:26:156:
+[37m      26 │ ...ice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'updateSelected' does not exist on type 'MapEditorComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:3:787:
+[37m      3 │ ...torMetadata.showHiding" (change)="[32mupdateSelected[37m()"> Hiding</label>
+        ╵                                      [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:26:156:
+[37m      26 │ ...ice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'updateSelected' does not exist on type 'MapEditorComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:187:
+[37m      6 │ ...l)]="s.item.x" (change)="[32mupdateSelected[37m()"></label><label>Y <inp...
+        ╵                             [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:26:156:
+[37m      26 │ ...ice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'updateSelected' does not exist on type 'MapEditorComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:276:
+[37m      6 │ ...l)]="s.item.y" (change)="[32mupdateSelected[37m()"></label><label *ngIf=...
+        ╵                             [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:26:156:
+[37m      26 │ ...ice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'updateSelected' does not exist on type 'MapEditorComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:408:
+[37m      6 │ ....item).radius" (change)="[32mupdateSelected[37m()"></label><label *ngIf=...
+        ╵                             [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:26:156:
+[37m      26 │ ...ice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'updateSelected' does not exist on type 'MapEditorComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:6:581:
+[37m      6 │ ...).concealment" (change)="[32mupdateSelected[37m()"></label><button class...
+        ╵                             [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:26:156:
+[37m      26 │ ...ice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2352: Conversion of type 'EditableItem' to type 'CollisionRect' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'PickupSpawn' is missing the following properties from type 'CollisionRect': w, h[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:38:68:
+[37m      38 │ ...n?.layer==='collision'?[32mthis.selection.item as CollisionRect[37m:null;}
+         ╵                           [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'code' does not exist on type 'PointerEvent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:55:158:
+[37m      55 │ ...||e.button===1||e.shiftKey||e.[32mcode[37m==='Space'){this.dragging=tru...
+         ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2322: Type 'CollisionRect' is not assignable to type 'EditableItem'.
+  Type 'CollisionRect' is not assignable to type 'FloorTilePlacement | WorldObjectPlacement | (Rect & { id: string; radius: number; concealment: number; tags: string[]; }) | PickupSpawn'.
+    Type 'CollisionRect' is not assignable to type 'Rect & { id: string; radius: number; concealment: number; tags: string[]; }'.
+      Type 'CollisionRect' is missing the following properties from type '{ id: string; radius: number; concealment: number; tags: string[]; }': radius, concealment, tags[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:55:610:
+[37m      55 │ ...on={layer:'collision',id:c.id,[32mitem[37m:c};this.changed();return;}th...
+         ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2352: Conversion of type 'EditableItem' to type 'CollisionRect' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'PickupSpawn' is missing the following properties from type 'CollisionRect': w, h[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:55:821:
+[37m      55 │ ...ollision'){const c=[32mhit.item as CollisionRect[37m;this.resizingColli...
+         ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2352: Conversion of type 'EditableItem' to type 'CollisionRect' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'PickupSpawn' is missing the following properties from type 'CollisionRect': w, h[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:56:498:
+[37m      56 │ ...ion'){const c=[32mthis.selection.item as CollisionRect[37m;resizeCollis...
+         ╵                  [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2352: Conversion of type 'EditableItem' to type 'CollisionRect' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'PickupSpawn' is missing the following properties from type 'CollisionRect': w, h[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:38:68:
+[37m      38 │ ...n?.layer==='collision'?[32mthis.selection.item as CollisionRect[37m:null;}
+         ╵                           [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'code' does not exist on type 'PointerEvent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:55:158:
+[37m      55 │ ...||e.button===1||e.shiftKey||e.[32mcode[37m==='Space'){this.dragging=tru...
+         ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2322: Type 'CollisionRect' is not assignable to type 'EditableItem'.
+  Type 'CollisionRect' is not assignable to type 'FloorTilePlacement | WorldObjectPlacement | (Rect & { id: string; radius: number; concealment: number; tags: string[]; }) | PickupSpawn'.
+    Type 'CollisionRect' is not assignable to type 'Rect & { id: string; radius: number; concealment: number; tags: string[]; }'.
+      Type 'CollisionRect' is missing the following properties from type '{ id: string; radius: number; concealment: number; tags: string[]; }': radius, concealment, tags[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:55:610:
+[37m      55 │ ...on={layer:'collision',id:c.id,[32mitem[37m:c};this.changed();return;}th...
+         ╵                                  [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2352: Conversion of type 'EditableItem' to type 'CollisionRect' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'PickupSpawn' is missing the following properties from type 'CollisionRect': w, h[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:55:821:
+[37m      55 │ ...ollision'){const c=[32mhit.item as CollisionRect[37m;this.resizingColli...
+         ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2352: Conversion of type 'EditableItem' to type 'CollisionRect' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'PickupSpawn' is missing the following properties from type 'CollisionRect': w, h[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:56:498:
+[37m      56 │ ...ion'){const c=[32mthis.selection.item as CollisionRect[37m;resizeCollis...
+         ╵                  [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'code' does not exist on type 'PointerEvent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:55:158:
+[37m      55 │ ...||e.button===1||e.shiftKey||e.[32mcode[37m==='Space'){this.dragging=tru...
+         ╵                                  [32m~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'sdp' does not exist on type 'SignalingServerMessage'.
+  Property 'sdp' does not exist on type '{ type: "room-created"; roomCode: string; }'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/multiplayer.service.ts:19:632:
+[37m      19 │ ...his.acceptAnswer(JSON.stringify((await answer).[32msdp[37m));return room;}
+         ╵                                                   [32m~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'sdp' does not exist on type 'SignalingServerMessage'.
+  Property 'sdp' does not exist on type '{ type: "room-created"; roomCode: string; }'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/multiplayer.service.ts:19:632:
+[37m      19 │ ...his.acceptAnswer(JSON.stringify((await answer).[32msdp[37m));return room;}
+         ╵                                                   [32m~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'sdp' does not exist on type 'SignalingServerMessage'.
+  Property 'sdp' does not exist on type '{ type: "room-created"; roomCode: string; }'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/multiplayer.service.ts:19:632:
+[37m      19 │ ...his.acceptAnswer(JSON.stringify((await answer).[32msdp[37m));return room;}
+         ╵                                                   [32m~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'sdp' does not exist on type 'SignalingServerMessage'.
+  Property 'sdp' does not exist on type '{ type: "room-created"; roomCode: string; }'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/multiplayer.service.ts:19:632:
+[37m      19 │ ...his.acceptAnswer(JSON.stringify((await answer).[32msdp[37m));return room;}
+         ╵                                                   [32m~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'sdp' does not exist on type 'SignalingServerMessage'.
+  Property 'sdp' does not exist on type '{ type: "room-created"; roomCode: string; }'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/multiplayer.service.ts:19:632:
+[37m      19 │ ...his.acceptAnswer(JSON.stringify((await answer).[32msdp[37m));return room;}
+         ╵                                                   [32m~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'sdp' does not exist on type 'SignalingServerMessage'.
+  Property 'sdp' does not exist on type '{ type: "room-created"; roomCode: string; }'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/multiplayer.service.ts:19:632:
+[37m      19 │ ...his.acceptAnswer(JSON.stringify((await answer).[32msdp[37m));return room;}
+         ╵                                                   [32m~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'primaryCallToAction' does not exist on type 'SupportPageConfig'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/support/support.component.html:1:353:
+[37m      1 │ ...er Aid</h2><p>{{config.[32mprimaryCallToAction[37m.description}}</p><a *...
+        ╵                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component SupportComponent.
+
+    src/app/support/support.component.ts:3:107:
+[37m      3 │ ...onent],templateUrl:[32m'./support.component.html'[37m,styleUrls:['./supp...
+        ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'primaryCallToAction' does not exist on type 'SupportPageConfig'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/support/support.component.html:1:412:
+[37m      1 │ ...><a *ngIf="safe(config.[32mprimaryCallToAction[37m.url);else pending" cl...
+        ╵                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component SupportComponent.
+
+    src/app/support/support.component.ts:3:107:
+[37m      3 │ ...onent],templateUrl:[32m'./support.component.html'[37m,styleUrls:['./supp...
+        ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'primaryCallToAction' does not exist on type 'SupportPageConfig'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/support/support.component.html:1:486:
+[37m      1 │ ...ry-cta" [href]="config.[32mprimaryCallToAction[37m.url" target="_blank" ...
+        ╵                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component SupportComponent.
+
+    src/app/support/support.component.ts:3:107:
+[37m      3 │ ...onent],templateUrl:[32m'./support.component.html'[37m,styleUrls:['./supp...
+        ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'primaryCallToAction' does not exist on type 'SupportPageConfig'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/support/support.component.html:1:562:
+[37m      1 │ ...r noreferrer">{{config.[32mprimaryCallToAction[37m.label}} ↗</a><ng-te...
+        ╵                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component SupportComponent.
+
+    src/app/support/support.component.ts:3:107:
+[37m      3 │ ...onent],templateUrl:[32m'./support.component.html'[37m,styleUrls:['./supp...
+        ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'volunteerAidSection' does not exist on type 'SupportPageConfig'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/support/support.component.html:1:743:
+[37m      1 │ ...on><section><h2>{{confi[32mg.volunteerAidSecti[37mon.title}}</h2><p>{{co...
+        ╵                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component SupportComponent.
+
+    src/app/support/support.component.ts:3:107:
+[37m      3 │ ...onent],templateUrl:[32m'./support.component.html'[37m,styleUrls:['./supp...
+        ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'volunteerAidSection' does not exist on type 'SupportPageConfig'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/support/support.component.html:1:787:
+[37m      1 │ ....title}}</h2><p>{{confi[32mg.volunteerAidSecti[37mon.description}}</p><p...
+        ╵                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component SupportComponent.
+
+    src/app/support/support.component.ts:3:107:
+[37m      3 │ ...onent],templateUrl:[32m'./support.component.html'[37m,styleUrls:['./supp...
+        ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'volunteerAidSection' does not exist on type 'SupportPageConfig'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/support/support.component.html:1:855:
+[37m      1 │ ...ss="disclaimer">{{confi[32mg.volunteerAidSecti[37mon.disclaimer}}</p><di...
+        ╵                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component SupportComponent.
+
+    src/app/support/support.component.ts:3:107:
+[37m      3 │ ...onent],templateUrl:[32m'./support.component.html'[37m,styleUrls:['./supp...
+        ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'volunteerAidSection' does not exist on type 'SupportPageConfig'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/support/support.component.html:1:952:
+[37m      1 │ ...let initiative of confi[32mg.volunteerAidSecti[37mon.initiatives" [class...
+        ╵                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component SupportComponent.
+
+    src/app/support/support.component.ts:3:107:
+[37m      3 │ ...onent],templateUrl:[32m'./support.component.html'[37m,styleUrls:['./supp...
+        ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'footerNote' does not exist on type 'SupportPageConfig'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/support/support.component.html:1:1880:
+[37m      1 │ ...</div></section><footer>{{c[32monfig.foot[37merNote}}</footer></app-spri...
+        ╵                               [32m~~~~~~~~~~[0m
+
+  Error occurs in the template of component SupportComponent.
+
+    src/app/support/support.component.ts:3:107:
+[37m      3 │ ...onent],templateUrl:[32m'./support.component.html'[37m,styleUrls:['./supp...
+        ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2739: Type '{ id: PlayerId; name: string; color: PlayerColor; x: number; y: number; vx: number; vy: number; radius: number; aimX: number; aimY: number; hp: 5; maxHp: 5; score: number; weaponId: WeaponId; ... 6 more ...; animation: { ...; }; }' is missing the following properties from type 'PlayerState': zLevel, zOffset, verticalVelocity, transitionCooldownMs[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:81:2:
+[37m      81 │   [32mreturn[37m {
+         ╵   [32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2739: Type '{ x: number; y: number; vx: number; vy: number; hp: number; score: number; weaponId: WeaponId; hidden: boolean; respawnTimerMs: number; }' is missing the following properties from type 'Pick<PlayerState, "x" | "y" | "zLevel" | "zOffset" | "vx" | "vy" | "hp" | "score" | "weaponId" | "hidden" | "respawnTimerMs">': zLevel, zOffset[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:110:2:
+[37m      110 │   [32mreturn[37m {
+          ╵   [32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2322: Type '{ id: string; x: number; y: number; radius: number; weaponId: WeaponId; kind: PickupKind; boosterId: BoosterPickupType | undefined; taken: false; respawnTimerMs: number; bobMs: number; }[]' is not assignable to type 'PickupState[]'.
+  Property 'zLevel' is missing in type '{ id: string; x: number; y: number; radius: number; weaponId: WeaponId; kind: PickupKind; boosterId: BoosterPickupType | undefined; taken: false; respawnTimerMs: number; bobMs: number; }' but required in type 'PickupState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/arena-generation.system.ts:51:2:
+[37m      51 │   [32mreturn[37m generated.pickupSpawns.map((pickup, index) => ({
+         ╵   [32m~~~~~~[0m
+
+  'zLevel' is declared here.
+
+    src/app/game/models/game-state.model.ts:11:2:
+[37m      11 │   [32mzLevel[37m: number;
+         ╵   [32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type '{ id: string; weaponId: "crumb"; ownerId: "p1" | "p2"; x: number; y: number; vx: number; vy: number; radius: number; lifeMs: number; damage: number; bouncesRemaining: number; armedAtMs: number; }' is not assignable to parameter of type 'ProjectileState'.
+  Property 'zLevel' is missing in type '{ id: string; weaponId: "crumb"; ownerId: "p1" | "p2"; x: number; y: number; vx: number; vy: number; radius: number; lifeMs: number; damage: number; bouncesRemaining: number; armedAtMs: number; }' but required in type 'ProjectileState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:34:27:
+[37m      34 │     state.projectiles.push([32m{[37m
+         ╵                            [32m^[0m
+
+  'zLevel' is declared here.
+
+    src/app/game/models/projectile.model.ts:10:2:
+[37m      10 │   [32mzLevel[37m: number;
+         ╵   [32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type '{ id: string; weaponId: "bubble" | "jam"; ownerId: "p1" | "p2"; x: number; y: number; vx: number; vy: number; radius: number; lifeMs: number; damage: number; bouncesRemaining: number; armedAtMs: number; }' is not assignable to parameter of type 'ProjectileState'.
+  Property 'zLevel' is missing in type '{ id: string; weaponId: "bubble" | "jam"; ownerId: "p1" | "p2"; x: number; y: number; vx: number; vy: number; radius: number; lifeMs: number; damage: number; bouncesRemaining: number; armedAtMs: number; }' but required in type 'ProjectileState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:49:27:
+[37m      49 │     state.projectiles.push([32m{[37m
+         ╵                            [32m^[0m
+
+  'zLevel' is declared here.
+
+    src/app/game/models/projectile.model.ts:10:2:
+[37m      10 │   [32mzLevel[37m: number;
+         ╵   [32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'zLevel' is missing in type '{ id: string; x: number; y: number; radius: 54; expiresAtMs: number; }' but required in type 'SplatState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:196:8:
+[37m      196 │   const [32msplat[37m: SplatState = {
+          ╵         [32m~~~~~[0m
+
+  'zLevel' is declared here.
+
+    src/app/game/models/projectile.model.ts:24:2:
+[37m      24 │   [32mzLevel[37m: number;
+         ╵   [32m~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './editor-overlay-renderer' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/renderers/editor-canvas-renderer.ts:6:51:
+[37m      6 │ ...wEditorGrid,drawEditorSelection } from [32m'./editor-overlay-renderer'[37m;
+        ╵                                           [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./editor-overlay-renderer"[0m
+
+    src/app/editor/renderers/editor-canvas-renderer.ts:1:52:
+[37m      1 │ ...EditorGrid, drawEditorSelection } from [32m'./editor-overlay-renderer'[37m;
+        ╵                                           [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 4 arguments, but got 5.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:71:223:
+[37m      71 │ ...his.selectedAsset,x,y,[32mthis.selectedZLevel[37m)};else if(this.tool==...
+         ╵                          [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 4-5 arguments, but got 6.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:71:422:
+[37m      71 │ ...ce-pickup'?24:42,true,[32mthis.selectedZLevel[37m)};else if(this.tool==...
+         ╵                          [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2554: Expected 4-5 arguments, but got 6.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.ts:71:570:
+[37m      71 │ ...document,x,y,60,false,[32mthis.selectedZLevel[37m)};else if(this.tool==...
+         ╵                          [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG1: Property 'draw' is private and only accessible within class 'MapEditorComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/editor/map-editor.component.html:3:368:
+[37m      3 │ ...ity" (change)="selection=null;[32mdraw[37m()"><option *ngFor="let v of v...
+        ╵                                  [32m~~~~[0m
+
+  Error occurs in the template of component MapEditorComponent.
+
+    src/app/editor/map-editor.component.ts:27:156:
+[37m      27 │ ...ice],templateUrl:[32m'./map-editor.component.html'[37m,styleUrls:['./ma...
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'addSecondaryTunnel'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/map-generation.service.ts:23:111:
+[37m      23 │ ...size==='large'&&map.theme==='mixed-home')[32maddSecondaryTunnel[37m(map);}
+         ╵                                             [32m~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2741: Property 'naturalFalls' is missing in type '{ transitionUsesByKind: { ramp: number; elevator: number; tunnel: number; drop: number; bounce: number; }; heightMismatchNearMisses: number; timeSpentByLevelMs: {}; bounceUses: number; failedSpeedGateAttempts: number; elevatorUses: number; tunnelUses: number; }' but required in type 'VerticalPlaytestStats'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:113:165:
+[37m      113 │ ...MismatchNotified=true;[32mstate.verticalStats[37m??={transitionUsesByK...
+          ╵                          [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  'naturalFalls' is declared here.
+
+    src/app/game/models/vertical-playtest-stats.model.ts:2:171:
+[37m      2 │ ...lMs:Record<number,number>;[32mnaturalFalls[37m:number;bounceUses:number;...
+        ╵                              [32m~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS18048: 'state.verticalStats' is possibly 'undefined'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/systems/weapon.system.ts:113:371:
+[37m      113 │ ...rUses:0,tunnelUses:0};[32mstate.verticalStats[37m.heightMismatchNearMi...
+          ╵                          [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2564: Property 'settings' has no initializer and is not definitely assigned in the constructor.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:42:19:
+[37m      42 │   private readonly [32msettings[37m:GameSettings;
+         ╵                    [32m~~~~~~~~[0m
+
+[39m[22m

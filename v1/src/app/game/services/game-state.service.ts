@@ -14,11 +14,12 @@ import { SettingsStorageService } from './settings-storage.service';
 import { MapGenerationSettings } from '../models/map-settings.model';
 import { GAME_BALANCE } from '../config/game-balance.config';
 import { updateVisualEffects } from '../systems/effects.system';import { AudioService } from '../audio/audio.service';
+import { updateVerticalTransitions } from '../systems/vertical-transition.system';
 
 @Injectable({ providedIn: 'root' })
 export class GameStateService {
   private currentState = createInitialGameState();
-  constructor(private readonly settingsStorage: SettingsStorageService,private readonly audio:AudioService) {}
+  constructor(private readonly settingsStorage: SettingsStorageService,private readonly audio:AudioService) {this.applyLocalSettings();}
 
   get state(): GameState {
     return this.currentState;
@@ -27,9 +28,10 @@ export class GameStateService {
   reset(seed?: number): GameState {
     const settings=this.settingsStorage.load().map;
     this.currentState = createInitialGameState(seed===undefined?settings:{...settings,seed});
+    this.applyLocalSettings();
     return this.currentState;
   }
-  startGeneratedMap(map:GeneratedMap):GameState { this.currentState=createStateForMap(map);return this.currentState; }
+  startGeneratedMap(map:GeneratedMap):GameState { this.currentState=createStateForMap(map);this.applyLocalSettings();return this.currentState; }
   startState(state:GameState):GameState{this.currentState=state;return state;}
 
   step(inputs: PlayerInputMap, dtMs: number): GameState {
@@ -37,6 +39,7 @@ export class GameStateService {
     this.currentState.elapsedMs += dtMs;
     for (const player of Object.values(this.currentState.players)) {player.invincibleTimerMs=Math.max(0,player.invincibleTimerMs-dtMs);player.speedBoostTimerMs=Math.max(0,player.speedBoostTimerMs-dtMs);}
     updateMovement(this.currentState, inputs, dtMs);
+    updateVerticalTransitions(this.currentState,dtMs);
     updatePickups(this.currentState, dtMs);
     updateWeapons(this.currentState, inputs, dtMs);
     resolveDefeats(this.currentState);
@@ -61,9 +64,10 @@ export class GameStateService {
       splats: this.currentState.splats
     };
   }
+  private applyLocalSettings(){this.currentState.verticalEffects={...this.settingsStorage.load().verticalEffects};}
 }
 
-export function createStateForMap(map:GeneratedMap):GameState{const p1=map.playerSpawns.find(s=>s.id==='p1')!,p2=map.playerSpawns.find(s=>s.id==='p2')!;return{tick:0,elapsedMs:0,map,players:{p1:createPlayer('p1','Nibbles','blue',p1.x,p1.y,'bubble',1),p2:createPlayer('p2','Pickles','pink',p2.x,p2.y,'jam',-1)},pickups:pickupsFromGeneratedMap(map),projectiles:[],splats:[],impacts:[],visualEffects:[]};}
+export function createStateForMap(map:GeneratedMap):GameState{const p1=map.playerSpawns.find(s=>s.id==='p1'),p2=map.playerSpawns.find(s=>s.id==='p2');if(!p1||!p2)throw new Error('Map requires exactly one Player 1 spawn and one Player 2 spawn. Add both spawn points in the map editor.');const state={tick:0,elapsedMs:0,map,players:{p1:createPlayer('p1','Nibbles','blue',p1.x,p1.y,'bubble',1),p2:createPlayer('p2','Pickles','pink',p2.x,p2.y,'jam',-1)},pickups:pickupsFromGeneratedMap(map),projectiles:[],splats:[],impacts:[],visualEffects:[]};state.players.p1.zLevel=p1.zLevel??0;state.players.p2.zLevel=p2.zLevel??0;return state;}
 
 export function createInitialGameState(input: number|MapGenerationSettings = 20260709): GameState {
   const map=new MapGenerationService().generateMap(typeof input==='number'?{seed:input}:input);return createStateForMap(map);
@@ -84,6 +88,10 @@ function createPlayer(
     color,
     x,
     y,
+    zLevel: 0,
+    zOffset: 0,
+    verticalVelocity: 0,
+    transitionCooldownMs: 0,
     vx: 0,
     vy: 0,
     radius: 24,
@@ -110,6 +118,8 @@ function pickSerializablePlayer(player: PlayerState): SerializableGameState['pla
   return {
     x: player.x,
     y: player.y,
+    zLevel: player.zLevel,
+    zOffset: player.zOffset,
     vx: player.vx,
     vy: player.vy,
     hp: player.hp,

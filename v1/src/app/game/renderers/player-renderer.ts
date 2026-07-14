@@ -1,7 +1,11 @@
 import { PlayerState } from '../models/player.model';
+import { SpriteAtlasService } from '../services/sprite-atlas.service';import { heightBadgeAsset } from '../catalogs/vertical-assets.catalog';
+import { HeightBadgeSettings } from '../models/vertical-readability.model';
+import { heightBadgeOpacity } from '../models/vertical-readability.helpers';
 
 export class PlayerRenderer {
-  draw(context: CanvasRenderingContext2D, player: PlayerState): void {
+  constructor(private readonly atlas?:SpriteAtlasService){}
+  draw(context: CanvasRenderingContext2D, player: PlayerState,elapsedMs=0,badgeSettings:HeightBadgeSettings={mode:'always',fadeDelayMs:1800,pulseOnChange:true}): void {
     const pulse = Math.sin(player.animation.wobble) * 2;
     const alpha = player.hidden ? 0.42 : 1;
     const color = player.color === 'blue' ? '#66b5ff' : '#ff7bb8';
@@ -9,6 +13,9 @@ export class PlayerRenderer {
 
     context.save();
     context.globalAlpha *= alpha;
+    if(player.zOffset>0){context.fillStyle='rgba(10,14,20,.28)';context.beginPath();context.ellipse(player.x,player.y+player.radius*.65,player.radius*(1-Math.min(.45,player.zOffset/180)),player.radius*.32,0,0,Math.PI*2);context.fill();}
+    context.translate(0,-player.zOffset);
+    if(player.zLevel<0)context.filter='saturate(.55) brightness(.72)';
 
     context.shadowColor = player.animation.hitFlashMs > 0 ? '#ffffff' : color;
     context.shadowBlur = player.animation.hitFlashMs > 0 ? 22 : 8;
@@ -51,6 +58,7 @@ export class PlayerRenderer {
       context.arc(player.x, player.y, player.radius + 10 + Math.sin(player.animation.wobble * 2) * 4, 0, Math.PI * 2);
       context.stroke();
     }
+    const badgeAlpha=heightBadgeOpacity(player,elapsedMs,badgeSettings);if(badgeAlpha>0){context.save();context.globalAlpha*=badgeAlpha;const badge=heightBadgeAsset(player.zLevel);if(badge&&this.atlas)this.atlas.draw(context,badge.spriteId,player.x+player.radius*.35,player.y-player.radius*1.45,{width:24,height:24});else{context.fillStyle='rgba(17,25,34,.82)';context.strokeStyle=color;context.lineWidth=2;context.beginPath();context.arc(player.x+player.radius*.72,player.y-player.radius*.72,10,0,Math.PI*2);context.fill();context.stroke();context.fillStyle='#fff';context.font='bold 11px sans-serif';context.textAlign='center';context.fillText(player.zLevel>0?`+${player.zLevel}`:`${player.zLevel}`,player.x+player.radius*.72,player.y-player.radius*.72+4);}context.restore();}
 
     context.restore();
   }

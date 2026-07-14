@@ -1,0 +1,670 @@
+{
+  "id": "living_room_flooring_tiles_atlas_1024x768",
+  "description": "Living Room Flooring And Tiles sprite atlas for 1024x768 optimized sheet.",
+  "image": "living_room_flooring_tiles.png",
+  "sourceImage": "pixel_art_game_tileset_for_cozy_interiors.png",
+  "sourceResolution": {
+    "width": 1448,
+    "height": 1086
+  },
+  "targetResolution": {
+    "width": 1024,
+    "height": 768
+  },
+  "scale": {
+    "x": 0.7071823204419889,
+    "y": 0.7071823204419889
+  },
+  "coordinateSpace": "pixels",
+  "assetCount": 81,
+  "assets": [
+    {
+      "id": "flooring.floor_tile.001",
+      "description": "wood, parquet or plank floor tile",
+      "x": 18,
+      "y": 16,
+      "width": 98,
+      "height": 98
+    },
+    {
+      "id": "flooring.floor_tile.002",
+      "description": "wood, parquet or plank floor tile",
+      "x": 124,
+      "y": 16,
+      "width": 98,
+      "height": 98
+    },
+    {
+      "id": "flooring.floor_tile.003",
+      "description": "wood, parquet or plank floor tile",
+      "x": 231,
+      "y": 16,
+      "width": 98,
+      "height": 98
+    },
+    {
+      "id": "flooring.floor_tile.004",
+      "description": "wood, parquet or plank floor tile",
+      "x": 338,
+      "y": 16,
+      "width": 98,
+      "height": 98
+    },
+    {
+      "id": "flooring.floor_tile.005",
+      "description": "wood, parquet or plank floor tile",
+      "x": 445,
+      "y": 16,
+      "width": 99,
+      "height": 98
+    },
+    {
+      "id": "flooring.floor_tile.006",
+      "description": "wood, parquet or plank floor tile",
+      "x": 551,
+      "y": 16,
+      "width": 98,
+      "height": 99
+    },
+    {
+      "id": "flooring.floor_tile.007",
+      "description": "wood, parquet or plank floor tile",
+      "x": 656,
+      "y": 16,
+      "width": 99,
+      "height": 99
+    },
+    {
+      "id": "flooring.floor_tile.008",
+      "description": "wood, parquet or plank floor tile",
+      "x": 761,
+      "y": 16,
+      "width": 99,
+      "height": 99
+    },
+    {
+      "id": "flooring.floor_tile.009",
+      "description": "wood, parquet or plank floor tile",
+      "x": 868,
+      "y": 57,
+      "width": 136,
+      "height": 21
+    },
+    {
+      "id": "flooring.floor_tile.010",
+      "description": "wood, parquet or plank floor tile",
+      "x": 869,
+      "y": 25,
+      "width": 135,
+      "height": 21
+    },
+    {
+      "id": "flooring.floor_tile.011",
+      "description": "wood, parquet or plank floor tile",
+      "x": 868,
+      "y": 89,
+      "width": 136,
+      "height": 21
+    },
+    {
+      "id": "flooring.floor_tile.012",
+      "description": "wood, parquet or plank floor tile",
+      "x": 868,
+      "y": 122,
+      "width": 136,
+      "height": 15
+    },
+    {
+      "id": "flooring.floor_tile.013",
+      "description": "wood, parquet or plank floor tile",
+      "x": 18,
+      "y": 125,
+      "width": 98,
+      "height": 97
+    },
+    {
+      "id": "flooring.floor_tile.014",
+      "description": "wood, parquet or plank floor tile",
+      "x": 124,
+      "y": 125,
+      "width": 98,
+      "height": 97
+    },
+    {
+      "id": "flooring.floor_tile.015",
+      "description": "wood, parquet or plank floor tile",
+      "x": 231,
+      "y": 125,
+      "width": 98,
+      "height": 97
+    },
+    {
+      "id": "flooring.floor_tile.016",
+      "description": "wood, parquet or plank floor tile",
+      "x": 338,
+      "y": 125,
+      "width": 98,
+      "height": 97
+    },
+    {
+      "id": "flooring.floor_tile.017",
+      "description": "wood, parquet or plank floor tile",
+      "x": 445,
+      "y": 125,
+      "width": 99,
+      "height": 97
+    },
+    {
+      "id": "flooring.rug_edge_trim.001",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 555,
+      "y": 143,
+      "width": 138,
+      "height": 23
+    },
+    {
+      "id": "flooring.rug_edge_trim.002",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 703,
+      "y": 142,
+      "width": 115,
+      "height": 23
+    },
+    {
+      "id": "flooring.rug_edge_trim.003",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 826,
+      "y": 142,
+      "width": 117,
+      "height": 23
+    },
+    {
+      "id": "flooring.rug_edge_trim.004",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 555,
+      "y": 189,
+      "width": 108,
+      "height": 36
+    },
+    {
+      "id": "flooring.rug_edge_trim.005",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 670,
+      "y": 189,
+      "width": 98,
+      "height": 36
+    },
+    {
+      "id": "flooring.rug_edge_trim.006",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 772,
+      "y": 189,
+      "width": 93,
+      "height": 35
+    },
+    {
+      "id": "flooring.rug_edge_trim.007",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 867,
+      "y": 189,
+      "width": 97,
+      "height": 35
+    },
+    {
+      "id": "flooring.rug_edge_trim.008",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 18,
+      "y": 234,
+      "width": 71,
+      "height": 65
+    },
+    {
+      "id": "flooring.rug_edge_trim.009",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 95,
+      "y": 234,
+      "width": 80,
+      "height": 52
+    },
+    {
+      "id": "flooring.rug_edge_trim.010",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 185,
+      "y": 234,
+      "width": 76,
+      "height": 65
+    },
+    {
+      "id": "flooring.rug_edge_trim.011",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 267,
+      "y": 234,
+      "width": 80,
+      "height": 52
+    },
+    {
+      "id": "flooring.rug_edge_trim.012",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 359,
+      "y": 234,
+      "width": 76,
+      "height": 65
+    },
+    {
+      "id": "flooring.rug_edge_trim.013",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 441,
+      "y": 233,
+      "width": 76,
+      "height": 53
+    },
+    {
+      "id": "flooring.rug_edge_trim.014",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 559,
+      "y": 247,
+      "width": 62,
+      "height": 37
+    },
+    {
+      "id": "flooring.rug_edge_trim.015",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 639,
+      "y": 246,
+      "width": 64,
+      "height": 37
+    },
+    {
+      "id": "flooring.rug_edge_trim.016",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 717,
+      "y": 246,
+      "width": 64,
+      "height": 38
+    },
+    {
+      "id": "flooring.rug_edge_trim.017",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 797,
+      "y": 246,
+      "width": 64,
+      "height": 37
+    },
+    {
+      "id": "flooring.rug_edge_trim.018",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 875,
+      "y": 247,
+      "width": 64,
+      "height": 37
+    },
+    {
+      "id": "flooring.large_floor_rug_tile.001",
+      "description": "large rug tile, kitchen tile block or floor transition patch",
+      "x": 16,
+      "y": 308,
+      "width": 146,
+      "height": 127
+    },
+    {
+      "id": "flooring.large_floor_rug_tile.002",
+      "description": "large rug tile, kitchen tile block or floor transition patch",
+      "x": 171,
+      "y": 308,
+      "width": 137,
+      "height": 127
+    },
+    {
+      "id": "flooring.large_floor_rug_tile.003",
+      "description": "large rug tile, kitchen tile block or floor transition patch",
+      "x": 317,
+      "y": 308,
+      "width": 135,
+      "height": 127
+    },
+    {
+      "id": "flooring.large_floor_rug_tile.004",
+      "description": "large rug tile, kitchen tile block or floor transition patch",
+      "x": 469,
+      "y": 310,
+      "width": 129,
+      "height": 127
+    },
+    {
+      "id": "flooring.large_floor_rug_tile.005",
+      "description": "large rug tile, kitchen tile block or floor transition patch",
+      "x": 607,
+      "y": 310,
+      "width": 125,
+      "height": 127
+    },
+    {
+      "id": "flooring.large_floor_rug_tile.006",
+      "description": "large rug tile, kitchen tile block or floor transition patch",
+      "x": 745,
+      "y": 310,
+      "width": 129,
+      "height": 127
+    },
+    {
+      "id": "flooring.large_floor_rug_tile.007",
+      "description": "large rug tile, kitchen tile block or floor transition patch",
+      "x": 886,
+      "y": 312,
+      "width": 122,
+      "height": 126
+    },
+    {
+      "id": "flooring.dirt_crumb_shadow.001",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 18,
+      "y": 463,
+      "width": 128,
+      "height": 46
+    },
+    {
+      "id": "flooring.dirt_crumb_shadow.002",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 160,
+      "y": 463,
+      "width": 128,
+      "height": 46
+    },
+    {
+      "id": "flooring.dirt_crumb_shadow.003",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 306,
+      "y": 463,
+      "width": 127,
+      "height": 46
+    },
+    {
+      "id": "flooring.dirt_crumb_shadow.004",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 448,
+      "y": 463,
+      "width": 132,
+      "height": 46
+    },
+    {
+      "id": "flooring.dirt_crumb_shadow.005",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 595,
+      "y": 466,
+      "width": 119,
+      "height": 43
+    },
+    {
+      "id": "flooring.dirt_crumb_shadow.006",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 728,
+      "y": 466,
+      "width": 117,
+      "height": 43
+    },
+    {
+      "id": "flooring.dirt_crumb_shadow.007",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 859,
+      "y": 467,
+      "width": 122,
+      "height": 42
+    },
+    {
+      "id": "flooring.dirt_crumb_shadow.008",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 22,
+      "y": 528,
+      "width": 82,
+      "height": 55
+    },
+    {
+      "id": "flooring.dirt_crumb_shadow.009",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 140,
+      "y": 531,
+      "width": 50,
+      "height": 52
+    },
+    {
+      "id": "flooring.dirt_crumb_shadow.010",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 231,
+      "y": 534,
+      "width": 89,
+      "height": 47
+    },
+    {
+      "id": "flooring.wall_barrier_segment.001",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 384,
+      "y": 542,
+      "width": 95,
+      "height": 38
+    },
+    {
+      "id": "flooring.wall_barrier_segment.002",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 498,
+      "y": 540,
+      "width": 69,
+      "height": 39
+    },
+    {
+      "id": "flooring.wall_barrier_segment.003",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 586,
+      "y": 542,
+      "width": 77,
+      "height": 35
+    },
+    {
+      "id": "flooring.wall_barrier_segment.004",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 697,
+      "y": 562,
+      "width": 11,
+      "height": 11
+    },
+    {
+      "id": "flooring.wall_barrier_segment.005",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 706,
+      "y": 548,
+      "width": 14,
+      "height": 13
+    },
+    {
+      "id": "flooring.wall_barrier_segment.006",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 716,
+      "y": 562,
+      "width": 8,
+      "height": 9
+    },
+    {
+      "id": "flooring.wall_barrier_segment.007",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 720,
+      "y": 552,
+      "width": 10,
+      "height": 10
+    },
+    {
+      "id": "flooring.wall_barrier_segment.008",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 781,
+      "y": 548,
+      "width": 27,
+      "height": 22
+    },
+    {
+      "id": "flooring.wall_barrier_segment.009",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 810,
+      "y": 559,
+      "width": 23,
+      "height": 16
+    },
+    {
+      "id": "flooring.wall_barrier_segment.010",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 872,
+      "y": 551,
+      "width": 18,
+      "height": 15
+    },
+    {
+      "id": "flooring.wall_barrier_segment.011",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 946,
+      "y": 570,
+      "width": 9,
+      "height": 8
+    },
+    {
+      "id": "flooring.wall_barrier_segment.012",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 959,
+      "y": 555,
+      "width": 18,
+      "height": 14
+    },
+    {
+      "id": "flooring.wall_barrier_segment.013",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 977,
+      "y": 564,
+      "width": 10,
+      "height": 9
+    },
+    {
+      "id": "flooring.wall_barrier_segment.014",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 11,
+      "y": 598,
+      "width": 133,
+      "height": 85
+    },
+    {
+      "id": "flooring.wall_barrier_segment.015",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 165,
+      "y": 600,
+      "width": 132,
+      "height": 85
+    },
+    {
+      "id": "flooring.wall_barrier_segment.016",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 320,
+      "y": 600,
+      "width": 127,
+      "height": 85
+    },
+    {
+      "id": "flooring.wall_barrier_segment.017",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 469,
+      "y": 601,
+      "width": 132,
+      "height": 85
+    },
+    {
+      "id": "flooring.wall_barrier_segment.018",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 655,
+      "y": 596,
+      "width": 85,
+      "height": 64
+    },
+    {
+      "id": "flooring.wall_barrier_segment.019",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 751,
+      "y": 597,
+      "width": 83,
+      "height": 64
+    },
+    {
+      "id": "flooring.wall_barrier_segment.020",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 844,
+      "y": 597,
+      "width": 82,
+      "height": 64
+    },
+    {
+      "id": "flooring.wall_barrier_segment.021",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 937,
+      "y": 597,
+      "width": 21,
+      "height": 64
+    },
+    {
+      "id": "flooring.wall_barrier_segment.022",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 160,
+      "y": 704,
+      "width": 30,
+      "height": 40
+    },
+    {
+      "id": "flooring.wall_barrier_segment.023",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 257,
+      "y": 704,
+      "width": 30,
+      "height": 41
+    },
+    {
+      "id": "flooring.wall_barrier_segment.024",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 333,
+      "y": 704,
+      "width": 30,
+      "height": 40
+    },
+    {
+      "id": "flooring.wall_barrier_segment.025",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 415,
+      "y": 704,
+      "width": 30,
+      "height": 40
+    },
+    {
+      "id": "flooring.wall_barrier_segment.026",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 656,
+      "y": 685,
+      "width": 83,
+      "height": 61
+    },
+    {
+      "id": "flooring.wall_barrier_segment.027",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 752,
+      "y": 685,
+      "width": 81,
+      "height": 61
+    },
+    {
+      "id": "flooring.wall_barrier_segment.028",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 846,
+      "y": 685,
+      "width": 80,
+      "height": 62
+    },
+    {
+      "id": "flooring.wall_barrier_segment.029",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 939,
+      "y": 685,
+      "width": 23,
+      "height": 62
+    }
+  ]
+}

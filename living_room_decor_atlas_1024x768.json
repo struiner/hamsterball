@@ -1,0 +1,814 @@
+{
+  "id": "living_room_decor_atlas_1024x768",
+  "description": "Living Room Decor sprite atlas for 1024x768 optimized sheet.",
+  "image": "living_room_decor.png",
+  "sourceImage": "cozy_furniture_and_décor_spritesheet.png",
+  "sourceResolution": {
+    "width": 1448,
+    "height": 1086
+  },
+  "targetResolution": {
+    "width": 1024,
+    "height": 768
+  },
+  "scale": {
+    "x": 0.7071823204419889,
+    "y": 0.7071823204419889
+  },
+  "coordinateSpace": "pixels",
+  "assetCount": 99,
+  "assets": [
+    {
+      "id": "decor.rug_cushion.001",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 17,
+      "y": 21,
+      "width": 78,
+      "height": 103
+    },
+    {
+      "id": "decor.rug_cushion.002",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 104,
+      "y": 20,
+      "width": 86,
+      "height": 105
+    },
+    {
+      "id": "decor.rug_cushion.003",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 199,
+      "y": 20,
+      "width": 85,
+      "height": 107
+    },
+    {
+      "id": "decor.rug_cushion.004",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 291,
+      "y": 21,
+      "width": 83,
+      "height": 105
+    },
+    {
+      "id": "decor.rug_cushion.005",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 383,
+      "y": 20,
+      "width": 89,
+      "height": 106
+    },
+    {
+      "id": "decor.rug_cushion.006",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 481,
+      "y": 21,
+      "width": 86,
+      "height": 105
+    },
+    {
+      "id": "decor.rug_cushion.007",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 593,
+      "y": 24,
+      "width": 54,
+      "height": 53
+    },
+    {
+      "id": "decor.rug_cushion.008",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 659,
+      "y": 26,
+      "width": 53,
+      "height": 51
+    },
+    {
+      "id": "decor.rug_cushion.009",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 726,
+      "y": 26,
+      "width": 53,
+      "height": 51
+    },
+    {
+      "id": "decor.rug_cushion.010",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 791,
+      "y": 28,
+      "width": 52,
+      "height": 49
+    },
+    {
+      "id": "decor.rug_cushion.011",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 858,
+      "y": 27,
+      "width": 64,
+      "height": 48
+    },
+    {
+      "id": "decor.rug_cushion.012",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 933,
+      "y": 29,
+      "width": 62,
+      "height": 46
+    },
+    {
+      "id": "decor.rug_cushion.013",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 595,
+      "y": 84,
+      "width": 51,
+      "height": 49
+    },
+    {
+      "id": "decor.rug_cushion.014",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 659,
+      "y": 83,
+      "width": 52,
+      "height": 50
+    },
+    {
+      "id": "decor.rug_cushion.015",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 726,
+      "y": 85,
+      "width": 50,
+      "height": 49
+    },
+    {
+      "id": "decor.rug_cushion.016",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 788,
+      "y": 85,
+      "width": 53,
+      "height": 48
+    },
+    {
+      "id": "decor.rug_cushion.017",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 857,
+      "y": 83,
+      "width": 66,
+      "height": 52
+    },
+    {
+      "id": "decor.rug_cushion.018",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 935,
+      "y": 83,
+      "width": 62,
+      "height": 52
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.001",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 16,
+      "y": 134,
+      "width": 81,
+      "height": 75
+    },
+    {
+      "id": "decor.rug_cushion.019",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 103,
+      "y": 134,
+      "width": 83,
+      "height": 76
+    },
+    {
+      "id": "decor.rug_cushion.020",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 193,
+      "y": 132,
+      "width": 84,
+      "height": 78
+    },
+    {
+      "id": "decor.rug_cushion.021",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 284,
+      "y": 132,
+      "width": 88,
+      "height": 78
+    },
+    {
+      "id": "decor.rug_cushion.022",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 386,
+      "y": 132,
+      "width": 84,
+      "height": 77
+    },
+    {
+      "id": "decor.rug_cushion.023",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 482,
+      "y": 132,
+      "width": 85,
+      "height": 76
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.002",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 585,
+      "y": 139,
+      "width": 73,
+      "height": 70
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.003",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 669,
+      "y": 140,
+      "width": 74,
+      "height": 69
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.004",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 752,
+      "y": 141,
+      "width": 74,
+      "height": 69
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.005",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 850,
+      "y": 140,
+      "width": 71,
+      "height": 67
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.006",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 931,
+      "y": 143,
+      "width": 68,
+      "height": 66
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.007",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 13,
+      "y": 223,
+      "width": 77,
+      "height": 69
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.008",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 98,
+      "y": 223,
+      "width": 76,
+      "height": 67
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.009",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 181,
+      "y": 226,
+      "width": 77,
+      "height": 65
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.010",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 269,
+      "y": 232,
+      "width": 76,
+      "height": 57
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.011",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 352,
+      "y": 232,
+      "width": 77,
+      "height": 57
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.012",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 441,
+      "y": 220,
+      "width": 74,
+      "height": 71
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.013",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 523,
+      "y": 224,
+      "width": 69,
+      "height": 66
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.014",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 602,
+      "y": 223,
+      "width": 69,
+      "height": 66
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.015",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 685,
+      "y": 216,
+      "width": 74,
+      "height": 74
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.016",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 763,
+      "y": 223,
+      "width": 69,
+      "height": 67
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.017",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 842,
+      "y": 227,
+      "width": 54,
+      "height": 58
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.018",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 902,
+      "y": 232,
+      "width": 50,
+      "height": 53
+    },
+    {
+      "id": "decor.pet_bed_soft_seat.019",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 958,
+      "y": 234,
+      "width": 50,
+      "height": 52
+    },
+    {
+      "id": "decor.curtain_wall_plant.001",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 13,
+      "y": 301,
+      "width": 78,
+      "height": 80
+    },
+    {
+      "id": "decor.curtain_wall_plant.002",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 98,
+      "y": 302,
+      "width": 78,
+      "height": 78
+    },
+    {
+      "id": "decor.curtain_wall_plant.003",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 185,
+      "y": 304,
+      "width": 86,
+      "height": 76
+    },
+    {
+      "id": "decor.curtain_wall_plant.004",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 278,
+      "y": 304,
+      "width": 83,
+      "height": 76
+    },
+    {
+      "id": "decor.curtain_wall_plant.005",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 366,
+      "y": 304,
+      "width": 83,
+      "height": 76
+    },
+    {
+      "id": "decor.curtain_wall_plant.006",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 454,
+      "y": 304,
+      "width": 80,
+      "height": 76
+    },
+    {
+      "id": "decor.curtain_wall_plant.007",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 569,
+      "y": 299,
+      "width": 40,
+      "height": 78
+    },
+    {
+      "id": "decor.curtain_wall_plant.008",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 621,
+      "y": 299,
+      "width": 49,
+      "height": 80
+    },
+    {
+      "id": "decor.curtain_wall_plant.009",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 694,
+      "y": 301,
+      "width": 63,
+      "height": 88
+    },
+    {
+      "id": "decor.curtain_wall_plant.010",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 770,
+      "y": 297,
+      "width": 52,
+      "height": 75
+    },
+    {
+      "id": "decor.curtain_wall_plant.011",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 839,
+      "y": 306,
+      "width": 63,
+      "height": 73
+    },
+    {
+      "id": "decor.curtain_wall_plant.012",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 923,
+      "y": 298,
+      "width": 92,
+      "height": 188
+    },
+    {
+      "id": "decor.plant_basket_lamp.001",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 18,
+      "y": 425,
+      "width": 44,
+      "height": 57
+    },
+    {
+      "id": "decor.plant_basket_lamp.002",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 68,
+      "y": 416,
+      "width": 39,
+      "height": 66
+    },
+    {
+      "id": "decor.plant_basket_lamp.003",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 119,
+      "y": 416,
+      "width": 41,
+      "height": 68
+    },
+    {
+      "id": "decor.plant_basket_lamp.004",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 176,
+      "y": 417,
+      "width": 32,
+      "height": 66
+    },
+    {
+      "id": "decor.plant_basket_lamp.005",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 224,
+      "y": 402,
+      "width": 42,
+      "height": 83
+    },
+    {
+      "id": "decor.plant_basket_lamp.006",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 271,
+      "y": 407,
+      "width": 81,
+      "height": 76
+    },
+    {
+      "id": "decor.plant_basket_lamp.007",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 362,
+      "y": 395,
+      "width": 78,
+      "height": 91
+    },
+    {
+      "id": "decor.plant_basket_lamp.008",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 445,
+      "y": 383,
+      "width": 83,
+      "height": 105
+    },
+    {
+      "id": "decor.plant_basket_lamp.009",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 530,
+      "y": 388,
+      "width": 112,
+      "height": 100
+    },
+    {
+      "id": "decor.plant_basket_lamp.010",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 651,
+      "y": 386,
+      "width": 83,
+      "height": 99
+    },
+    {
+      "id": "decor.curtain_wall_plant.013",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 755,
+      "y": 377,
+      "width": 83,
+      "height": 110
+    },
+    {
+      "id": "decor.curtain_wall_plant.014",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 853,
+      "y": 381,
+      "width": 56,
+      "height": 103
+    },
+    {
+      "id": "decor.plant_basket_lamp.011",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 10,
+      "y": 502,
+      "width": 62,
+      "height": 62
+    },
+    {
+      "id": "decor.plant_basket_lamp.012",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 82,
+      "y": 506,
+      "width": 61,
+      "height": 57
+    },
+    {
+      "id": "decor.plant_basket_lamp.013",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 153,
+      "y": 502,
+      "width": 66,
+      "height": 62
+    },
+    {
+      "id": "decor.plant_basket_lamp.014",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 230,
+      "y": 505,
+      "width": 64,
+      "height": 59
+    },
+    {
+      "id": "decor.plant_basket_lamp.015",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 305,
+      "y": 502,
+      "width": 65,
+      "height": 62
+    },
+    {
+      "id": "decor.plant_basket_lamp.016",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 389,
+      "y": 507,
+      "width": 47,
+      "height": 57
+    },
+    {
+      "id": "decor.plant_basket_lamp.017",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 457,
+      "y": 508,
+      "width": 48,
+      "height": 57
+    },
+    {
+      "id": "decor.plant_basket_lamp.018",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 523,
+      "y": 507,
+      "width": 45,
+      "height": 57
+    },
+    {
+      "id": "decor.plant_basket_lamp.019",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 581,
+      "y": 506,
+      "width": 70,
+      "height": 58
+    },
+    {
+      "id": "decor.plant_basket_lamp.020",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 667,
+      "y": 504,
+      "width": 75,
+      "height": 60
+    },
+    {
+      "id": "decor.plant_basket_lamp.021",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 761,
+      "y": 504,
+      "width": 69,
+      "height": 60
+    },
+    {
+      "id": "decor.plant_basket_lamp.022",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 847,
+      "y": 504,
+      "width": 66,
+      "height": 61
+    },
+    {
+      "id": "decor.plant_basket_lamp.023",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 926,
+      "y": 506,
+      "width": 72,
+      "height": 58
+    },
+    {
+      "id": "decor.toy_box_pet_house.001",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 12,
+      "y": 581,
+      "width": 80,
+      "height": 81
+    },
+    {
+      "id": "decor.toy_box_pet_house.002",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 105,
+      "y": 578,
+      "width": 81,
+      "height": 81
+    },
+    {
+      "id": "decor.toy_box_pet_house.003",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 198,
+      "y": 581,
+      "width": 81,
+      "height": 78
+    },
+    {
+      "id": "decor.toy_box_pet_house.004",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 290,
+      "y": 584,
+      "width": 81,
+      "height": 74
+    },
+    {
+      "id": "decor.toy_box_pet_house.005",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 383,
+      "y": 583,
+      "width": 78,
+      "height": 80
+    },
+    {
+      "id": "decor.toy_box_pet_house.006",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 472,
+      "y": 572,
+      "width": 105,
+      "height": 93
+    },
+    {
+      "id": "decor.toy_box_pet_house.007",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 588,
+      "y": 581,
+      "width": 83,
+      "height": 83
+    },
+    {
+      "id": "decor.toy_box_pet_house.008",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 685,
+      "y": 583,
+      "width": 89,
+      "height": 79
+    },
+    {
+      "id": "decor.toy_box_pet_house.009",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 784,
+      "y": 583,
+      "width": 97,
+      "height": 80
+    },
+    {
+      "id": "decor.toy_box_pet_house.010",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 901,
+      "y": 584,
+      "width": 101,
+      "height": 80
+    },
+    {
+      "id": "decor.book_magazine.001",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 21,
+      "y": 677,
+      "width": 76,
+      "height": 74
+    },
+    {
+      "id": "decor.book_magazine.002",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 106,
+      "y": 681,
+      "width": 69,
+      "height": 70
+    },
+    {
+      "id": "decor.book_magazine.003",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 190,
+      "y": 678,
+      "width": 73,
+      "height": 73
+    },
+    {
+      "id": "decor.book_magazine.004",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 278,
+      "y": 682,
+      "width": 85,
+      "height": 69
+    },
+    {
+      "id": "decor.book_magazine.005",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 380,
+      "y": 685,
+      "width": 76,
+      "height": 67
+    },
+    {
+      "id": "decor.book_magazine.006",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 465,
+      "y": 690,
+      "width": 103,
+      "height": 64
+    },
+    {
+      "id": "decor.book_magazine.007",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 575,
+      "y": 689,
+      "width": 91,
+      "height": 69
+    },
+    {
+      "id": "decor.book_magazine.008",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 680,
+      "y": 693,
+      "width": 97,
+      "height": 63
+    },
+    {
+      "id": "decor.book_magazine.009",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 791,
+      "y": 692,
+      "width": 83,
+      "height": 64
+    },
+    {
+      "id": "decor.book_magazine.010",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 898,
+      "y": 680,
+      "width": 88,
+      "height": 80
+    }
+  ]
+}

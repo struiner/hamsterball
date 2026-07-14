@@ -1,0 +1,430 @@
+{
+  "id": "living_room_furniture_atlas_1024x768",
+  "description": "Living Room Furniture sprite atlas for 1024x768 optimized sheet.",
+  "image": "living_room_furniture.png",
+  "sourceImage": "cozy_furniture_asset_collection_in_pixel_art.png",
+  "sourceResolution": {
+    "width": 1448,
+    "height": 1086
+  },
+  "targetResolution": {
+    "width": 1024,
+    "height": 768
+  },
+  "scale": {
+    "x": 0.7071823204419889,
+    "y": 0.7071823204419889
+  },
+  "coordinateSpace": "pixels",
+  "assetCount": 51,
+  "assets": [
+    {
+      "id": "furniture.sofa.001",
+      "description": "large couch or sofa obstacle/cover asset",
+      "x": 19,
+      "y": 17,
+      "width": 201,
+      "height": 109
+    },
+    {
+      "id": "furniture.sofa.002",
+      "description": "large couch or sofa obstacle/cover asset",
+      "x": 240,
+      "y": 18,
+      "width": 199,
+      "height": 107
+    },
+    {
+      "id": "furniture.sofa.003",
+      "description": "large couch or sofa obstacle/cover asset",
+      "x": 462,
+      "y": 21,
+      "width": 185,
+      "height": 106
+    },
+    {
+      "id": "furniture.sofa.004",
+      "description": "large couch or sofa obstacle/cover asset",
+      "x": 671,
+      "y": 20,
+      "width": 127,
+      "height": 106
+    },
+    {
+      "id": "furniture.armchair_sectional.001",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 18,
+      "y": 142,
+      "width": 92,
+      "height": 95
+    },
+    {
+      "id": "furniture.armchair_sectional.002",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 165,
+      "y": 142,
+      "width": 94,
+      "height": 95
+    },
+    {
+      "id": "furniture.armchair_sectional.003",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 309,
+      "y": 140,
+      "width": 91,
+      "height": 98
+    },
+    {
+      "id": "furniture.armchair_sectional.004",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 444,
+      "y": 142,
+      "width": 92,
+      "height": 95
+    },
+    {
+      "id": "furniture.armchair_sectional.005",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 581,
+      "y": 141,
+      "width": 163,
+      "height": 97
+    },
+    {
+      "id": "furniture.armchair_sectional.006",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 767,
+      "y": 141,
+      "width": 139,
+      "height": 97
+    },
+    {
+      "id": "furniture.armchair_sectional.007",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 19,
+      "y": 248,
+      "width": 127,
+      "height": 89
+    },
+    {
+      "id": "furniture.armchair_sectional.008",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 173,
+      "y": 248,
+      "width": 126,
+      "height": 78
+    },
+    {
+      "id": "furniture.armchair_sectional.009",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 324,
+      "y": 246,
+      "width": 95,
+      "height": 82
+    },
+    {
+      "id": "furniture.armchair_sectional.010",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 448,
+      "y": 248,
+      "width": 65,
+      "height": 80
+    },
+    {
+      "id": "furniture.table.001",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 549,
+      "y": 264,
+      "width": 68,
+      "height": 64
+    },
+    {
+      "id": "furniture.table.002",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 643,
+      "y": 264,
+      "width": 68,
+      "height": 64
+    },
+    {
+      "id": "furniture.table.003",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 735,
+      "y": 264,
+      "width": 62,
+      "height": 64
+    },
+    {
+      "id": "furniture.table.004",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 820,
+      "y": 265,
+      "width": 60,
+      "height": 63
+    },
+    {
+      "id": "furniture.table.005",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 23,
+      "y": 348,
+      "width": 117,
+      "height": 78
+    },
+    {
+      "id": "furniture.table.006",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 174,
+      "y": 344,
+      "width": 103,
+      "height": 86
+    },
+    {
+      "id": "furniture.table.007",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 324,
+      "y": 348,
+      "width": 100,
+      "height": 77
+    },
+    {
+      "id": "furniture.table.008",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 460,
+      "y": 351,
+      "width": 103,
+      "height": 74
+    },
+    {
+      "id": "furniture.table.009",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 602,
+      "y": 348,
+      "width": 115,
+      "height": 76
+    },
+    {
+      "id": "furniture.table.010",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 754,
+      "y": 351,
+      "width": 144,
+      "height": 70
+    },
+    {
+      "id": "furniture.storage.001",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 22,
+      "y": 431,
+      "width": 64,
+      "height": 88
+    },
+    {
+      "id": "furniture.storage.002",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 111,
+      "y": 428,
+      "width": 58,
+      "height": 92
+    },
+    {
+      "id": "furniture.storage.003",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 198,
+      "y": 436,
+      "width": 62,
+      "height": 83
+    },
+    {
+      "id": "furniture.storage.004",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 289,
+      "y": 441,
+      "width": 64,
+      "height": 78
+    },
+    {
+      "id": "furniture.storage.005",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 380,
+      "y": 436,
+      "width": 62,
+      "height": 85
+    },
+    {
+      "id": "furniture.storage.006",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 468,
+      "y": 432,
+      "width": 77,
+      "height": 86
+    },
+    {
+      "id": "furniture.storage.007",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 599,
+      "y": 432,
+      "width": 163,
+      "height": 93
+    },
+    {
+      "id": "furniture.storage.008",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 805,
+      "y": 428,
+      "width": 165,
+      "height": 98
+    },
+    {
+      "id": "furniture.storage.009",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 21,
+      "y": 527,
+      "width": 93,
+      "height": 137
+    },
+    {
+      "id": "furniture.storage.010",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 150,
+      "y": 533,
+      "width": 91,
+      "height": 130
+    },
+    {
+      "id": "furniture.storage.011",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 272,
+      "y": 532,
+      "width": 103,
+      "height": 132
+    },
+    {
+      "id": "furniture.storage.012",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 405,
+      "y": 556,
+      "width": 134,
+      "height": 102
+    },
+    {
+      "id": "furniture.storage.013",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 569,
+      "y": 534,
+      "width": 88,
+      "height": 127
+    },
+    {
+      "id": "furniture.storage.014",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 684,
+      "y": 539,
+      "width": 88,
+      "height": 122
+    },
+    {
+      "id": "furniture.storage.015",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 803,
+      "y": 549,
+      "width": 87,
+      "height": 108
+    },
+    {
+      "id": "furniture.bench_chest_lamp.001",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 909,
+      "y": 561,
+      "width": 86,
+      "height": 99
+    },
+    {
+      "id": "furniture.bench_chest_lamp.002",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 19,
+      "y": 690,
+      "width": 102,
+      "height": 54
+    },
+    {
+      "id": "furniture.bench_chest_lamp.003",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 139,
+      "y": 688,
+      "width": 102,
+      "height": 57
+    },
+    {
+      "id": "furniture.bench_chest_lamp.004",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 260,
+      "y": 685,
+      "width": 98,
+      "height": 62
+    },
+    {
+      "id": "furniture.bench_chest_lamp.005",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 374,
+      "y": 687,
+      "width": 87,
+      "height": 59
+    },
+    {
+      "id": "furniture.bench_chest_lamp.006",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 479,
+      "y": 683,
+      "width": 81,
+      "height": 64
+    },
+    {
+      "id": "furniture.bench_chest_lamp.007",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 581,
+      "y": 684,
+      "width": 77,
+      "height": 63
+    },
+    {
+      "id": "furniture.bench_chest_lamp.008",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 678,
+      "y": 685,
+      "width": 79,
+      "height": 68
+    },
+    {
+      "id": "furniture.bench_chest_lamp.009",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 776,
+      "y": 675,
+      "width": 62,
+      "height": 79
+    },
+    {
+      "id": "furniture.bench_chest_lamp.010",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 846,
+      "y": 680,
+      "width": 36,
+      "height": 74
+    },
+    {
+      "id": "furniture.bench_chest_lamp.011",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 902,
+      "y": 674,
+      "width": 47,
+      "height": 80
+    },
+    {
+      "id": "furniture.bench_chest_lamp.012",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 958,
+      "y": 686,
+      "width": 48,
+      "height": 69
+    }
+  ]
+}

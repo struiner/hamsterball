@@ -46,7 +46,7 @@ export function updateMovement(state: GameState, inputs: PlayerInputMap, dtMs: n
       player.vy * dt,
       state.map.width,
       state.map.height,
-      state.map.collisionRects
+      state.map.collisionRects.filter((collision)=>(collision.zLevel ?? 0) === player.zLevel)
     );
 
     player.hidden = isPlayerHidden(state, playerId);
@@ -55,5 +55,5 @@ export function updateMovement(state: GameState, inputs: PlayerInputMap, dtMs: n
 
 export function isPlayerHidden(state: GameState, playerId: PlayerId): boolean {
   const player = state.players[playerId];
-  return state.map.hidingZones.some((spot) => pointInRect(player.x, player.y, spot));
+  return state.map.hidingZones.some((spot) => (spot.zLevel ?? 0) === player.zLevel && pointInRect(player.x, player.y, spot));
 }

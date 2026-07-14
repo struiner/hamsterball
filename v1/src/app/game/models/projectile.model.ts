@@ -7,6 +7,7 @@ export interface ProjectileState {
   ownerId: PlayerId;
   x: number;
   y: number;
+  zLevel?: number;
   vx: number;
   vy: number;
   radius: number;
@@ -14,12 +15,14 @@ export interface ProjectileState {
   damage: number;
   bouncesRemaining: number;
   armedAtMs: number;
+  heightMismatchNotified?: boolean;
 }
 
 export interface SplatState {
   id: string;
   x: number;
   y: number;
+  zLevel?: number;
   radius: number;
   expiresAtMs: number;
 }

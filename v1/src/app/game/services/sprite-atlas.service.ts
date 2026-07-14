@@ -55,14 +55,15 @@ export class SpriteAtlasService {
     }
 
     this.status$.next('loading');
-    this.readyPromise = Promise.all([this.loadAtlas(this.atlasUrl), this.loadAtlas(ASSET_MANIFEST.worldAtlasUrl), this.loadImage(this.imageUrl), ...ASSET_MANIFEST.worldSheets.map(sheet => this.loadImage(sheet.url).then(image => ({id:sheet.id,image})))])
-      .then(([primary, world, image, ...worldImages]) => {
+    this.readyPromise = Promise.all([this.loadAtlas(this.atlasUrl), this.loadAtlas(ASSET_MANIFEST.worldAtlasUrl),this.loadAtlas(ASSET_MANIFEST.verticality.atlasUrl), this.loadImage(this.imageUrl),this.loadImage(ASSET_MANIFEST.verticality.imageUrl), ...ASSET_MANIFEST.worldSheets.map(sheet => this.loadImage(sheet.url).then(image => ({id:sheet.id,image})))])
+      .then(([primary, world,vertical, image,verticalImage, ...worldImages]) => {
         this.spriteMap.clear();
         for (const sprite of primary.sprites ?? primary.assets ?? []) {
           this.spriteMap.set(sprite.id, sprite);
         }
         for (const sprite of world.sprites ?? world.assets ?? []) this.spriteMap.set(sprite.id, sprite);
-        this.worldImages.clear(); for (const item of worldImages as Array<{id:string;image:HTMLImageElement}>) this.worldImages.set(item.id,item.image);
+        for (const sprite of vertical.sprites ?? vertical.assets ?? []) this.spriteMap.set(sprite.id, sprite);
+        this.worldImages.clear();this.worldImages.set(ASSET_MANIFEST.verticality.sheetId,verticalImage as HTMLImageElement); for (const item of worldImages as Array<{id:string;image:HTMLImageElement}>) this.worldImages.set(item.id,item.image);
         this.image = image;
         this.status$.next('ready');
         this.lastErrorMessage = '';

@@ -18,6 +18,7 @@ export function updatePickups(state: GameState, dtMs: number): void {
 
     for (const playerId of PLAYER_IDS) {
       const player = state.players[playerId];
+      if (player.zLevel !== (pickup.zLevel??0)) continue;
       if (player.respawnTimerMs > 0) {
         continue;
       }

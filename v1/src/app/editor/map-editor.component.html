@@ -1,0 +1,424 @@
+<section class="editor-shell">
+  <header>
+    <strong>Map Editor v1.5</strong><button (click)="newMap()">New</button
+    ><button (click)="save()">Save</button
+    ><button (click)="saveAs()">Save As</button
+    ><select
+      #map
+      aria-label="Load map"
+      (change)="load(map.value); map.value = ''"
+      value=""
+    >
+      <option value="">Load…</option>
+      <option *ngFor="let m of savedMaps" [value]="m.id">
+        {{ m.name }}
+      </option></select
+    ><button (click)="undo()" [disabled]="!history.canUndo">Undo</button
+    ><button (click)="redo()" [disabled]="!history.canRedo">Redo</button
+    ><button (click)="importClick()">Import</button
+    ><input
+      #fileInput
+      hidden
+      type="file"
+      accept="application/json,.json"
+      (change)="importFile($event)"
+    /><button (click)="exportMap()">Export</button
+    ><button (click)="validate()">Validate</button
+    ><button class="accent" (click)="play()">Test Play</button
+    ><button (click)="back.emit()">Back</button>
+  </header>
+  <aside class="left">
+    <label>Name <input [(ngModel)]="document.name" /></label>
+    <h3>Height Layer</h3>
+    <div class="tool-grid">
+      <button
+        *ngFor="let h of heightLevels"
+        [class.active]="selectedZLevel === h.zLevel"
+        (click)="selectedZLevel = h.zLevel"
+      >
+        {{ h.label }}
+      </button>
+    </div>
+    <label
+      >Visibility
+      <select
+        [(ngModel)]="document.editorMetadata.heightVisibility"
+        (change)="selection = null; draw()"
+      >
+        <option *ngFor="let v of visibilityModes" [value]="v">{{ v }}</option>
+      </select></label
+    >
+    <h3>Verticality</h3>
+    <div class="tool-grid">
+      <button
+        *ngFor="let t of verticalTools"
+        [class.active]="tool === t"
+        (click)="setTool(t)"
+      >
+        {{ t }}
+      </button>
+    </div>
+    <h3>Tools</h3>
+    <div class="tool-grid">
+      <button
+        *ngFor="let t of tools"
+        [class.active]="tool === t"
+        (click)="setTool(t)"
+      >
+        {{ t }}
+      </button>
+    </div>
+    <label
+      >Layer
+      <select [(ngModel)]="document.editorMetadata.selectedLayer">
+        <option *ngFor="let l of layers">{{ l }}</option>
+      </select></label
+    >
+    <div class="toggles">
+      <label
+        ><input
+          type="checkbox"
+          [(ngModel)]="document.editorMetadata.snapToGrid"
+        />
+        Snap</label
+      ><label
+        ><input
+          type="checkbox"
+          [(ngModel)]="document.editorMetadata.gridVisible"
+        />
+        Grid</label
+      ><label
+        ><input
+          type="checkbox"
+          [(ngModel)]="document.editorMetadata.showCollision"
+        />
+        Collision</label
+      ><label
+        ><input
+          type="checkbox"
+          [(ngModel)]="document.editorMetadata.showHiding"
+        />
+        Hiding</label
+      >
+    </div>
+    <div *ngIf="tool === 'paint-floor'">
+      <h3>Floor</h3>
+      <button
+        *ngFor="let id of floorIds"
+        [class.active]="floorId === id"
+        (click)="floorId = id"
+      >
+        {{ id.split(".").pop() }}
+      </button>
+    </div>
+    <div *ngIf="tool === 'place-object'">
+      <h3>Asset palette</h3>
+      <input
+        type="search"
+        placeholder="Search sofas, toys…"
+        [(ngModel)]="assetSearch"
+      /><select [(ngModel)]="assetCategory">
+        <option *ngFor="let c of categories" [value]="c">
+          {{ c }}
+        </option></select
+      ><select [(ngModel)]="assetRarity">
+        <option value="all">All rarities</option>
+        <option value="common">Common</option>
+        <option value="uncommon">Uncommon</option>
+        <option value="rare">Rare</option>
+        <option value="setpiece">Setpiece</option></select
+      ><select [(ngModel)]="assetTheme">
+        <option value="all">All themes</option>
+        <option value="living-room">Living room</option>
+        <option value="kitchen">Kitchen</option>
+      </select>
+      <div class="asset-list">
+        <button
+          *ngFor="let a of filteredAssets"
+          (click)="chooseAsset(a)"
+          [class.active]="selectedAsset === a"
+        >
+          <span class="thumb">{{ a.type.slice(0, 2).toUpperCase() }}</span
+          ><span
+            >{{ a.spriteId
+            }}<small
+              >{{ a.category }} · {{ a.rarity }} · {{ a.collisionPolicy }}
+              {{ a.canHideBehind ? "· hide" : "" }}</small
+            ></span
+          >
+        </button>
+      </div>
+    </div>
+    <div *ngIf="tool === 'place-pickup'">
+      <h3>Pickup</h3>
+      <select [(ngModel)]="pickupKind">
+        <option value="weapon">Weapon</option>
+        <option value="booster">Booster</option></select
+      ><select [(ngModel)]="pickupType">
+        <option value="bubble">Bubble</option>
+        <option value="jam">Jam</option>
+        <option value="crumb">Crumb</option>
+        <option value="health">Health</option>
+        <option value="shield">Shield</option>
+        <option value="max-heart">Max heart</option>
+        <option value="speed">Speed</option>
+      </select>
+    </div>
+    <div *ngIf="tool === 'place-spawn'">
+      <button [class.active]="spawnId === 'p1'" (click)="spawnId = 'p1'">
+        P1</button
+      ><button [class.active]="spawnId === 'p2'" (click)="spawnId = 'p2'">
+        P2
+      </button>
+    </div>
+  </aside>
+  <main>
+    <canvas
+      #canvas
+      (pointerdown)="pointerDown($event)"
+      (pointermove)="pointerMove($event)"
+      (pointerup)="pointerUp()"
+      (pointercancel)="pointerUp()"
+      (pointerleave)="pointerLeave()"
+      (wheel)="wheel($event)"
+    ></canvas>
+    <div class="status">
+      {{
+        message ||
+          "V select · H pan · F floor · O object · C collision · R rotate"
+      }}
+      · Zoom {{ document.editorMetadata.zoom | number: "1.1-1" }}×
+    </div>
+  </main>
+  <aside class="right">
+    <h3>Properties</h3>
+    <ng-container *ngIf="selection as s; else none"
+      ><code>{{ s.layer }} / {{ s.id }}</code
+      ><label>ID <input [ngModel]="s.item.id" disabled /></label
+      ><label
+        >X
+        <input
+          type="number"
+          [(ngModel)]="s.item.x"
+          (change)="editProperty()" /></label
+      ><label
+        >Y
+        <input
+          type="number"
+          [(ngModel)]="s.item.y"
+          (change)="editProperty()" /></label
+      ><label *ngIf="'w'; in: s.item"
+        >Width
+        <input
+          type="number"
+          [(ngModel)]="$any(s.item).w"
+          (change)="editProperty()" /></label
+      ><label *ngIf="'h'; in: s.item"
+        >Height
+        <input
+          type="number"
+          [(ngModel)]="$any(s.item).h"
+          (change)="editProperty()" /></label
+      ><label *ngIf="'radius'; in: s.item"
+        >Radius
+        <input
+          type="number"
+          [(ngModel)]="$any(s.item).radius"
+          (change)="editProperty()" /></label
+      ><label *ngIf="'tags'; in: s.item"
+        >Tags <input [(ngModel)]="$any(s.item).tags" (change)="editProperty()"
+      /></label>
+      <ng-container *ngIf="selectedObject as o"
+        ><label
+          >Sprite
+          <input [(ngModel)]="o.spriteId" (change)="editProperty()" /></label
+        ><label
+          >Z index
+          <input
+            type="number"
+            [(ngModel)]="o.zIndex"
+            (change)="editProperty()" /></label
+        ><label
+          >Rotation <span>{{ o.rotation || 0 }}°</span></label
+        >
+        <div>
+          <button (click)="rotate(-1)">↶ 90°</button
+          ><button (click)="rotate(1)">↷ 90°</button>
+        </div>
+        <label
+          ><input
+            type="checkbox"
+            [(ngModel)]="o.blocksMovement"
+            (change)="editProperty()"
+          />
+          Blocks movement</label
+        ><label
+          ><input
+            type="checkbox"
+            [(ngModel)]="o.blocksProjectiles"
+            (change)="editProperty()"
+          />
+          Blocks projectiles</label
+        ><label
+          ><input
+            type="checkbox"
+            [(ngModel)]="o.providesCover"
+            (change)="editProperty()"
+          />
+          Provides cover</label
+        ><label
+          ><input
+            type="checkbox"
+            [(ngModel)]="o.canHideBehind"
+            (change)="editProperty()"
+          />
+          Can hide behind</label
+        ></ng-container
+      >
+      <ng-container *ngIf="selectedCollision as c"
+        ><label
+          >Kind
+          <select [(ngModel)]="c.kind" (change)="editProperty()">
+            <option value="solid">Solid</option>
+            <option value="soft">Soft</option>
+            <option value="cover">Cover</option>
+            <option value="boundary">Boundary</option>
+          </select></label
+        ><label
+          >Source object
+          <input [(ngModel)]="c.sourceObjectId" (change)="editProperty()"
+        /></label>
+        <p>{{ c.generated === false ? "Manual" : "Generated collision" }}</p>
+        <button *ngIf="c.generated !== false" (click)="detach()">
+          Detach from object
+        </button></ng-container
+      >
+      <label *ngIf="'zLevel'; in: s.item"
+        >Height
+        <select [(ngModel)]="$any(s.item).zLevel" (change)="editProperty()">
+          <option *ngFor="let h of heightLevels" [ngValue]="h.zLevel">
+            {{ h.label }}
+          </option>
+        </select></label
+      ><ng-container *ngIf="selectedRegion as r"
+        ><label>Surface sprite<select [ngModel]="r.surfaceSpriteId || ''" (ngModelChange)="setRegionSurface($event)"><option value="">Primitive/default</option><option *ngFor="let sprite of regionSurfaceSprites" [value]="sprite">{{ sprite }}</option></select></label><label>Platform edge sprites<select (change)="setRegionEdgeStyle($any($event.target).value)"><option value="">Primitive/default</option><option *ngFor="let style of regionEdgeStyles" [value]="style">{{ style }}</option></select></label><button type="button" (click)="resetRegionSprites()">Reset region sprites</button><label
+          >Kind
+          <select [(ngModel)]="r.kind" (change)="editProperty()">
+            <option>floor</option>
+            <option>crawlspace</option>
+            <option>countertop</option>
+            <option>tabletop</option>
+            <option>platform</option>
+            <option>tunnel</option>
+          </select></label
+        ><label
+          >Label
+          <input
+            [(ngModel)]="r.label"
+            (change)="editProperty()" /></label></ng-container
+      ><ng-container *ngIf="selectedTransition as t"
+        ><label>Sprite override<select [ngModel]="t.spriteId || ''" (ngModelChange)="setTransitionSprite($event)"><option value="">Catalog default</option><option *ngFor="let sprite of transitionSpriteOptions" [value]="sprite">{{ sprite }}</option></select></label><button type="button" (click)="resetTransitionSprite()">Reset sprite</button><label
+          >Kind
+          <select [(ngModel)]="t.kind" (change)="editProperty()">
+            <option>ramp</option>
+            <option>tunnel</option>
+            <option>elevator</option>
+            <option>drop</option>
+            <option>bounce</option>
+          </select></label
+        ><label
+          >From
+          <select [(ngModel)]="t.fromLevel" (change)="editProperty()">
+            <option *ngFor="let h of heightLevels" [ngValue]="h.zLevel">
+              {{ h.label }}
+            </option>
+          </select></label
+        ><label
+          >To
+          <select [(ngModel)]="t.toLevel" (change)="editProperty()">
+            <option *ngFor="let h of heightLevels" [ngValue]="h.zLevel">
+              {{ h.label }}
+            </option>
+          </select></label
+        ><label
+          >Exit X
+          <input
+            type="number"
+            [(ngModel)]="t.exitX"
+            (change)="editProperty()" /></label
+        ><label
+          >Exit Y
+          <input
+            type="number"
+            [(ngModel)]="t.exitY"
+            (change)="editProperty()" /></label
+        ><label
+          >Direction
+          <select [(ngModel)]="t.direction" (change)="editProperty()">
+            <option>any</option>
+            <option>up</option>
+            <option>down</option>
+            <option>left</option>
+            <option>right</option>
+          </select></label
+        ><label
+          ><input
+            type="checkbox"
+            [(ngModel)]="t.requiresSpeed"
+            (change)="editProperty()"
+          />
+          Requires speed</label
+        ><label
+          ><input
+            type="checkbox"
+            [(ngModel)]="t.preservesMomentum"
+            (change)="editProperty()"
+          />
+          Preserves momentum</label
+        ><label
+          >Cooldown ms
+          <input
+            type="number"
+            [(ngModel)]="t.cooldownMs"
+            (change)="editProperty()" /></label
+        ><label
+          >Launch velocity
+          <input
+            type="number"
+            [(ngModel)]="t.launchVelocity"
+            (change)="editProperty()" /></label
+        ><label
+          >Source region
+          <input
+            [(ngModel)]="t.sourceRegionId"
+            (change)="editProperty()" /></label
+        ><label
+          >Destination region
+          <input
+            [(ngModel)]="t.destinationRegionId"
+            (change)="editProperty()" /></label></ng-container
+      ><label *ngIf="'concealment'; in: s.item"
+        >Concealment
+        <input
+          type="number"
+          min="0"
+          max="1"
+          step=".1"
+          [(ngModel)]="$any(s.item).concealment"
+          (change)="editProperty()" /></label
+      ><label *ngIf="'respawnMs'; in: s.item"
+        >Respawn ms
+        <input
+          type="number"
+          [(ngModel)]="$any(s.item).respawnMs"
+          (change)="editProperty()" /></label
+      ><button class="danger" (click)="deleteSelected()">
+        Delete selected
+      </button></ng-container
+    ><ng-template #none><p>Select an item to edit it.</p></ng-template>
+    <section class="validation" *ngIf="validation">
+      <h3>{{ validation.valid ? "Valid map" : "Errors" }}</h3>
+      <ul><li *ngFor="let issue of validation.issues"><button type="button" (click)="navigateIssue(issue)" [class.danger]="issue.severity === 'error'">{{ issue.severity }} · {{ issue.message }}</button></li></ul>
+    </section>
+  </aside>
+</section>

@@ -52,6 +52,7 @@ export function pickupsFromGeneratedMap(generated:GeneratedMap):PickupState[]{
     id: pickup.id,
     x: pickup.x,
     y: pickup.y,
+    zLevel: pickup.zLevel ?? 0,
     radius: pickup.radius,
     weaponId: pickup.weaponType ?? 'bubble',
     kind: pickup.kind,

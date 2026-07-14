@@ -3,17 +3,20 @@ import { circleRectOverlap } from './collision.system';
 export interface MapValidationResult { valid: boolean; errors: string[]; warnings: string[]; }
 export function validateGeneratedMap(map: GeneratedMap): MapValidationResult {
   const errors: string[] = [], warnings: string[] = [];
-  const clear = (x:number,y:number,r:number) => !map.collisionRects.some(c => c.kind !== 'boundary' && circleRectOverlap(x,y,r,c));
+  for(const id of ['p1','p2'] as const)if(map.playerSpawns.filter(s=>s?.id===id).length!==1)errors.push(`map must contain exactly one ${id} spawn`);
+  const clear = (x:number,y:number,r:number,zLevel=0) => !map.collisionRects.some(c => (c.zLevel??0)===zLevel&&c.kind !== 'boundary' && circleRectOverlap(x,y,r,c));
   for (const s of map.playerSpawns) {
     if (s.x < s.radius || s.y < s.radius || s.x > map.width-s.radius || s.y > map.height-s.radius) errors.push(`${s.id} is outside map bounds`);
-    if (!clear(s.x,s.y,s.radius+24)) errors.push(`${s.id} spawn overlaps collision`);
+    if (!clear(s.x,s.y,s.radius+24,s.zLevel??0)) errors.push(`${s.id} spawn overlaps collision`);
   }
-  for (const p of map.pickupSpawns) if (!clear(p.x,p.y,18)) errors.push(`${p.id} overlaps collision`);
+  for (const p of map.pickupSpawns) if (!clear(p.x,p.y,18,p.zLevel??0)) errors.push(`${p.id} overlaps collision`);
   if (map.pickupSpawns.length < 3) errors.push('fewer than three pickups');
   if (map.objectLayers.some(o => !o.spriteId)) errors.push('object has missing sprite id');
   if (map.collisionRects.some(c => c.w <= 0 || c.h <= 0)) errors.push('collision has invalid dimensions');
   if (map.playerSpawns.length === 2 && !hasPathBetween(map, map.playerSpawns[0], map.playerSpawns[1])) errors.push('player spawns are not connected');
   if (map.objectLayers.length < 8) warnings.push('map has little furniture');
+  for(const t of map.verticalTransitions??[])if(t.kind==='ramp'&&(t.entrySide??'both')==='both')warnings.push(`Ramp entry side is both; may be visually ambiguous: ${t.id}`);
+  for(const r of map.heightRegions??[])if(r.zLevel>0&&!map.verticalTransitions?.some(t=>t.fromLevel===r.zLevel&&['drop','bounce','ramp'].includes(t.kind)))warnings.push(`Elevated region has no authored exit; natural ledges only: ${r.id}`);
   return { valid: errors.length === 0, errors, warnings };
 }
 function hasPathBetween(map: GeneratedMap, from:{x:number;y:number}, to:{x:number;y:number}): boolean {

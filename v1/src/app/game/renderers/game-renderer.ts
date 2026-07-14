@@ -8,21 +8,25 @@ import { ProjectileRenderer } from './projectile-renderer';
 import { UiRenderer } from './ui-renderer';
 import { WorldRenderer } from './world-renderer';
 import { EffectsRenderer } from './effects-renderer';
+import { DEFAULT_HEIGHT_BADGES,DEFAULT_VERTICAL_EFFECTS,HeightBadgeSettings,VerticalEffectsSettings } from '../models/vertical-readability.model';
+import { effectScale } from '../models/vertical-readability.helpers';
 
 interface Viewport extends Rect {
   camera: Camera;
   label: string;
+  playerId:'p1'|'p2';
 }
 
 export class GameRenderer {
   private readonly worldRenderer: WorldRenderer;
-  private readonly playerRenderer = new PlayerRenderer();
+  private readonly playerRenderer:PlayerRenderer;
   private readonly projectileRenderer = new ProjectileRenderer();
   private readonly effectsRenderer=new EffectsRenderer();
   private readonly minimapRenderer: MinimapRenderer;
   private readonly uiRenderer: UiRenderer;
 
-  constructor(atlas: SpriteAtlasService,private readonly motion={reducedMotion:false,screenShake:true}) {
+  constructor(atlas: SpriteAtlasService,private readonly motion={reducedMotion:false,screenShake:true},private readonly readability:{heightBadges:HeightBadgeSettings;verticalEffects:VerticalEffectsSettings}={heightBadges:DEFAULT_HEIGHT_BADGES,verticalEffects:DEFAULT_VERTICAL_EFFECTS}) {
+    this.playerRenderer=new PlayerRenderer(atlas);
     this.worldRenderer = new WorldRenderer(atlas);
     this.minimapRenderer = new MinimapRenderer(atlas);
     this.uiRenderer = new UiRenderer(atlas);
@@ -36,8 +40,8 @@ export class GameRenderer {
     const halfWidth = Math.floor(width / 2);
     const leftCamera = cameraForPlayer(state.players.p1, halfWidth, height, state);
     const rightCamera = cameraForPlayer(state.players.p2, width - halfWidth, height, state);
-    const left: Viewport = { x: 0, y: 0, w: halfWidth - 3, h: height, camera: leftCamera, label: 'Nibbles' };
-    const right: Viewport = { x: halfWidth + 3, y: 0, w: width - halfWidth - 3, h: height, camera: rightCamera, label: 'Pickles' };
+    const left: Viewport = { x: 0, y: 0, w: halfWidth - 3, h: height, camera: leftCamera, label: 'Nibbles',playerId:'p1' };
+    const right: Viewport = { x: halfWidth + 3, y: 0, w: width - halfWidth - 3, h: height, camera: rightCamera, label: 'Pickles',playerId:'p2' };
 
     this.drawViewport(context, state, left);
     this.drawViewport(context, state, right);
@@ -64,9 +68,10 @@ export class GameRenderer {
     context.clip();
 
     context.translate(viewport.x - viewport.camera.x, viewport.y - viewport.camera.y);
-    const shake=state.visualEffects.find(e=>e.type==='screen-shake');if(shake&&this.motion.screenShake&&!this.motion.reducedMotion){const power=(1-shake.ageMs/shake.lifeMs)*5*shake.intensity;context.translate(Math.sin(shake.ageMs*.11)*power,Math.cos(shake.ageMs*.13)*power);}
+    const shake=state.visualEffects.find(e=>e.type==='screen-shake');if(shake&&this.motion.screenShake&&!this.motion.reducedMotion){const power=(1-shake.ageMs/shake.lifeMs)*5*shake.intensity*effectScale(this.readability.verticalEffects.bounceShake);context.translate(Math.sin(shake.ageMs*.11)*power,Math.cos(shake.ageMs*.13)*power);}
     this.worldRenderer.drawFloor(context, state);
     this.worldRenderer.drawHidingSpots(context, state);
+    this.worldRenderer.drawTransitionHints(context,state,state.players[viewport.playerId],this.readability.verticalEffects.transitionHints);
 
     for (const splat of state.splats) {
       this.projectileRenderer.drawSplat(context, splat);
@@ -76,17 +81,22 @@ export class GameRenderer {
       this.worldRenderer.drawPickup(context, pickup);
     }
 
-    for (const projectile of state.projectiles) {
+    for (const projectile of state.projectiles.filter(p=>(p.zLevel??0)<=0)) {
       this.projectileRenderer.drawProjectile(context, projectile, state.elapsedMs);
     }
 
-    for (const player of Object.values(state.players)) {
-      this.playerRenderer.draw(context, player);
+    for (const player of Object.values(state.players).filter(p=>p.zLevel<=0)) {
+      this.playerRenderer.draw(context, player,state.elapsedMs,this.readability.heightBadges);
     }
 
     // Furniture canopies render over actors so traversing their concealment
     // zones genuinely hides an entire hamsterball.
     this.worldRenderer.drawObstacles(context, state);
+
+    // Elevated actors render after furniture canopies: they are standing on
+    // the authored platform surface, never underneath the level-0 furniture.
+    for(const projectile of state.projectiles.filter(p=>(p.zLevel??0)>0))this.projectileRenderer.drawProjectile(context,projectile,state.elapsedMs);
+    for(const player of Object.values(state.players).filter(p=>p.zLevel>0))this.playerRenderer.draw(context,player,state.elapsedMs,this.readability.heightBadges);
 
     for (const impact of state.impacts) {
       this.projectileRenderer.drawImpact(context, impact);

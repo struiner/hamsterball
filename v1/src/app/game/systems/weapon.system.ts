@@ -5,6 +5,7 @@ import { WEAPONS } from '../models/weapon.model';
 import { circleRectOverlap } from './collision.system';
 import { GAME_BALANCE } from '../config/game-balance.config';
 import { addVisualEffect } from './effects.system';
+import { createVerticalPlaytestStats } from '../models/vertical-playtest-stats.model';
 
 export function updateWeapons(state: GameState, inputs: PlayerInputMap, dtMs: number): void {
   for (const playerId of PLAYER_IDS) {
@@ -37,6 +38,7 @@ export function fireWeapon(state: GameState, playerId: 'p1' | 'p2'): void {
       ownerId: playerId,
       x: player.x - aimX * 30,
       y: player.y - aimY * 30,
+      zLevel: player.zLevel,
       vx: 0,
       vy: 0,
       radius: config.projectileRadius,
@@ -52,6 +54,7 @@ export function fireWeapon(state: GameState, playerId: 'p1' | 'p2'): void {
       ownerId: playerId,
       x: player.x + aimX * (player.radius + config.projectileRadius + 2),
       y: player.y + aimY * (player.radius + config.projectileRadius + 2),
+      zLevel: player.zLevel,
       vx: aimX * config.speed,
       vy: aimY * config.speed,
       radius: config.projectileRadius,
@@ -81,7 +84,7 @@ function updateProjectiles(state: GameState, dtMs: number): void {
       continue;
     }
 
-    const obstacle = state.map.collisionRects.find((candidate) =>
+    const obstacle = state.map.collisionRects.find((candidate) => (candidate.zLevel ?? 0) === (projectile.zLevel??0) &&
       circleRectOverlap(projectile.x, projectile.y, projectile.radius, candidate)
     );
     if (obstacle) {
@@ -107,9 +110,11 @@ function updateProjectiles(state: GameState, dtMs: number): void {
     }
 
     const target = state.players[otherPlayerId(projectile.ownerId)];
+    const overlapsTarget=Math.hypot(target.x-projectile.x,target.y-projectile.y)<target.radius+projectile.radius;
+    if(!projectile.heightMismatchNotified&&target.respawnTimerMs===0&&target.zLevel!==(projectile.zLevel??0)&&overlapsTarget){projectile.heightMismatchNotified=true;state.verticalStats??=createVerticalPlaytestStats();state.verticalStats.heightMismatchNearMisses++;const level=state.verticalEffects?.heightMismatchFeedback??'normal';if(level!=='off')addVisualEffect(state.visualEffects,'pickup-sparkle',projectile.x,projectile.y,target.zLevel>(projectile.zLevel??0)?'#ffe49a':'#8acbff',level==='reduced'?100:180,level==='reduced'?.16:.35);}
     if (
-      target.respawnTimerMs === 0 &&
-      Math.hypot(target.x - projectile.x, target.y - projectile.y) < target.radius + projectile.radius
+      target.respawnTimerMs === 0 && target.zLevel === (projectile.zLevel??0) &&
+      overlapsTarget
     ) {
       if (target.invincibleTimerMs > 0) {
         addImpact(state, projectile.x, projectile.y, '#7ee7ff');
@@ -150,7 +155,7 @@ function handleMine(state: GameState, mine: ProjectileState, index: number): voi
     return;
   }
 
-  if (Math.hypot(enemy.x - mine.x, enemy.y - mine.y) < enemy.radius + mine.radius + 6) {
+  if (enemy.zLevel === (mine.zLevel??0) && Math.hypot(enemy.x - mine.x, enemy.y - mine.y) < enemy.radius + mine.radius + 6) {
     if (enemy.invincibleTimerMs > 0) { addImpact(state, mine.x, mine.y, '#7ee7ff'); state.projectiles.splice(index, 1); return; }
     enemy.hp -= mine.damage;
     enemy.slowTimerMs = GAME_BALANCE.jamSlowMs;
@@ -171,7 +176,7 @@ function updateSplats(state: GameState, dtMs: number): void {
 
     for (const playerId of PLAYER_IDS) {
       const player = state.players[playerId];
-      if (Math.hypot(player.x - splat.x, player.y - splat.y) < player.radius + splat.radius) {
+      if (player.zLevel === (splat.zLevel??0) && Math.hypot(player.x - splat.x, player.y - splat.y) < player.radius + splat.radius) {
         player.slowTimerMs = Math.max(player.slowTimerMs, 120);
       }
     }
@@ -193,10 +198,12 @@ function updateImpacts(state: GameState, dtMs: number): void {
 }
 
 function addSplat(state: GameState, x: number, y: number): SplatState {
+  const source=state.projectiles.find(projectile=>Math.hypot(projectile.x-x,projectile.y-y)<1);
   const splat: SplatState = {
     id: `splat-${state.tick}-${state.splats.length}`,
     x,
     y,
+    zLevel: source?.zLevel ?? 0,
     radius: GAME_BALANCE.splatRadius,
     expiresAtMs: state.elapsedMs + GAME_BALANCE.splatLifetimeMs
   };

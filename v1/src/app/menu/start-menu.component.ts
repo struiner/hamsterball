@@ -4,7 +4,7 @@ import { SpriteAtlasService } from '../game/services/sprite-atlas.service';
 import { SpriteButtonComponent } from '../shared/ui/sprite-button/sprite-button.component';
 import { SpritePanelComponent } from '../shared/ui/sprite-panel/sprite-panel.component';
 
-export type MenuAction = 'play-local' | 'host-game' | 'join-game' | 'settings' | 'credits';
+export type MenuAction = 'play-local' | 'host-game' | 'join-game' | 'editor' | 'settings' | 'help' | 'support' | 'credits';
 
 interface MenuItem {
   id: MenuAction;
@@ -27,7 +27,10 @@ export class StartMenuComponent implements AfterViewInit {
     { id: 'play-local', label: 'Play Local', spriteId: 'button.primary.play' },
     { id: 'host-game', label: 'Host Game', spriteId: 'button.accent.blue.join' },
     { id: 'join-game', label: 'Join Game', spriteId: 'button.accent.pink.ready' },
+    { id: 'editor', label: 'Map Editor', spriteId: 'button.secondary.options' },
     { id: 'settings', label: 'Settings', spriteId: 'button.secondary.options' },
+    { id: 'help', label: 'Help & Controls', spriteId: 'button.accent.green.store' },
+    { id: 'support', label: 'Support / Patreon', spriteId: 'button.accent.pink.ready' },
     { id: 'credits', label: 'Credits', spriteId: 'button.accent.green.store' }
   ];
   status = 'Local first-playable ready';

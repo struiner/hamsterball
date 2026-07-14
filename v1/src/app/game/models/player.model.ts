@@ -20,6 +20,13 @@ export interface PlayerState {
   color: PlayerColor;
   x: number;
   y: number;
+  zLevel: number;
+  zOffset: number;
+  verticalVelocity: number;
+  transitionCooldownMs: number;
+  suppressedTransitionId?: string;
+  lastTransitionId?: string;
+  lastZChangeAt?: number;
   vx: number;
   vy: number;
   radius: number;
