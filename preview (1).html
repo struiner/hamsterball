@@ -1,0 +1,1247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Hamsterball Hunt: Living Room Arena</title>
+<style>
+  :root {
+    --bg: #11131a;
+    --panel: #1d2230;
+    --ink: #f6efd8;
+    --blue: #55b7ff;
+    --pink: #ff73b7;
+    --gold: #ffd166;
+    --green: #8fd694;
+    --danger: #ff6b6b;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow: hidden;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+
+  canvas {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    image-rendering: pixelated;
+    background: #171a22;
+  }
+
+  #ui {
+    position: fixed;
+    left: 12px;
+    bottom: 12px;
+    width: min(720px, calc(100vw - 24px));
+    background: rgba(20, 24, 34, .92);
+    border: 2px solid rgba(255,255,255,.18);
+    border-radius: 14px;
+    padding: 10px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,.35);
+    z-index: 10;
+  }
+
+  #ui summary {
+    cursor: pointer;
+    font-weight: 800;
+    color: var(--gold);
+  }
+
+  #net {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  textarea {
+    width: 100%;
+    height: 86px;
+    resize: vertical;
+    background: #0e1118;
+    color: #d7f7ff;
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 8px;
+    padding: 8px;
+    font-size: 11px;
+  }
+
+  button {
+    appearance: none;
+    border: 0;
+    border-radius: 9px;
+    background: #2f87ff;
+    color: white;
+    padding: 8px 10px;
+    font-weight: 800;
+    cursor: pointer;
+    margin: 4px 4px 0 0;
+  }
+
+  button.secondary { background: #6d7487; }
+  button.pink { background: #d94f9f; }
+  button.green { background: #3caa68; }
+
+  .hint {
+    color: rgba(246,239,216,.72);
+    font-size: 12px;
+    line-height: 1.4;
+    margin-top: 8px;
+  }
+
+  #status {
+    color: var(--green);
+    font-weight: 800;
+  }
+
+  @media (max-width: 700px) {
+    #net { grid-template-columns: 1fr; }
+    #ui { font-size: 12px; }
+  }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<details id="ui" open>
+  <summary>Hamsterball WebRTC Console · <span id="status">offline local mode</span></summary>
+
+  <div id="net">
+    <div>
+      <strong>Local Signal</strong>
+      <textarea id="localSignal" readonly placeholder="Offer or answer appears here. Copy this to the other browser."></textarea>
+      <button id="createOffer">Create Offer</button>
+      <button id="acceptAnswer" class="green">Accept Answer</button>
+    </div>
+
+    <div>
+      <strong>Remote Signal</strong>
+      <textarea id="remoteSignal" placeholder="Paste the other browser's offer or answer here."></textarea>
+      <button id="joinOffer" class="pink">Join Offer</button>
+      <button id="resetNet" class="secondary">Reset Net</button>
+    </div>
+  </div>
+
+  <div class="hint">
+    Local test: blue uses <b>WASD + Space</b>, pink uses <b>Arrow keys + Enter</b>.<br>
+    WebRTC: host becomes blue, joiner becomes pink. The arena is larger than either viewport; use the center minimap to hunt.
+  </div>
+</details>
+
+<script>
+(() => {
+  "use strict";
+
+  const canvas = document.getElementById("game");
+  const ctx = canvas.getContext("2d");
+
+  const localSignal = document.getElementById("localSignal");
+  const remoteSignal = document.getElementById("remoteSignal");
+  const statusEl = document.getElementById("status");
+
+  const WORLD = { w: 2400, h: 1600 };
+  const VIEW = { pad: 18 };
+
+  const TILE = 48;
+  const keys = new Set();
+
+  let W = 0;
+  let H = 0;
+  let role = "localBoth"; // "p1", "p2", or "localBoth"
+  let rtc = null;
+  let channel = null;
+  let lastNetSend = 0;
+
+  const rng = mulberry32(20260709);
+
+  const weapons = [
+    {
+      id: "bubble",
+      name: "Bubble Popper",
+      color: "#7edbff",
+      cooldown: 260,
+      speed: 9,
+      ttl: 80,
+      size: 7,
+      effect: "bubbles"
+    },
+    {
+      id: "jam",
+      name: "Jam Splat",
+      color: "#ff5cab",
+      cooldown: 520,
+      speed: 6,
+      ttl: 70,
+      size: 12,
+      effect: "sticky"
+    },
+    {
+      id: "crumb",
+      name: "Crumb Mine",
+      color: "#e3b66d",
+      cooldown: 650,
+      speed: 0,
+      ttl: 420,
+      size: 13,
+      effect: "mine"
+    }
+  ];
+
+  const world = {
+    obstacles: [],
+    hides: [],
+    pickups: [],
+    projectiles: [],
+    crumbs: [],
+    splats: [],
+    particles: []
+  };
+
+  const players = {
+    p1: makePlayer("p1", "NIBBLES", "#55b7ff", 260, 280),
+    p2: makePlayer("p2", "PICKLES", "#ff73b7", WORLD.w - 300, WORLD.h - 280)
+  };
+
+  generateWorld();
+
+  window.addEventListener("resize", resize);
+  resize();
+
+  window.addEventListener("keydown", e => {
+    keys.add(e.code);
+    if (["Space", "Enter", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(e.code)) {
+      e.preventDefault();
+    }
+  });
+
+  window.addEventListener("keyup", e => keys.delete(e.code));
+
+  document.getElementById("createOffer").onclick = createOffer;
+  document.getElementById("joinOffer").onclick = joinOffer;
+  document.getElementById("acceptAnswer").onclick = acceptAnswer;
+  document.getElementById("resetNet").onclick = resetNet;
+
+  let last = performance.now();
+  requestAnimationFrame(loop);
+
+  function loop(now) {
+    const dt = Math.min(32, now - last) / 16.6667;
+    last = now;
+
+    update(dt, now);
+    draw(now);
+
+    requestAnimationFrame(loop);
+  }
+
+  function makePlayer(id, name, color, x, y) {
+    return {
+      id,
+      name,
+      color,
+      x,
+      y,
+      vx: 0,
+      vy: 0,
+      r: 25,
+      dirX: id === "p1" ? 1 : -1,
+      dirY: 0,
+      hp: 5,
+      score: 0,
+      weapon: "bubble",
+      weaponName: "Bubble Popper",
+      nextShot: 0,
+      hidden: false,
+      remote: false,
+      wobble: 0
+    };
+  }
+
+  function generateWorld() {
+    world.obstacles.length = 0;
+    world.hides.length = 0;
+    world.pickups.length = 0;
+
+    // Room borders
+    world.obstacles.push(rect(-40, -40, WORLD.w + 80, 40, "wall"));
+    world.obstacles.push(rect(-40, WORLD.h, WORLD.w + 80, 40, "wall"));
+    world.obstacles.push(rect(-40, 0, 40, WORLD.h, "wall"));
+    world.obstacles.push(rect(WORLD.w, 0, 40, WORLD.h, "wall"));
+
+    // Big furniture zones
+    addObstacle(180, 140, 420, 210, "couch");
+    addObstacle(760, 120, 330, 170, "tv cabinet");
+    addObstacle(1420, 130, 360, 210, "kitchen island");
+    addObstacle(1940, 120, 280, 330, "pantry");
+    addObstacle(170, 980, 410, 220, "book pile");
+    addObstacle(810, 1040, 420, 220, "coffee table");
+    addObstacle(1460, 1030, 320, 260, "fruit basket");
+    addObstacle(1950, 970, 290, 260, "chair legs");
+
+    // Maze-like smaller obstacles
+    for (let i = 0; i < 42; i++) {
+      const w = pick([80, 96, 120, 160, 192]);
+      const h = pick([48, 64, 80, 112]);
+      const x = rand(120, WORLD.w - w - 120);
+      const y = rand(110, WORLD.h - h - 110);
+      if (nearSpawn(x, y, w, h)) continue;
+      addObstacle(x, y, w, h, pick(["box", "pillow", "stool", "toy block", "plant pot"]));
+    }
+
+    // Hiding spots: rugs, under-table shadows, blanket patches
+    for (let i = 0; i < 14; i++) {
+      world.hides.push({
+        x: rand(150, WORLD.w - 150),
+        y: rand(150, WORLD.h - 150),
+        r: rand(55, 90),
+        kind: pick(["rug shadow", "blanket fold", "under sofa", "laundry shade"])
+      });
+    }
+
+    // Weapon pickups
+    placePickup(470, 620, "bubble");
+    placePickup(WORLD.w - 500, 640, "jam");
+    placePickup(WORLD.w / 2, WORLD.h / 2, "crumb");
+
+    // Extra duplicates
+    for (let i = 0; i < 10; i++) {
+      placePickup(rand(200, WORLD.w - 200), rand(200, WORLD.h - 200), pick(["bubble", "jam", "crumb"]));
+    }
+  }
+
+  function nearSpawn(x, y, w, h) {
+    const zones = [
+      { x: 260, y: 280 },
+      { x: WORLD.w - 300, y: WORLD.h - 280 }
+    ];
+    return zones.some(s => x < s.x + 220 && x + w > s.x - 220 && y < s.y + 220 && y + h > s.y - 220);
+  }
+
+  function rect(x, y, w, h, type) {
+    return { x, y, w, h, type };
+  }
+
+  function addObstacle(x, y, w, h, type) {
+    world.obstacles.push(rect(x, y, w, h, type));
+  }
+
+  function placePickup(x, y, weaponId) {
+    world.pickups.push({
+      x, y,
+      r: 18,
+      weapon: weaponId,
+      taken: false,
+      respawnAt: 0
+    });
+  }
+
+  function update(dt, now) {
+    const localIds = role === "localBoth" ? ["p1", "p2"] : [role];
+
+    for (const id of localIds) {
+      applyInput(players[id], id, dt, now);
+    }
+
+    for (const p of Object.values(players)) {
+      p.wobble += dt * 0.12;
+      p.hidden = world.hides.some(h => dist(p.x, p.y, h.x, h.y) < h.r);
+    }
+
+    updatePickups(now);
+    updateProjectiles(dt, now);
+    updateParticles(dt);
+
+    if (channel && channel.readyState === "open" && now - lastNetSend > 50) {
+      lastNetSend = now;
+      sendNet({
+        type: "state",
+        role,
+        player: compactPlayer(players[role])
+      });
+    }
+  }
+
+  function applyInput(p, id, dt, now) {
+    let ax = 0;
+    let ay = 0;
+    let fire = false;
+
+    if (id === "p1") {
+      if (keys.has("KeyW")) ay--;
+      if (keys.has("KeyS")) ay++;
+      if (keys.has("KeyA")) ax--;
+      if (keys.has("KeyD")) ax++;
+      fire = keys.has("Space");
+    } else {
+      if (keys.has("ArrowUp")) ay--;
+      if (keys.has("ArrowDown")) ay++;
+      if (keys.has("ArrowLeft")) ax--;
+      if (keys.has("ArrowRight")) ax++;
+      fire = keys.has("Enter");
+    }
+
+    const len = Math.hypot(ax, ay) || 1;
+    ax /= len;
+    ay /= len;
+
+    if (ax || ay) {
+      p.dirX = ax;
+      p.dirY = ay;
+    }
+
+    const speed = p.hidden ? 2.6 : 4.2;
+    p.vx = lerp(p.vx, ax * speed, 0.35);
+    p.vy = lerp(p.vy, ay * speed, 0.35);
+
+    moveWithCollision(p, p.vx * dt, p.vy * dt);
+
+    if (fire) shoot(p, now);
+  }
+
+  function moveWithCollision(p, dx, dy) {
+    p.x += dx;
+    for (const o of world.obstacles) {
+      if (circleRect(p.x, p.y, p.r, o)) {
+        p.x -= dx;
+        p.vx *= -0.25;
+        break;
+      }
+    }
+
+    p.y += dy;
+    for (const o of world.obstacles) {
+      if (circleRect(p.x, p.y, p.r, o)) {
+        p.y -= dy;
+        p.vy *= -0.25;
+        break;
+      }
+    }
+
+    p.x = clamp(p.x, p.r, WORLD.w - p.r);
+    p.y = clamp(p.y, p.r, WORLD.h - p.r);
+  }
+
+  function updatePickups(now) {
+    for (const pu of world.pickups) {
+      if (pu.taken && now > pu.respawnAt) pu.taken = false;
+      if (pu.taken) continue;
+
+      for (const p of Object.values(players)) {
+        if (dist(p.x, p.y, pu.x, pu.y) < p.r + pu.r) {
+          const w = weapons.find(w => w.id === pu.weapon);
+          p.weapon = w.id;
+          p.weaponName = w.name;
+          pu.taken = true;
+          pu.respawnAt = now + 9000;
+          burst(pu.x, pu.y, w.color, 22);
+        }
+      }
+    }
+  }
+
+  function shoot(p, now) {
+    const w = weapons.find(w => w.id === p.weapon);
+    if (now < p.nextShot) return;
+    p.nextShot = now + w.cooldown;
+
+    if (w.id === "crumb") {
+      world.projectiles.push({
+        owner: p.id,
+        x: p.x + p.dirX * 32,
+        y: p.y + p.dirY * 32,
+        vx: 0,
+        vy: 0,
+        r: w.size,
+        ttl: w.ttl,
+        weapon: w.id,
+        color: w.color,
+        armedAt: now + 300
+      });
+      burst(p.x + p.dirX * 32, p.y + p.dirY * 32, w.color, 8);
+      return;
+    }
+
+    world.projectiles.push({
+      owner: p.id,
+      x: p.x + p.dirX * 34,
+      y: p.y + p.dirY * 34,
+      vx: p.dirX * w.speed,
+      vy: p.dirY * w.speed,
+      r: w.size,
+      ttl: w.ttl,
+      weapon: w.id,
+      color: w.color
+    });
+  }
+
+  function updateProjectiles(dt, now) {
+    for (let i = world.projectiles.length - 1; i >= 0; i--) {
+      const b = world.projectiles[i];
+      b.ttl -= dt;
+
+      b.x += b.vx * dt;
+      b.y += b.vy * dt;
+
+      let hitWall = false;
+      for (const o of world.obstacles) {
+        if (circleRect(b.x, b.y, b.r, o)) {
+          hitWall = true;
+          break;
+        }
+      }
+
+      if (hitWall) {
+        if (b.weapon === "bubble") {
+          b.vx *= -0.82;
+          b.vy *= -0.82;
+          b.x += b.vx * dt * 2;
+          b.y += b.vy * dt * 2;
+          b.ttl -= 14;
+        } else {
+          splat(b.x, b.y, b.color);
+          world.projectiles.splice(i, 1);
+          continue;
+        }
+      }
+
+      for (const p of Object.values(players)) {
+        if (p.id === b.owner) continue;
+        if (b.weapon === "crumb" && now < b.armedAt) continue;
+
+        if (dist(p.x, p.y, b.x, b.y) < p.r + b.r) {
+          p.hp--;
+          if (p.hp <= 0) {
+            const owner = players[b.owner];
+            if (owner) owner.score++;
+            p.hp = 5;
+            p.x = p.id === "p1" ? 260 : WORLD.w - 300;
+            p.y = p.id === "p1" ? 280 : WORLD.h - 280;
+            burst(p.x, p.y, p.color, 45);
+          } else {
+            burst(p.x, p.y, b.color, 28);
+          }
+
+          splat(b.x, b.y, b.color);
+          world.projectiles.splice(i, 1);
+          break;
+        }
+      }
+
+      if (b.ttl <= 0 || b.x < -100 || b.y < -100 || b.x > WORLD.w + 100 || b.y > WORLD.h + 100) {
+        if (b.weapon === "crumb") splat(b.x, b.y, b.color);
+        world.projectiles.splice(i, 1);
+      }
+    }
+  }
+
+  function splat(x, y, color) {
+    world.splats.push({ x, y, color, r: rand(18, 36), ttl: 420 });
+    burst(x, y, color, 12);
+    if (world.splats.length > 70) world.splats.shift();
+  }
+
+  function burst(x, y, color, n) {
+    for (let i = 0; i < n; i++) {
+      const a = rand(0, Math.PI * 2);
+      const s = rand(1, 5);
+      world.particles.push({
+        x, y,
+        vx: Math.cos(a) * s,
+        vy: Math.sin(a) * s,
+        life: rand(22, 54),
+        color
+      });
+    }
+  }
+
+  function updateParticles(dt) {
+    for (let i = world.particles.length - 1; i >= 0; i--) {
+      const p = world.particles[i];
+      p.life -= dt;
+      p.x += p.vx * dt;
+      p.y += p.vy * dt;
+      p.vx *= 0.96;
+      p.vy *= 0.96;
+      if (p.life <= 0) world.particles.splice(i, 1);
+    }
+
+    for (let i = world.splats.length - 1; i >= 0; i--) {
+      world.splats[i].ttl -= dt;
+      if (world.splats[i].ttl <= 0) world.splats.splice(i, 1);
+    }
+  }
+
+  function draw(now) {
+    ctx.clearRect(0, 0, W, H);
+
+    const mid = W / 2;
+    const leftView = { x: 0, y: 0, w: mid, h: H, player: players.p1 };
+    const rightView = { x: mid, y: 0, w: mid, h: H, player: players.p2 };
+
+    drawViewport(leftView, "p1", now);
+    drawViewport(rightView, "p2", now);
+
+    // split line
+    ctx.fillStyle = "#0a0c12";
+    ctx.fillRect(mid - 3, 0, 6, H);
+    ctx.fillStyle = "rgba(255,255,255,.18)";
+    ctx.fillRect(mid - 1, 0, 2, H);
+
+    drawHud();
+    drawMinimap();
+  }
+
+  function drawViewport(vp, id, now) {
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(vp.x, vp.y, vp.w, vp.h);
+    ctx.clip();
+
+    const cam = cameraFor(vp.player, vp.w, vp.h);
+    ctx.translate(vp.x - cam.x, vp.y - cam.y);
+
+    drawWorldFloor(cam, vp);
+    drawSplats();
+    drawHides();
+    drawObstacles();
+    drawPickups(now);
+    drawProjectiles();
+    drawPlayers(id);
+    drawParticles();
+
+    ctx.restore();
+
+    // subtle viewport tint
+    ctx.save();
+    ctx.globalAlpha = 0.08;
+    ctx.fillStyle = id === "p1" ? players.p1.color : players.p2.color;
+    ctx.fillRect(vp.x, vp.y, vp.w, vp.h);
+    ctx.restore();
+  }
+
+  function cameraFor(p, vw, vh) {
+    return {
+      x: clamp(p.x - vw / 2, 0, WORLD.w - vw),
+      y: clamp(p.y - vh / 2, 0, WORLD.h - vh)
+    };
+  }
+
+  function drawWorldFloor() {
+    ctx.fillStyle = "#7c5b3e";
+    ctx.fillRect(0, 0, WORLD.w, WORLD.h);
+
+    // Split living room/kitchen materials
+    ctx.fillStyle = "#8a603e";
+    ctx.fillRect(0, 0, WORLD.w * .54, WORLD.h);
+
+    ctx.fillStyle = "#879275";
+    ctx.fillRect(WORLD.w * .54, 0, WORLD.w * .46, WORLD.h);
+
+    // Wood planks
+    for (let y = 0; y < WORLD.h; y += TILE) {
+      for (let x = 0; x < WORLD.w * .54; x += TILE * 2) {
+        ctx.fillStyle = ((x + y) / TILE) % 4 < 2 ? "#936a45" : "#7f5838";
+        ctx.fillRect(x, y, TILE * 2 - 3, TILE - 3);
+      }
+    }
+
+    // Kitchen tiles
+    for (let y = 0; y < WORLD.h; y += TILE) {
+      for (let x = WORLD.w * .54; x < WORLD.w; x += TILE) {
+        ctx.fillStyle = ((x / TILE + y / TILE) % 2) ? "#98a082" : "#77836e";
+        ctx.fillRect(x, y, TILE - 3, TILE - 3);
+      }
+    }
+
+    // Pixel grit
+    ctx.globalAlpha = 0.22;
+    for (let i = 0; i < 450; i++) {
+      ctx.fillStyle = pick(["#442e24", "#d2b48c", "#5a3e31", "#b6a77d"]);
+      ctx.fillRect(rand(20, WORLD.w - 20), rand(20, WORLD.h - 20), rand(2, 7), rand(2, 7));
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  function drawHides() {
+    for (const h of world.hides) {
+      ctx.save();
+      ctx.globalAlpha = 0.72;
+      ctx.fillStyle = h.kind.includes("shadow") || h.kind.includes("under") ? "#24212a" : "#5f6c8d";
+      pixelCircle(h.x, h.y, h.r, 8);
+      ctx.globalAlpha = 0.24;
+      ctx.strokeStyle = "#f6efd8";
+      ctx.lineWidth = 4;
+      ctx.stroke();
+      ctx.restore();
+    }
+  }
+
+  function drawObstacles() {
+    for (const o of world.obstacles) {
+      if (o.type === "wall") {
+        ctx.fillStyle = "#2b2d35";
+      } else if (o.type === "couch") {
+        ctx.fillStyle = "#2d9a88";
+      } else if (o.type.includes("kitchen")) {
+        ctx.fillStyle = "#c6974f";
+      } else if (o.type.includes("book")) {
+        ctx.fillStyle = "#7555a5";
+      } else if (o.type.includes("plant")) {
+        ctx.fillStyle = "#477d44";
+      } else if (o.type.includes("pillow")) {
+        ctx.fillStyle = "#b45aa3";
+      } else {
+        ctx.fillStyle = "#6b5a4b";
+      }
+
+      roundRect(o.x, o.y, o.w, o.h, 10);
+      ctx.fill();
+
+      ctx.strokeStyle = "rgba(0,0,0,.45)";
+      ctx.lineWidth = 6;
+      ctx.stroke();
+
+      ctx.fillStyle = "rgba(255,255,255,.12)";
+      ctx.fillRect(o.x + 8, o.y + 8, Math.max(10, o.w - 16), 8);
+
+      // Indicative pixels
+      ctx.globalAlpha = 0.45;
+      for (let i = 0; i < 8; i++) {
+        ctx.fillStyle = i % 2 ? "#fff3" : "#0004";
+        ctx.fillRect(o.x + rand(10, o.w - 15), o.y + rand(12, o.h - 14), rand(4, 12), rand(4, 12));
+      }
+      ctx.globalAlpha = 1;
+    }
+  }
+
+  function drawSplats() {
+    for (const s of world.splats) {
+      ctx.save();
+      ctx.globalAlpha = clamp(s.ttl / 420, 0, .55);
+      ctx.fillStyle = s.color;
+      pixelCircle(s.x, s.y, s.r, 6);
+      for (let i = 0; i < 5; i++) {
+        ctx.fillRect(s.x + rand(-s.r, s.r), s.y + rand(-s.r, s.r), rand(4, 12), rand(4, 12));
+      }
+      ctx.restore();
+    }
+  }
+
+  function drawPickups(now) {
+    for (const pu of world.pickups) {
+      if (pu.taken) continue;
+      const w = weapons.find(w => w.id === pu.weapon);
+      const bob = Math.sin(now / 230 + pu.x) * 4;
+
+      ctx.save();
+      ctx.translate(pu.x, pu.y + bob);
+
+      ctx.globalAlpha = 0.24;
+      ctx.fillStyle = w.color;
+      pixelCircle(0, 0, 34, 4);
+
+      ctx.globalAlpha = 1;
+      ctx.fillStyle = "#11131a";
+      pixelCircle(0, 0, 22, 4);
+
+      ctx.strokeStyle = w.color;
+      ctx.lineWidth = 5;
+      ctx.stroke();
+
+      ctx.fillStyle = w.color;
+      if (pu.weapon === "bubble") {
+        ctx.beginPath();
+        ctx.arc(0, 0, 9, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = "#fff";
+        ctx.fillRect(3, -6, 4, 4);
+      } else if (pu.weapon === "jam") {
+        ctx.fillRect(-10, -9, 20, 18);
+        ctx.fillStyle = "#ffd0e7";
+        ctx.fillRect(-4, -14, 8, 6);
+      } else {
+        ctx.fillRect(-12, -7, 24, 14);
+        ctx.fillRect(-5, -15, 10, 8);
+      }
+
+      ctx.restore();
+    }
+  }
+
+  function drawProjectiles() {
+    for (const b of world.projectiles) {
+      ctx.save();
+      ctx.fillStyle = b.color;
+      ctx.globalAlpha = b.weapon === "crumb" ? 0.9 : 0.82;
+      pixelCircle(b.x, b.y, b.r, 4);
+      ctx.globalAlpha = 1;
+      ctx.fillStyle = "rgba(255,255,255,.8)";
+      ctx.fillRect(b.x - 2, b.y - b.r + 3, 4, 4);
+      ctx.restore();
+    }
+  }
+
+  function drawPlayers(viewerId) {
+    for (const p of Object.values(players)) {
+      const alpha = p.hidden && p.id !== viewerId ? 0.35 : 1;
+
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.translate(p.x, p.y);
+
+      // Shadow
+      ctx.fillStyle = "rgba(0,0,0,.35)";
+      pixelCircle(4, 8, p.r + 5, 6);
+
+      // Glass hamsterball
+      ctx.fillStyle = p.color + "55";
+      pixelCircle(0, 0, p.r + 8, 8);
+      ctx.strokeStyle = p.color;
+      ctx.lineWidth = 5;
+      ctx.stroke();
+
+      ctx.strokeStyle = "rgba(255,255,255,.42)";
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.arc(-4, -4, p.r + 2, -2.7, -0.7);
+      ctx.stroke();
+
+      // Hamster body
+      ctx.fillStyle = "#c68a4a";
+      pixelCircle(-3, 2, 18, 6);
+
+      // Face patch
+      ctx.fillStyle = "#f4d2a0";
+      pixelCircle(2, 5, 11, 5);
+
+      // Ears
+      ctx.fillStyle = "#b7793f";
+      pixelCircle(-13, -10, 6, 3);
+      pixelCircle(12, -10, 6, 3);
+
+      // Eyes
+      ctx.fillStyle = "#17120d";
+      ctx.fillRect(-4, 0, 4, 4);
+      ctx.fillRect(8, 0, 4, 4);
+
+      // Tiny nose
+      ctx.fillStyle = "#3a1c1c";
+      ctx.fillRect(3, 7, 4, 3);
+
+      // Blush pixels
+      ctx.fillStyle = "#ff9dbd";
+      ctx.fillRect(-9, 8, 4, 3);
+      ctx.fillRect(13, 8, 4, 3);
+
+      // Direction nub / toy launcher
+      const ang = Math.atan2(p.dirY, p.dirX);
+      ctx.rotate(ang);
+      ctx.fillStyle = "#2e3547";
+      ctx.fillRect(18, -6, 24, 12);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(38, -4, 7, 8);
+
+      ctx.restore();
+
+      // Name tag
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.font = "bold 13px ui-monospace, monospace";
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#11131a";
+      ctx.fillRect(p.x - 45, p.y - 55, 90, 18);
+      ctx.fillStyle = p.color;
+      ctx.fillText(p.name, p.x, p.y - 41);
+      ctx.restore();
+    }
+  }
+
+  function drawParticles() {
+    for (const p of world.particles) {
+      ctx.globalAlpha = clamp(p.life / 54, 0, 1);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(p.x, p.y, 4, 4);
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  function drawHud() {
+    drawPlayerHud(18, 16, players.p1, "left");
+    drawPlayerHud(W - 320, 16, players.p2, "right");
+
+    ctx.save();
+    ctx.fillStyle = "rgba(8,10,14,.82)";
+    roundRect(W / 2 - 100, 15, 200, 58, 12);
+    ctx.fill();
+
+    ctx.strokeStyle = "rgba(255,255,255,.20)";
+    ctx.lineWidth = 3;
+    ctx.stroke();
+
+    ctx.font = "bold 24px ui-monospace, monospace";
+    ctx.textAlign = "center";
+    ctx.fillStyle = "#f6efd8";
+    ctx.fillText("HAMSTERBALLS", W / 2, 40);
+
+    ctx.font = "bold 12px ui-monospace, monospace";
+    ctx.fillStyle = "#ffd166";
+    ctx.fillText("hunt, splat, squeak, repeat", W / 2, 60);
+    ctx.restore();
+  }
+
+  function drawPlayerHud(x, y, p, align) {
+    ctx.save();
+
+    ctx.fillStyle = "rgba(8,10,14,.82)";
+    roundRect(x, y, 300, 86, 12);
+    ctx.fill();
+
+    ctx.strokeStyle = p.color;
+    ctx.lineWidth = 4;
+    ctx.stroke();
+
+    ctx.fillStyle = p.color;
+    pixelCircle(x + 42, y + 43, 29, 5);
+
+    ctx.fillStyle = "#c68a4a";
+    pixelCircle(x + 42, y + 43, 15, 4);
+    ctx.fillStyle = "#17120d";
+    ctx.fillRect(x + 37, y + 40, 4, 4);
+    ctx.fillRect(x + 46, y + 40, 4, 4);
+
+    ctx.font = "bold 20px ui-monospace, monospace";
+    ctx.fillStyle = "#fff";
+    ctx.textAlign = "left";
+    ctx.fillText(p.name, x + 82, y + 28);
+
+    ctx.font = "bold 14px ui-monospace, monospace";
+    ctx.fillStyle = "#ffd166";
+    ctx.fillText(p.weaponName, x + 82, y + 53);
+
+    for (let i = 0; i < 5; i++) {
+      ctx.fillStyle = i < p.hp ? p.color : "rgba(255,255,255,.16)";
+      ctx.fillRect(x + 82 + i * 24, y + 64, 18, 12);
+    }
+
+    ctx.font = "bold 32px ui-monospace, monospace";
+    ctx.textAlign = "right";
+    ctx.fillStyle = p.color;
+    ctx.fillText(String(p.score).padStart(2, "0"), x + 280, y + 56);
+
+    ctx.restore();
+  }
+
+  function drawMinimap() {
+    const mw = Math.min(360, W * 0.34);
+    const mh = mw * (WORLD.h / WORLD.w);
+    const mx = W / 2 - mw / 2;
+    const my = H / 2 - mh / 2;
+
+    ctx.save();
+
+    ctx.fillStyle = "rgba(7,9,13,.88)";
+    roundRect(mx - 12, my - 38, mw + 24, mh + 66, 14);
+    ctx.fill();
+
+    ctx.strokeStyle = "rgba(255,255,255,.24)";
+    ctx.lineWidth = 3;
+    ctx.stroke();
+
+    ctx.font = "bold 15px ui-monospace, monospace";
+    ctx.textAlign = "center";
+    ctx.fillStyle = "#f6efd8";
+    ctx.fillText("CENTER MINIMAP · ARENA LARGER THAN VIEW", W / 2, my - 15);
+
+    ctx.fillStyle = "#5f513c";
+    ctx.fillRect(mx, my, mw, mh);
+
+    ctx.fillStyle = "#7d866d";
+    ctx.fillRect(mx + mw * .54, my, mw * .46, mh);
+
+    const sx = mw / WORLD.w;
+    const sy = mh / WORLD.h;
+
+    for (const h of world.hides) {
+      ctx.globalAlpha = .45;
+      ctx.fillStyle = "#252638";
+      ctx.beginPath();
+      ctx.arc(mx + h.x * sx, my + h.y * sy, Math.max(2, h.r * sx), 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    ctx.globalAlpha = 1;
+    for (const o of world.obstacles) {
+      ctx.fillStyle = o.type === "wall" ? "#1a1d26" : "#c6b084";
+      ctx.fillRect(mx + o.x * sx, my + o.y * sy, Math.max(1, o.w * sx), Math.max(1, o.h * sy));
+    }
+
+    // View rectangles
+    drawMiniView(players.p1, "#55b7ff");
+    drawMiniView(players.p2, "#ff73b7");
+
+    // Players
+    drawMiniPlayer(players.p1);
+    drawMiniPlayer(players.p2);
+
+    ctx.font = "bold 13px ui-monospace, monospace";
+    ctx.textAlign = "center";
+    ctx.fillStyle = "#55b7ff";
+    ctx.fillText("■ NIBBLES", W / 2 - 60, my + mh + 22);
+    ctx.fillStyle = "#ff73b7";
+    ctx.fillText("■ PICKLES", W / 2 + 70, my + mh + 22);
+
+    ctx.restore();
+
+    function drawMiniView(p, color) {
+      const vw = W / 2;
+      const vh = H;
+      const cam = cameraFor(p, vw, vh);
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 2;
+      ctx.setLineDash([5, 4]);
+      ctx.strokeRect(mx + cam.x * sx, my + cam.y * sy, vw * sx, vh * sy);
+      ctx.setLineDash([]);
+    }
+
+    function drawMiniPlayer(p) {
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.arc(mx + p.x * sx, my + p.y * sy, 6, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "#fff";
+      ctx.fillRect(mx + p.x * sx - 1, my + p.y * sy - 1, 2, 2);
+    }
+  }
+
+  function resize() {
+    const dpr = Math.max(1, Math.min(2, devicePixelRatio || 1));
+    W = Math.floor(innerWidth);
+    H = Math.floor(innerHeight);
+    canvas.width = Math.floor(W * dpr);
+    canvas.height = Math.floor(H * dpr);
+    canvas.style.width = W + "px";
+    canvas.style.height = H + "px";
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.imageSmoothingEnabled = false;
+  }
+
+  async function createOffer() {
+    resetNet(false);
+    role = "p1";
+    status("creating offer as blue host...");
+
+    rtc = makePeer();
+    channel = rtc.createDataChannel("hamsterballs");
+    wireChannel(channel);
+
+    const offer = await rtc.createOffer();
+    await rtc.setLocalDescription(offer);
+    await waitIceGathering(rtc);
+
+    localSignal.value = JSON.stringify(rtc.localDescription);
+    status("offer ready; copy it to the joining browser");
+  }
+
+  async function joinOffer() {
+    resetNet(false);
+    role = "p2";
+    status("joining as pink player...");
+
+    rtc = makePeer();
+    rtc.ondatachannel = ev => {
+      channel = ev.channel;
+      wireChannel(channel);
+    };
+
+    const offer = JSON.parse(remoteSignal.value);
+    await rtc.setRemoteDescription(offer);
+
+    const answer = await rtc.createAnswer();
+    await rtc.setLocalDescription(answer);
+    await waitIceGathering(rtc);
+
+    localSignal.value = JSON.stringify(rtc.localDescription);
+    status("answer ready; copy it back to the host");
+  }
+
+  async function acceptAnswer() {
+    if (!rtc) {
+      status("create an offer first");
+      return;
+    }
+
+    const answer = JSON.parse(remoteSignal.value);
+    await rtc.setRemoteDescription(answer);
+    status("answer accepted; waiting for data channel");
+  }
+
+  function makePeer() {
+    const peer = new RTCPeerConnection({
+      iceServers: [{ urls: "stun:stun.l.google.com:19302" }]
+    });
+
+    peer.onconnectionstatechange = () => {
+      status("peer: " + peer.connectionState + " · role: " + role);
+    };
+
+    peer.oniceconnectionstatechange = () => {
+      status("ice: " + peer.iceConnectionState + " · role: " + role);
+    };
+
+    return peer;
+  }
+
+  function wireChannel(ch) {
+    ch.onopen = () => {
+      status("connected · " + (role === "p1" ? "blue host" : "pink joiner"));
+      // Put each player back to their side when a match starts.
+      if (role === "p1") {
+        players.p1.x = 260; players.p1.y = 280;
+      } else {
+        players.p2.x = WORLD.w - 300; players.p2.y = WORLD.h - 280;
+      }
+    };
+
+    ch.onclose = () => status("data channel closed");
+    ch.onerror = () => status("data channel error");
+
+    ch.onmessage = ev => {
+      try {
+        const msg = JSON.parse(ev.data);
+        if (msg.type === "state" && msg.player) {
+          const remoteId = msg.player.id;
+          if (remoteId && players[remoteId] && remoteId !== role) {
+            Object.assign(players[remoteId], msg.player);
+          }
+        }
+      } catch {
+        // Ignore malformed messages.
+      }
+    };
+  }
+
+  function sendNet(msg) {
+    if (!channel || channel.readyState !== "open") return;
+    channel.send(JSON.stringify(msg));
+  }
+
+  function compactPlayer(p) {
+    return {
+      id: p.id,
+      name: p.name,
+      color: p.color,
+      x: p.x,
+      y: p.y,
+      vx: p.vx,
+      vy: p.vy,
+      r: p.r,
+      dirX: p.dirX,
+      dirY: p.dirY,
+      hp: p.hp,
+      score: p.score,
+      weapon: p.weapon,
+      weaponName: p.weaponName,
+      nextShot: p.nextShot,
+      hidden: p.hidden,
+      wobble: p.wobble
+    };
+  }
+
+  function resetNet(resetRole = true) {
+    if (channel) channel.close();
+    if (rtc) rtc.close();
+    rtc = null;
+    channel = null;
+    localSignal.value = "";
+    if (resetRole) {
+      role = "localBoth";
+      status("offline local mode");
+    }
+  }
+
+  function waitIceGathering(peer) {
+    if (peer.iceGatheringState === "complete") return Promise.resolve();
+    return new Promise(resolve => {
+      const done = () => {
+        if (peer.iceGatheringState === "complete") {
+          peer.removeEventListener("icegatheringstatechange", done);
+          resolve();
+        }
+      };
+      peer.addEventListener("icegatheringstatechange", done);
+      setTimeout(resolve, 1500); // Good enough for a tiny manual-signaling prototype.
+    });
+  }
+
+  function status(text) {
+    statusEl.textContent = text;
+  }
+
+  function roundRect(x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+
+  function pixelCircle(x, y, r, step) {
+    ctx.beginPath();
+    for (let a = 0; a <= Math.PI * 2 + .01; a += Math.PI / 16) {
+      const px = x + Math.round(Math.cos(a) * r / step) * step;
+      const py = y + Math.round(Math.sin(a) * r / step) * step;
+      if (a === 0) ctx.moveTo(px, py);
+      else ctx.lineTo(px, py);
+    }
+    ctx.closePath();
+    ctx.fill();
+  }
+
+  function circleRect(cx, cy, cr, r) {
+    const nx = clamp(cx, r.x, r.x + r.w);
+    const ny = clamp(cy, r.y, r.y + r.h);
+    return dist(cx, cy, nx, ny) < cr;
+  }
+
+  function dist(x1, y1, x2, y2) {
+    return Math.hypot(x2 - x1, y2 - y1);
+  }
+
+  function clamp(v, a, b) {
+    return Math.max(a, Math.min(b, v));
+  }
+
+  function lerp(a, b, t) {
+    return a + (b - a) * t;
+  }
+
+  function rand(a, b) {
+    return a + rng() * (b - a);
+  }
+
+  function pick(arr) {
+    return arr[Math.floor(rng() * arr.length)];
+  }
+
+  function mulberry32(seed) {
+    return function() {
+      let t = seed += 0x6D2B79F5;
+      t = Math.imul(t ^ t >>> 15, t | 1);
+      t ^= t + Math.imul(t ^ t >>> 7, t | 61);
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+  }
+})();
+</script>
+</body>
+</html>

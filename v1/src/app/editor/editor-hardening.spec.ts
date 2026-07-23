@@ -1,0 +1,16 @@
+import { TestBed } from '@angular/core/testing';
+import { EditorHistoryService } from './services/editor-history.service';
+import { MapEditorStateService } from './services/map-editor-state.service';
+import { WORLD_ASSETS } from '../game/services/world-asset-catalog.service';
+import { createCollision,detachCollision,resizeCollision } from './systems/editor-collision.system';
+import { filterAssets } from './systems/editor-palette.system';
+import { placeObject } from './systems/editor-placement.system';
+import { validateCirclePlacement,validateObjectPlacement } from './systems/editor-placement-validation.system';
+import { rotateObject } from './systems/editor-rotation.system';
+describe('Editor production hardening',()=>{let state:MapEditorStateService;beforeEach(()=>{TestBed.configureTestingModule({providers:[MapEditorStateService,EditorHistoryService]});state=TestBed.inject(MapEditorStateService);});
+ it('undoes and redoes document edits',()=>{const history=TestBed.inject(EditorHistoryService),d=state.document$.value;history.push(d);placeObject(d,WORLD_ASSETS[0],100,100);const undone=history.undo(d)!;expect(undone.objectLayers.length).toBe(0);const redone=history.redo(undone)!;expect(redone.objectLayers.length).toBe(1);});
+ it('rotates generated collision while preserving detached collision',()=>{const d=state.document$.value,o=placeObject(d,WORLD_ASSETS[0],100,100),generated=d.collisionRects[0],manual=createCollision(d,10,10,20,30);manual.sourceObjectId=o.id;detachCollision(manual);const oldW=generated.w;rotateObject(d,o);expect(Number(o.rotation)).toBe(90);expect(generated.h).toBe(oldW);expect(manual.x).toBe(10);});
+ it('reports valid, overlapping and out-of-bounds placements',()=>{const d=state.document$.value,a=WORLD_ASSETS[0];expect(validateObjectPlacement(d,a,300,300).valid).toBeTrue();placeObject(d,a,300,300);expect(validateObjectPlacement(d,a,300,300).reason).toBe('overlaps solid object');expect(validateCirclePlacement(d,-2,20,24).reason).toBe('outside map bounds');});
+ it('creates and safely resizes manual collision',()=>{const d=state.document$.value,c=createCollision(d,10,20);expect(c.generated).toBeFalse();resizeCollision(c,-5,0);expect(c.w).toBe(1);expect(c.h).toBe(1);});
+ it('filters the asset palette by search and category',()=>{expect(filterAssets(WORLD_ASSETS,'sofa').every(a=>a.spriteId.includes('sofa'))).toBeTrue();expect(filterAssets(WORLD_ASSETS,'','rug').every(a=>a.category==='rug')).toBeTrue();});
+});

@@ -1,0 +1,4 @@
+import { GeneratedMap } from '../../game/models/map.model';
+export interface PlayerSpawnAssignment{id:string;x:number;y:number;zLevel:number}
+export function allocateMultiplayerSpawns(map:GeneratedMap,ids:string[]):PlayerSpawnAssignment[]{const candidates=map.playerSpawns.map(s=>({x:s.x,y:s.y,zLevel:s.zLevel??0}));const margin=42,step=Math.max(64,map.tileSize);for(let y=margin;y<map.height-margin;y+=step)for(let x=margin;x<map.width-margin;x+=step)if(safe(map,x,y)&&!candidates.some(p=>Math.hypot(p.x-x,p.y-y)<96))candidates.push({x,y,zLevel:0});return ids.map((id,index)=>{const point=candidates[index]??{x:margin+index*step,y:margin,zLevel:0};return{id,...point};});}
+function safe(map:GeneratedMap,x:number,y:number){const radius=30;if(map.collisionRects.some(r=>x+radius>r.x&&x-radius<r.x+r.w&&y+radius>r.y&&y-radius<r.y+r.h))return false;if(map.verticalTransitions?.some(t=>x>t.x-radius&&x<t.x+t.w+radius&&y>t.y-radius&&y<t.y+t.h+radius))return false;return true;}

@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "animations": {
+    "hamster.nibbles.roll.north": {
+      "frames": [
+        "hamster.nibbles.roll.north.01",
+        "hamster.nibbles.roll.north.02"
+      ],
+      "frameDurationMs": 110,
+      "loop": true
+    },
+    "hamster.nibbles.roll.east": {
+      "frames": [
+        "hamster.nibbles.roll.east.01",
+        "hamster.nibbles.roll.east.02"
+      ],
+      "frameDurationMs": 110,
+      "loop": true
+    },
+    "hamster.nibbles.roll.south": {
+      "frames": [
+        "hamster.nibbles.roll.south.01",
+        "hamster.nibbles.roll.south.02"
+      ],
+      "frameDurationMs": 110,
+      "loop": true
+    },
+    "hamster.nibbles.roll.west": {
+      "frames": [
+        "hamster.nibbles.roll.west.01",
+        "hamster.nibbles.roll.west.02"
+      ],
+      "frameDurationMs": 110,
+      "loop": true
+    },
+    "hamster.pickles.roll.north": {
+      "frames": [
+        "hamster.pickles.roll.north.01",
+        "hamster.pickles.roll.north.02"
+      ],
+      "frameDurationMs": 110,
+      "loop": true
+    },
+    "hamster.pickles.roll.east": {
+      "frames": [
+        "hamster.pickles.roll.east.01",
+        "hamster.pickles.roll.east.02"
+      ],
+      "frameDurationMs": 110,
+      "loop": true
+    },
+    "hamster.pickles.roll.south": {
+      "frames": [
+        "hamster.pickles.roll.south.01",
+        "hamster.pickles.roll.south.02"
+      ],
+      "frameDurationMs": 110,
+      "loop": true
+    },
+    "hamster.pickles.roll.west": {
+      "frames": [
+        "hamster.pickles.roll.west.01",
+        "hamster.pickles.roll.west.02"
+      ],
+      "frameDurationMs": 110,
+      "loop": true
+    },
+    "effect.dust": {
+      "frames": [
+        "effect.dust.01",
+        "effect.dust.02",
+        "effect.dust.03",
+        "effect.dust.04"
+      ],
+      "frameDurationMs": 70,
+      "loop": false
+    },
+    "effect.brake": {
+      "frames": [
+        "effect.brake.01",
+        "effect.brake.02",
+        "effect.brake.03",
+        "effect.brake.04"
+      ],
+      "frameDurationMs": 70,
+      "loop": false
+    },
+    "effect.speed": {
+      "frames": [
+        "effect.speed.01",
+        "effect.speed.02",
+        "effect.speed.03",
+        "effect.speed.04"
+      ],
+      "frameDurationMs": 70,
+      "loop": false
+    },
+    "effect.collision": {
+      "frames": [
+        "effect.collision.01",
+        "effect.collision.02",
+        "effect.collision.03",
+        "effect.collision.04"
+      ],
+      "frameDurationMs": 70,
+      "loop": false
+    },
+    "effect.shield": {
+      "frames": [
+        "effect.shield.01",
+        "effect.shield.02",
+        "effect.shield.03",
+        "effect.shield.04"
+      ],
+      "frameDurationMs": 90,
+      "loop": true
+    },
+    "effect.damage": {
+      "frames": [
+        "effect.damage.01",
+        "effect.damage.02",
+        "effect.damage.03",
+        "effect.damage.04"
+      ],
+      "frameDurationMs": 70,
+      "loop": false
+    },
+    "effect.pickup": {
+      "frames": [
+        "effect.pickup.01",
+        "effect.pickup.02",
+        "effect.pickup.03",
+        "effect.pickup.04"
+      ],
+      "frameDurationMs": 70,
+      "loop": false
+    },
+    "effect.respawn": {
+      "frames": [
+        "effect.respawn.01",
+        "effect.respawn.02",
+        "effect.respawn.03",
+        "effect.respawn.04"
+      ],
+      "frameDurationMs": 70,
+      "loop": false
+    }
+  }
+}

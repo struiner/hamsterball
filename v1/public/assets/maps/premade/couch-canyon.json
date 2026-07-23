@@ -1,0 +1,1339 @@
+{
+  "id": "couch-canyon",
+  "name": "Couch Canyon",
+  "description": "A central sofa canyon with short side routes.",
+  "author": "Hamster Ball Battle",
+  "version": 2,
+  "difficulty": "easy",
+  "size": "compact",
+  "theme": "living-room",
+  "tags": [
+    "sprite-authored",
+    "compact"
+  ],
+  "map": {
+    "id": "couch-canyon",
+    "seed": 0,
+    "theme": "living-room",
+    "width": 1600,
+    "height": 1000,
+    "tileSize": 160,
+    "floorLayers": [
+      {
+        "id": "floor-0-0",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-160-0",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-320-0",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-480-0",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-640-0",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-800-0",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-960-0",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1120-0",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1120,
+        "y": 0,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1280-0",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1280,
+        "y": 0,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1440-0",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1440,
+        "y": 0,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-0-160",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 0,
+        "y": 160,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-160-160",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 160,
+        "y": 160,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-320-160",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 320,
+        "y": 160,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-480-160",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 480,
+        "y": 160,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-640-160",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 640,
+        "y": 160,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-800-160",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 800,
+        "y": 160,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-960-160",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 960,
+        "y": 160,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1120-160",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1120,
+        "y": 160,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1280-160",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1280,
+        "y": 160,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1440-160",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1440,
+        "y": 160,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-0-320",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 0,
+        "y": 320,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-160-320",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 160,
+        "y": 320,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-320-320",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 320,
+        "y": 320,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-480-320",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 480,
+        "y": 320,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-640-320",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 640,
+        "y": 320,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-800-320",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 800,
+        "y": 320,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-960-320",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 960,
+        "y": 320,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1120-320",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1120,
+        "y": 320,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1280-320",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1280,
+        "y": 320,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1440-320",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1440,
+        "y": 320,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-0-480",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 0,
+        "y": 480,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-160-480",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 160,
+        "y": 480,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-320-480",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 320,
+        "y": 480,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-480-480",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 480,
+        "y": 480,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-640-480",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 640,
+        "y": 480,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-800-480",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 800,
+        "y": 480,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-960-480",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 960,
+        "y": 480,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1120-480",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1120,
+        "y": 480,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1280-480",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1280,
+        "y": 480,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1440-480",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1440,
+        "y": 480,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-0-640",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 0,
+        "y": 640,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-160-640",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 160,
+        "y": 640,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-320-640",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 320,
+        "y": 640,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-480-640",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 480,
+        "y": 640,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-640-640",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 640,
+        "y": 640,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-800-640",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 800,
+        "y": 640,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-960-640",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 960,
+        "y": 640,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1120-640",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1120,
+        "y": 640,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1280-640",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1280,
+        "y": 640,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1440-640",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1440,
+        "y": 640,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-0-800",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 0,
+        "y": 800,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-160-800",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 160,
+        "y": 800,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-320-800",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 320,
+        "y": 800,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-480-800",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 480,
+        "y": 800,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-640-800",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 640,
+        "y": 800,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-800-800",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 800,
+        "y": 800,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-960-800",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 960,
+        "y": 800,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1120-800",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1120,
+        "y": 800,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1280-800",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1280,
+        "y": 800,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1440-800",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1440,
+        "y": 800,
+        "w": 160,
+        "h": 160,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-0-960",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 0,
+        "y": 960,
+        "w": 160,
+        "h": 40,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-160-960",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 160,
+        "y": 960,
+        "w": 160,
+        "h": 40,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-320-960",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 320,
+        "y": 960,
+        "w": 160,
+        "h": 40,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-480-960",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 480,
+        "y": 960,
+        "w": 160,
+        "h": 40,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-640-960",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 640,
+        "y": 960,
+        "w": 160,
+        "h": 40,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-800-960",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 800,
+        "y": 960,
+        "w": 160,
+        "h": 40,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-960-960",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 960,
+        "y": 960,
+        "w": 160,
+        "h": 40,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1120-960",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1120,
+        "y": 960,
+        "w": 160,
+        "h": 40,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1280-960",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1280,
+        "y": 960,
+        "w": 160,
+        "h": 40,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      },
+      {
+        "id": "floor-1440-960",
+        "spriteId": "flooring.floor_tile.001",
+        "spriteSheet": "living_room_flooring_tiles",
+        "x": 1440,
+        "y": 960,
+        "w": 160,
+        "h": 40,
+        "layer": "floor",
+        "tags": [
+          "floor",
+          "living-room"
+        ]
+      }
+    ],
+    "objectLayers": [
+      {
+        "id": "sofa-main",
+        "spriteId": "furniture.sofa.001",
+        "spriteSheet": "living_room_furniture",
+        "assetType": "sofa",
+        "x": 560,
+        "y": 270,
+        "w": 480,
+        "h": 360,
+        "blocksMovement": true,
+        "blocksProjectiles": true,
+        "providesCover": true,
+        "canHideBehind": true,
+        "zIndex": 10,
+        "tags": [
+          "premade",
+          "sofa"
+        ],
+        "collision": [
+          {
+            "id": "sofa-main-base",
+            "x": 704,
+            "y": 595,
+            "w": 192,
+            "h": 30,
+            "sourceObjectId": "sofa-main",
+            "kind": "cover"
+          }
+        ]
+      },
+      {
+        "id": "coffee-table",
+        "spriteId": "furniture.table.001",
+        "spriteSheet": "living_room_furniture",
+        "assetType": "table",
+        "x": 700,
+        "y": 680,
+        "w": 240,
+        "h": 150,
+        "blocksMovement": true,
+        "blocksProjectiles": false,
+        "providesCover": true,
+        "canHideBehind": true,
+        "zIndex": 10,
+        "tags": [
+          "premade",
+          "table"
+        ],
+        "collision": [
+          {
+            "id": "coffee-table-base",
+            "x": 772,
+            "y": 795,
+            "w": 96,
+            "h": 30,
+            "sourceObjectId": "coffee-table",
+            "kind": "cover"
+          }
+        ]
+      },
+      {
+        "id": "side-chair",
+        "spriteId": "furniture.armchair_sectional.003",
+        "spriteSheet": "living_room_furniture",
+        "assetType": "chair",
+        "x": 180,
+        "y": 120,
+        "w": 300,
+        "h": 280,
+        "blocksMovement": true,
+        "blocksProjectiles": false,
+        "providesCover": true,
+        "canHideBehind": true,
+        "zIndex": 10,
+        "tags": [
+          "premade",
+          "chair"
+        ],
+        "collision": [
+          {
+            "id": "side-chair-base",
+            "x": 270,
+            "y": 365,
+            "w": 120,
+            "h": 30,
+            "sourceObjectId": "side-chair",
+            "kind": "cover"
+          }
+        ]
+      },
+      {
+        "id": "rug",
+        "spriteId": "decor.rug_cushion.001",
+        "spriteSheet": "living_room_decor",
+        "assetType": "rug",
+        "x": 620,
+        "y": 80,
+        "w": 360,
+        "h": 200,
+        "blocksMovement": true,
+        "blocksProjectiles": false,
+        "providesCover": true,
+        "canHideBehind": true,
+        "zIndex": 1,
+        "tags": [
+          "premade",
+          "rug"
+        ],
+        "collision": [
+          {
+            "id": "rug-base",
+            "x": 728,
+            "y": 245,
+            "w": 144,
+            "h": 30,
+            "sourceObjectId": "rug",
+            "kind": "cover"
+          }
+        ]
+      }
+    ],
+    "collisionRects": [
+      {
+        "id": "sofa-main-base",
+        "x": 704,
+        "y": 595,
+        "w": 192,
+        "h": 30,
+        "sourceObjectId": "sofa-main",
+        "kind": "cover"
+      },
+      {
+        "id": "coffee-table-base",
+        "x": 772,
+        "y": 795,
+        "w": 96,
+        "h": 30,
+        "sourceObjectId": "coffee-table",
+        "kind": "cover"
+      },
+      {
+        "id": "side-chair-base",
+        "x": 270,
+        "y": 365,
+        "w": 120,
+        "h": 30,
+        "sourceObjectId": "side-chair",
+        "kind": "cover"
+      },
+      {
+        "id": "rug-base",
+        "x": 728,
+        "y": 245,
+        "w": 144,
+        "h": 30,
+        "sourceObjectId": "rug",
+        "kind": "cover"
+      }
+    ],
+    "hidingZones": [
+      {
+        "id": "sofa-main-hide",
+        "x": 608,
+        "y": 306,
+        "w": 384,
+        "h": 251.99999999999997,
+        "radius": 125.99999999999999,
+        "concealment": 1,
+        "tags": [
+          "hide",
+          "sofa"
+        ]
+      },
+      {
+        "id": "coffee-table-hide",
+        "x": 724,
+        "y": 695,
+        "w": 192,
+        "h": 105,
+        "radius": 52.5,
+        "concealment": 1,
+        "tags": [
+          "hide",
+          "table"
+        ]
+      },
+      {
+        "id": "side-chair-hide",
+        "x": 210,
+        "y": 148,
+        "w": 240,
+        "h": 196,
+        "radius": 98,
+        "concealment": 1,
+        "tags": [
+          "hide",
+          "chair"
+        ]
+      },
+      {
+        "id": "rug-hide",
+        "x": 656,
+        "y": 100,
+        "w": 288,
+        "h": 140,
+        "radius": 70,
+        "concealment": 1,
+        "tags": [
+          "hide",
+          "rug"
+        ]
+      }
+    ],
+    "playerSpawns": [
+      {
+        "id": "p1",
+        "x": 120,
+        "y": 500,
+        "radius": 26,
+        "facingX": 1,
+        "facingY": 0
+      },
+      {
+        "id": "p2",
+        "x": 1480,
+        "y": 500,
+        "radius": 26,
+        "facingX": -1,
+        "facingY": 0
+      }
+    ],
+    "pickupSpawns": [
+      {
+        "id": "weapon-bubble",
+        "kind": "weapon",
+        "x": 1312,
+        "y": 500,
+        "radius": 18,
+        "weaponType": "bubble",
+        "respawnMs": 9000,
+        "tags": [
+          "premade",
+          "weapon"
+        ]
+      },
+      {
+        "id": "weapon-jam",
+        "kind": "weapon",
+        "x": 1056,
+        "y": 760,
+        "radius": 18,
+        "weaponType": "jam",
+        "respawnMs": 9000,
+        "tags": [
+          "premade",
+          "weapon"
+        ]
+      },
+      {
+        "id": "weapon-crumb",
+        "kind": "weapon",
+        "x": 544,
+        "y": 760,
+        "radius": 18,
+        "weaponType": "crumb",
+        "respawnMs": 9000,
+        "tags": [
+          "premade",
+          "weapon"
+        ]
+      },
+      {
+        "id": "booster-health-3",
+        "kind": "booster",
+        "x": 288,
+        "y": 500,
+        "radius": 18,
+        "boosterType": "health",
+        "respawnMs": 12000,
+        "tags": [
+          "premade",
+          "booster"
+        ]
+      },
+      {
+        "id": "booster-shield-4",
+        "kind": "booster",
+        "x": 544,
+        "y": 240,
+        "radius": 18,
+        "boosterType": "shield",
+        "respawnMs": 12000,
+        "tags": [
+          "premade",
+          "booster"
+        ]
+      },
+      {
+        "id": "booster-max-heart-5",
+        "kind": "booster",
+        "x": 1056,
+        "y": 240,
+        "radius": 18,
+        "boosterType": "max-heart",
+        "respawnMs": 12000,
+        "tags": [
+          "premade",
+          "booster"
+        ]
+      }
+    ],
+    "minimap": {
+      "backgroundColor": "#101820",
+      "obstacleColor": "#bb9768",
+      "hidingColor": "#6db79e",
+      "p1Color": "#55b7ff",
+      "p2Color": "#ff73b7"
+    },
+    "zones": [
+      {
+        "id": "zone-living",
+        "kind": "living-room",
+        "x": 0,
+        "y": 0,
+        "width": 1600,
+        "height": 1000,
+        "floorSpritePool": [
+          "flooring.floor_tile.001"
+        ],
+        "preferredAssetTags": [
+          "living-room"
+        ]
+      }
+    ]
+  }
+}

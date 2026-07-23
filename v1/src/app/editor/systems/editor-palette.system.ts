@@ -1,0 +1,2 @@
+import { WorldAssetDefinition } from '../../game/models/world-asset.model';
+export function filterAssets(assets:readonly WorldAssetDefinition[],search='',category='all',rarity='all',theme='all'){const q=search.trim().toLowerCase();return assets.filter(a=>(category==='all'||a.category===category)&&(rarity==='all'||a.rarity===rarity)&&(theme==='all'||a.tags.includes(theme))&&(!q||`${a.spriteId} ${a.type} ${a.tags.join(' ')}`.toLowerCase().includes(q)));}

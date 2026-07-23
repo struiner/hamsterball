@@ -1,0 +1,3008 @@
+{
+  "id": "living_room_world_assets_combined_atlas_1024x768",
+  "description": "Combined atlas namespace for all four Hamster Ball Battle living-room world asset sheets at 1024x768.",
+  "targetResolution": {
+    "width": 1024,
+    "height": 768
+  },
+  "coordinateSpace": "pixels",
+  "assets": [
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.sofa.001",
+      "description": "large couch or sofa obstacle/cover asset",
+      "x": 19,
+      "y": 17,
+      "width": 201,
+      "height": 109
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.sofa.002",
+      "description": "large couch or sofa obstacle/cover asset",
+      "x": 240,
+      "y": 18,
+      "width": 199,
+      "height": 107
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.sofa.003",
+      "description": "large couch or sofa obstacle/cover asset",
+      "x": 462,
+      "y": 21,
+      "width": 185,
+      "height": 106
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.sofa.004",
+      "description": "large couch or sofa obstacle/cover asset",
+      "x": 671,
+      "y": 20,
+      "width": 127,
+      "height": 106
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.armchair_sectional.001",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 18,
+      "y": 142,
+      "width": 92,
+      "height": 95
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.armchair_sectional.002",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 165,
+      "y": 142,
+      "width": 94,
+      "height": 95
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.armchair_sectional.003",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 309,
+      "y": 140,
+      "width": 91,
+      "height": 98
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.armchair_sectional.004",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 444,
+      "y": 142,
+      "width": 92,
+      "height": 95
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.armchair_sectional.005",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 581,
+      "y": 141,
+      "width": 163,
+      "height": 97
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.armchair_sectional.006",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 767,
+      "y": 141,
+      "width": 139,
+      "height": 97
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.armchair_sectional.007",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 19,
+      "y": 248,
+      "width": 127,
+      "height": 89
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.armchair_sectional.008",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 173,
+      "y": 248,
+      "width": 126,
+      "height": 78
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.armchair_sectional.009",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 324,
+      "y": 246,
+      "width": 95,
+      "height": 82
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.armchair_sectional.010",
+      "description": "armchair, sectional couch, ottoman or soft seating obstacle",
+      "x": 448,
+      "y": 248,
+      "width": 65,
+      "height": 80
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.table.001",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 549,
+      "y": 264,
+      "width": 68,
+      "height": 64
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.table.002",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 643,
+      "y": 264,
+      "width": 68,
+      "height": 64
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.table.003",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 735,
+      "y": 264,
+      "width": 62,
+      "height": 64
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.table.004",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 820,
+      "y": 265,
+      "width": 60,
+      "height": 63
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.table.005",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 23,
+      "y": 348,
+      "width": 117,
+      "height": 78
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.table.006",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 174,
+      "y": 344,
+      "width": 103,
+      "height": 86
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.table.007",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 324,
+      "y": 348,
+      "width": 100,
+      "height": 77
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.table.008",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 460,
+      "y": 351,
+      "width": 103,
+      "height": 74
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.table.009",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 602,
+      "y": 348,
+      "width": 115,
+      "height": 76
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.table.010",
+      "description": "coffee table, side table, TV stand or small surface obstacle",
+      "x": 754,
+      "y": 351,
+      "width": 144,
+      "height": 70
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.storage.001",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 22,
+      "y": 431,
+      "width": 64,
+      "height": 88
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.storage.002",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 111,
+      "y": 428,
+      "width": 58,
+      "height": 92
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.storage.003",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 198,
+      "y": 436,
+      "width": 62,
+      "height": 83
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.storage.004",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 289,
+      "y": 441,
+      "width": 64,
+      "height": 78
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.storage.005",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 380,
+      "y": 436,
+      "width": 62,
+      "height": 85
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.storage.006",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 468,
+      "y": 432,
+      "width": 77,
+      "height": 86
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.storage.007",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 599,
+      "y": 432,
+      "width": 163,
+      "height": 93
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.storage.008",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 805,
+      "y": 428,
+      "width": 165,
+      "height": 98
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.storage.009",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 21,
+      "y": 527,
+      "width": 93,
+      "height": 137
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.storage.010",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 150,
+      "y": 533,
+      "width": 91,
+      "height": 130
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.storage.011",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 272,
+      "y": 532,
+      "width": 103,
+      "height": 132
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.storage.012",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 405,
+      "y": 556,
+      "width": 134,
+      "height": 102
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.storage.013",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 569,
+      "y": 534,
+      "width": 88,
+      "height": 127
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.storage.014",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 684,
+      "y": 539,
+      "width": 88,
+      "height": 122
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.storage.015",
+      "description": "bookcase, cabinet, shelf, wardrobe, console or plant obstacle",
+      "x": 803,
+      "y": 549,
+      "width": 87,
+      "height": 108
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.bench_chest_lamp.001",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 909,
+      "y": 561,
+      "width": 86,
+      "height": 99
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.bench_chest_lamp.002",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 19,
+      "y": 690,
+      "width": 102,
+      "height": 54
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.bench_chest_lamp.003",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 139,
+      "y": 688,
+      "width": 102,
+      "height": 57
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.bench_chest_lamp.004",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 260,
+      "y": 685,
+      "width": 98,
+      "height": 62
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.bench_chest_lamp.005",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 374,
+      "y": 687,
+      "width": 87,
+      "height": 59
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.bench_chest_lamp.006",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 479,
+      "y": 683,
+      "width": 81,
+      "height": 64
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.bench_chest_lamp.007",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 581,
+      "y": 684,
+      "width": 77,
+      "height": 63
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.bench_chest_lamp.008",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 678,
+      "y": 685,
+      "width": 79,
+      "height": 68
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.bench_chest_lamp.009",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 776,
+      "y": 675,
+      "width": 62,
+      "height": 79
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.bench_chest_lamp.010",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 846,
+      "y": 680,
+      "width": 36,
+      "height": 74
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.bench_chest_lamp.011",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 902,
+      "y": 674,
+      "width": 47,
+      "height": 80
+    },
+    {
+      "sheet": "living_room_furniture",
+      "id": "furniture.bench_chest_lamp.012",
+      "description": "bench, chest, trunk, box, fan, lamp or floor-standing prop",
+      "x": 958,
+      "y": 686,
+      "width": 48,
+      "height": 69
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.001",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 17,
+      "y": 21,
+      "width": 78,
+      "height": 103
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.002",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 104,
+      "y": 20,
+      "width": 86,
+      "height": 105
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.003",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 199,
+      "y": 20,
+      "width": 85,
+      "height": 107
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.004",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 291,
+      "y": 21,
+      "width": 83,
+      "height": 105
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.005",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 383,
+      "y": 20,
+      "width": 89,
+      "height": 106
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.006",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 481,
+      "y": 21,
+      "width": 86,
+      "height": 105
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.007",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 593,
+      "y": 24,
+      "width": 54,
+      "height": 53
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.008",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 659,
+      "y": 26,
+      "width": 53,
+      "height": 51
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.009",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 726,
+      "y": 26,
+      "width": 53,
+      "height": 51
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.010",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 791,
+      "y": 28,
+      "width": 52,
+      "height": 49
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.011",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 858,
+      "y": 27,
+      "width": 64,
+      "height": 48
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.012",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 933,
+      "y": 29,
+      "width": 62,
+      "height": 46
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.013",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 595,
+      "y": 84,
+      "width": 51,
+      "height": 49
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.014",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 659,
+      "y": 83,
+      "width": 52,
+      "height": 50
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.015",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 726,
+      "y": 85,
+      "width": 50,
+      "height": 49
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.016",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 788,
+      "y": 85,
+      "width": 53,
+      "height": 48
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.017",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 857,
+      "y": 83,
+      "width": 66,
+      "height": 52
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.018",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 935,
+      "y": 83,
+      "width": 62,
+      "height": 52
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.001",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 16,
+      "y": 134,
+      "width": 81,
+      "height": 75
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.019",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 103,
+      "y": 134,
+      "width": 83,
+      "height": 76
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.020",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 193,
+      "y": 132,
+      "width": 84,
+      "height": 78
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.021",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 284,
+      "y": 132,
+      "width": 88,
+      "height": 78
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.022",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 386,
+      "y": 132,
+      "width": 84,
+      "height": 77
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.rug_cushion.023",
+      "description": "rug, cushion, pillow or soft floor cover asset",
+      "x": 482,
+      "y": 132,
+      "width": 85,
+      "height": 76
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.002",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 585,
+      "y": 139,
+      "width": 73,
+      "height": 70
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.003",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 669,
+      "y": 140,
+      "width": 74,
+      "height": 69
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.004",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 752,
+      "y": 141,
+      "width": 74,
+      "height": 69
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.005",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 850,
+      "y": 140,
+      "width": 71,
+      "height": 67
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.006",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 931,
+      "y": 143,
+      "width": 68,
+      "height": 66
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.007",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 13,
+      "y": 223,
+      "width": 77,
+      "height": 69
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.008",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 98,
+      "y": 223,
+      "width": 76,
+      "height": 67
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.009",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 181,
+      "y": 226,
+      "width": 77,
+      "height": 65
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.010",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 269,
+      "y": 232,
+      "width": 76,
+      "height": 57
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.011",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 352,
+      "y": 232,
+      "width": 77,
+      "height": 57
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.012",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 441,
+      "y": 220,
+      "width": 74,
+      "height": 71
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.013",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 523,
+      "y": 224,
+      "width": 69,
+      "height": 66
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.014",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 602,
+      "y": 223,
+      "width": 69,
+      "height": 66
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.015",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 685,
+      "y": 216,
+      "width": 74,
+      "height": 74
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.016",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 763,
+      "y": 223,
+      "width": 69,
+      "height": 67
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.017",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 842,
+      "y": 227,
+      "width": 54,
+      "height": 58
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.018",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 902,
+      "y": 232,
+      "width": 50,
+      "height": 53
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.pet_bed_soft_seat.019",
+      "description": "pet bed, pouf, beanbag or novelty hideout asset",
+      "x": 958,
+      "y": 234,
+      "width": 50,
+      "height": 52
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.curtain_wall_plant.001",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 13,
+      "y": 301,
+      "width": 78,
+      "height": 80
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.curtain_wall_plant.002",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 98,
+      "y": 302,
+      "width": 78,
+      "height": 78
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.curtain_wall_plant.003",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 185,
+      "y": 304,
+      "width": 86,
+      "height": 76
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.curtain_wall_plant.004",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 278,
+      "y": 304,
+      "width": 83,
+      "height": 76
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.curtain_wall_plant.005",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 366,
+      "y": 304,
+      "width": 83,
+      "height": 76
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.curtain_wall_plant.006",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 454,
+      "y": 304,
+      "width": 80,
+      "height": 76
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.curtain_wall_plant.007",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 569,
+      "y": 299,
+      "width": 40,
+      "height": 78
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.curtain_wall_plant.008",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 621,
+      "y": 299,
+      "width": 49,
+      "height": 80
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.curtain_wall_plant.009",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 694,
+      "y": 301,
+      "width": 63,
+      "height": 88
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.curtain_wall_plant.010",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 770,
+      "y": 297,
+      "width": 52,
+      "height": 75
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.curtain_wall_plant.011",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 839,
+      "y": 306,
+      "width": 63,
+      "height": 73
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.curtain_wall_plant.012",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 923,
+      "y": 298,
+      "width": 92,
+      "height": 188
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.001",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 18,
+      "y": 425,
+      "width": 44,
+      "height": 57
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.002",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 68,
+      "y": 416,
+      "width": 39,
+      "height": 66
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.003",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 119,
+      "y": 416,
+      "width": 41,
+      "height": 68
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.004",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 176,
+      "y": 417,
+      "width": 32,
+      "height": 66
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.005",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 224,
+      "y": 402,
+      "width": 42,
+      "height": 83
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.006",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 271,
+      "y": 407,
+      "width": 81,
+      "height": 76
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.007",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 362,
+      "y": 395,
+      "width": 78,
+      "height": 91
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.008",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 445,
+      "y": 383,
+      "width": 83,
+      "height": 105
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.009",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 530,
+      "y": 388,
+      "width": 112,
+      "height": 100
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.010",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 651,
+      "y": 386,
+      "width": 83,
+      "height": 99
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.curtain_wall_plant.013",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 755,
+      "y": 377,
+      "width": 83,
+      "height": 110
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.curtain_wall_plant.014",
+      "description": "curtain, wall hanging, hanging plant or decorative greenery",
+      "x": 853,
+      "y": 381,
+      "width": 56,
+      "height": 103
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.011",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 10,
+      "y": 502,
+      "width": 62,
+      "height": 62
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.012",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 82,
+      "y": 506,
+      "width": 61,
+      "height": 57
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.013",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 153,
+      "y": 502,
+      "width": 66,
+      "height": 62
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.014",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 230,
+      "y": 505,
+      "width": 64,
+      "height": 59
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.015",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 305,
+      "y": 502,
+      "width": 65,
+      "height": 62
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.016",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 389,
+      "y": 507,
+      "width": 47,
+      "height": 57
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.017",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 457,
+      "y": 508,
+      "width": 48,
+      "height": 57
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.018",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 523,
+      "y": 507,
+      "width": 45,
+      "height": 57
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.019",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 581,
+      "y": 506,
+      "width": 70,
+      "height": 58
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.020",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 667,
+      "y": 504,
+      "width": 75,
+      "height": 60
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.021",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 761,
+      "y": 504,
+      "width": 69,
+      "height": 60
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.022",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 847,
+      "y": 504,
+      "width": 66,
+      "height": 61
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.plant_basket_lamp.023",
+      "description": "potted plant, floor lamp, basket or woven container prop",
+      "x": 926,
+      "y": 506,
+      "width": 72,
+      "height": 58
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.toy_box_pet_house.001",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 12,
+      "y": 581,
+      "width": 80,
+      "height": 81
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.toy_box_pet_house.002",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 105,
+      "y": 578,
+      "width": 81,
+      "height": 81
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.toy_box_pet_house.003",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 198,
+      "y": 581,
+      "width": 81,
+      "height": 78
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.toy_box_pet_house.004",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 290,
+      "y": 584,
+      "width": 81,
+      "height": 74
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.toy_box_pet_house.005",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 383,
+      "y": 583,
+      "width": 78,
+      "height": 80
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.toy_box_pet_house.006",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 472,
+      "y": 572,
+      "width": 105,
+      "height": 93
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.toy_box_pet_house.007",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 588,
+      "y": 581,
+      "width": 83,
+      "height": 83
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.toy_box_pet_house.008",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 685,
+      "y": 583,
+      "width": 89,
+      "height": 79
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.toy_box_pet_house.009",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 784,
+      "y": 583,
+      "width": 97,
+      "height": 80
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.toy_box_pet_house.010",
+      "description": "storage chest, toy box, pet tent, cardboard box or cozy hideout",
+      "x": 901,
+      "y": 584,
+      "width": 101,
+      "height": 80
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.book_magazine.001",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 21,
+      "y": 677,
+      "width": 76,
+      "height": 74
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.book_magazine.002",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 106,
+      "y": 681,
+      "width": 69,
+      "height": 70
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.book_magazine.003",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 190,
+      "y": 678,
+      "width": 73,
+      "height": 73
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.book_magazine.004",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 278,
+      "y": 682,
+      "width": 85,
+      "height": 69
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.book_magazine.005",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 380,
+      "y": 685,
+      "width": 76,
+      "height": 67
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.book_magazine.006",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 465,
+      "y": 690,
+      "width": 103,
+      "height": 64
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.book_magazine.007",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 575,
+      "y": 689,
+      "width": 91,
+      "height": 69
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.book_magazine.008",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 680,
+      "y": 693,
+      "width": 97,
+      "height": 63
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.book_magazine.009",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 791,
+      "y": 692,
+      "width": 83,
+      "height": 64
+    },
+    {
+      "sheet": "living_room_decor",
+      "id": "decor.book_magazine.010",
+      "description": "book, magazine stack, open book or reading clutter",
+      "x": 898,
+      "y": 680,
+      "width": 88,
+      "height": 80
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.001",
+      "description": "wood, parquet or plank floor tile",
+      "x": 18,
+      "y": 16,
+      "width": 98,
+      "height": 98
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.002",
+      "description": "wood, parquet or plank floor tile",
+      "x": 124,
+      "y": 16,
+      "width": 98,
+      "height": 98
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.003",
+      "description": "wood, parquet or plank floor tile",
+      "x": 231,
+      "y": 16,
+      "width": 98,
+      "height": 98
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.004",
+      "description": "wood, parquet or plank floor tile",
+      "x": 338,
+      "y": 16,
+      "width": 98,
+      "height": 98
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.005",
+      "description": "wood, parquet or plank floor tile",
+      "x": 445,
+      "y": 16,
+      "width": 99,
+      "height": 98
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.006",
+      "description": "wood, parquet or plank floor tile",
+      "x": 551,
+      "y": 16,
+      "width": 98,
+      "height": 99
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.007",
+      "description": "wood, parquet or plank floor tile",
+      "x": 656,
+      "y": 16,
+      "width": 99,
+      "height": 99
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.008",
+      "description": "wood, parquet or plank floor tile",
+      "x": 761,
+      "y": 16,
+      "width": 99,
+      "height": 99
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.009",
+      "description": "wood, parquet or plank floor tile",
+      "x": 868,
+      "y": 57,
+      "width": 136,
+      "height": 21
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.010",
+      "description": "wood, parquet or plank floor tile",
+      "x": 869,
+      "y": 25,
+      "width": 135,
+      "height": 21
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.011",
+      "description": "wood, parquet or plank floor tile",
+      "x": 868,
+      "y": 89,
+      "width": 136,
+      "height": 21
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.012",
+      "description": "wood, parquet or plank floor tile",
+      "x": 868,
+      "y": 122,
+      "width": 136,
+      "height": 15
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.013",
+      "description": "wood, parquet or plank floor tile",
+      "x": 18,
+      "y": 125,
+      "width": 98,
+      "height": 97
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.014",
+      "description": "wood, parquet or plank floor tile",
+      "x": 124,
+      "y": 125,
+      "width": 98,
+      "height": 97
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.015",
+      "description": "wood, parquet or plank floor tile",
+      "x": 231,
+      "y": 125,
+      "width": 98,
+      "height": 97
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.016",
+      "description": "wood, parquet or plank floor tile",
+      "x": 338,
+      "y": 125,
+      "width": 98,
+      "height": 97
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.floor_tile.017",
+      "description": "wood, parquet or plank floor tile",
+      "x": 445,
+      "y": 125,
+      "width": 99,
+      "height": 97
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.001",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 555,
+      "y": 143,
+      "width": 138,
+      "height": 23
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.002",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 703,
+      "y": 142,
+      "width": 115,
+      "height": 23
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.003",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 826,
+      "y": 142,
+      "width": 117,
+      "height": 23
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.004",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 555,
+      "y": 189,
+      "width": 108,
+      "height": 36
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.005",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 670,
+      "y": 189,
+      "width": 98,
+      "height": 36
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.006",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 772,
+      "y": 189,
+      "width": 93,
+      "height": 35
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.007",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 867,
+      "y": 189,
+      "width": 97,
+      "height": 35
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.008",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 18,
+      "y": 234,
+      "width": 71,
+      "height": 65
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.009",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 95,
+      "y": 234,
+      "width": 80,
+      "height": 52
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.010",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 185,
+      "y": 234,
+      "width": 76,
+      "height": 65
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.011",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 267,
+      "y": 234,
+      "width": 80,
+      "height": 52
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.012",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 359,
+      "y": 234,
+      "width": 76,
+      "height": 65
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.013",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 441,
+      "y": 233,
+      "width": 76,
+      "height": 53
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.014",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 559,
+      "y": 247,
+      "width": 62,
+      "height": 37
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.015",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 639,
+      "y": 246,
+      "width": 64,
+      "height": 37
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.016",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 717,
+      "y": 246,
+      "width": 64,
+      "height": 38
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.017",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 797,
+      "y": 246,
+      "width": 64,
+      "height": 37
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.rug_edge_trim.018",
+      "description": "rug corner, rug edge, trim strip or baseboard segment",
+      "x": 875,
+      "y": 247,
+      "width": 64,
+      "height": 37
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.large_floor_rug_tile.001",
+      "description": "large rug tile, kitchen tile block or floor transition patch",
+      "x": 16,
+      "y": 308,
+      "width": 146,
+      "height": 127
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.large_floor_rug_tile.002",
+      "description": "large rug tile, kitchen tile block or floor transition patch",
+      "x": 171,
+      "y": 308,
+      "width": 137,
+      "height": 127
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.large_floor_rug_tile.003",
+      "description": "large rug tile, kitchen tile block or floor transition patch",
+      "x": 317,
+      "y": 308,
+      "width": 135,
+      "height": 127
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.large_floor_rug_tile.004",
+      "description": "large rug tile, kitchen tile block or floor transition patch",
+      "x": 469,
+      "y": 310,
+      "width": 129,
+      "height": 127
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.large_floor_rug_tile.005",
+      "description": "large rug tile, kitchen tile block or floor transition patch",
+      "x": 607,
+      "y": 310,
+      "width": 125,
+      "height": 127
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.large_floor_rug_tile.006",
+      "description": "large rug tile, kitchen tile block or floor transition patch",
+      "x": 745,
+      "y": 310,
+      "width": 129,
+      "height": 127
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.large_floor_rug_tile.007",
+      "description": "large rug tile, kitchen tile block or floor transition patch",
+      "x": 886,
+      "y": 312,
+      "width": 122,
+      "height": 126
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.dirt_crumb_shadow.001",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 18,
+      "y": 463,
+      "width": 128,
+      "height": 46
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.dirt_crumb_shadow.002",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 160,
+      "y": 463,
+      "width": 128,
+      "height": 46
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.dirt_crumb_shadow.003",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 306,
+      "y": 463,
+      "width": 127,
+      "height": 46
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.dirt_crumb_shadow.004",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 448,
+      "y": 463,
+      "width": 132,
+      "height": 46
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.dirt_crumb_shadow.005",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 595,
+      "y": 466,
+      "width": 119,
+      "height": 43
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.dirt_crumb_shadow.006",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 728,
+      "y": 466,
+      "width": 117,
+      "height": 43
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.dirt_crumb_shadow.007",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 859,
+      "y": 467,
+      "width": 122,
+      "height": 42
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.dirt_crumb_shadow.008",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 22,
+      "y": 528,
+      "width": 82,
+      "height": 55
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.dirt_crumb_shadow.009",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 140,
+      "y": 531,
+      "width": 50,
+      "height": 52
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.dirt_crumb_shadow.010",
+      "description": "crumb pile, dust patch, shadow smear or small floor scatter",
+      "x": 231,
+      "y": 534,
+      "width": 89,
+      "height": 47
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.001",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 384,
+      "y": 542,
+      "width": 95,
+      "height": 38
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.002",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 498,
+      "y": 540,
+      "width": 69,
+      "height": 39
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.003",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 586,
+      "y": 542,
+      "width": 77,
+      "height": 35
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.004",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 697,
+      "y": 562,
+      "width": 11,
+      "height": 11
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.005",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 706,
+      "y": 548,
+      "width": 14,
+      "height": 13
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.006",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 716,
+      "y": 562,
+      "width": 8,
+      "height": 9
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.007",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 720,
+      "y": 552,
+      "width": 10,
+      "height": 10
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.008",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 781,
+      "y": 548,
+      "width": 27,
+      "height": 22
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.009",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 810,
+      "y": 559,
+      "width": 23,
+      "height": 16
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.010",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 872,
+      "y": 551,
+      "width": 18,
+      "height": 15
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.011",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 946,
+      "y": 570,
+      "width": 9,
+      "height": 8
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.012",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 959,
+      "y": 555,
+      "width": 18,
+      "height": 14
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.013",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 977,
+      "y": 564,
+      "width": 10,
+      "height": 9
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.014",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 11,
+      "y": 598,
+      "width": 133,
+      "height": 85
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.015",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 165,
+      "y": 600,
+      "width": 132,
+      "height": 85
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.016",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 320,
+      "y": 600,
+      "width": 127,
+      "height": 85
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.017",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 469,
+      "y": 601,
+      "width": 132,
+      "height": 85
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.018",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 655,
+      "y": 596,
+      "width": 85,
+      "height": 64
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.019",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 751,
+      "y": 597,
+      "width": 83,
+      "height": 64
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.020",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 844,
+      "y": 597,
+      "width": 82,
+      "height": 64
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.021",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 937,
+      "y": 597,
+      "width": 21,
+      "height": 64
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.022",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 160,
+      "y": 704,
+      "width": 30,
+      "height": 40
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.023",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 257,
+      "y": 704,
+      "width": 30,
+      "height": 41
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.024",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 333,
+      "y": 704,
+      "width": 30,
+      "height": 40
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.025",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 415,
+      "y": 704,
+      "width": 30,
+      "height": 40
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.026",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 656,
+      "y": 685,
+      "width": 83,
+      "height": 61
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.027",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 752,
+      "y": 685,
+      "width": 81,
+      "height": 61
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.028",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 846,
+      "y": 685,
+      "width": 80,
+      "height": 62
+    },
+    {
+      "sheet": "living_room_flooring_tiles",
+      "id": "flooring.wall_barrier_segment.029",
+      "description": "low wall, room divider, edge rail or barrier segment",
+      "x": 939,
+      "y": 685,
+      "width": 23,
+      "height": 62
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.001",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 25,
+      "y": 16,
+      "width": 62,
+      "height": 65
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.002",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 104,
+      "y": 16,
+      "width": 64,
+      "height": 65
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.003",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 180,
+      "y": 16,
+      "width": 62,
+      "height": 65
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.004",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 253,
+      "y": 16,
+      "width": 62,
+      "height": 64
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.005",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 326,
+      "y": 16,
+      "width": 62,
+      "height": 65
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.006",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 400,
+      "y": 16,
+      "width": 63,
+      "height": 65
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.007",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 21,
+      "y": 91,
+      "width": 78,
+      "height": 72
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.008",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 106,
+      "y": 90,
+      "width": 78,
+      "height": 72
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.009",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 192,
+      "y": 98,
+      "width": 69,
+      "height": 62
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.010",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 269,
+      "y": 94,
+      "width": 71,
+      "height": 65
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.011",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 348,
+      "y": 95,
+      "width": 63,
+      "height": 60
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.012",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 420,
+      "y": 98,
+      "width": 60,
+      "height": 57
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.013",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 499,
+      "y": 36,
+      "width": 84,
+      "height": 128
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.014",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 592,
+      "y": 41,
+      "width": 85,
+      "height": 114
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.015",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 690,
+      "y": 56,
+      "width": 81,
+      "height": 108
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.016",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 787,
+      "y": 74,
+      "width": 57,
+      "height": 79
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.017",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 855,
+      "y": 75,
+      "width": 54,
+      "height": 78
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.mug_snack_container.018",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 926,
+      "y": 69,
+      "width": 61,
+      "height": 86
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.small_pickup_toy.001",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 23,
+      "y": 170,
+      "width": 76,
+      "height": 64
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.small_pickup_toy.002",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 105,
+      "y": 168,
+      "width": 75,
+      "height": 64
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.small_pickup_toy.003",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 187,
+      "y": 170,
+      "width": 79,
+      "height": 63
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.small_pickup_toy.004",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 272,
+      "y": 165,
+      "width": 52,
+      "height": 62
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.small_pickup_toy.005",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 332,
+      "y": 173,
+      "width": 52,
+      "height": 50
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.small_pickup_toy.006",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 397,
+      "y": 173,
+      "width": 52,
+      "height": 50
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.small_pickup_toy.007",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 462,
+      "y": 173,
+      "width": 53,
+      "height": 50
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.small_pickup_toy.008",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 528,
+      "y": 174,
+      "width": 54,
+      "height": 50
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.small_pickup_toy.009",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 595,
+      "y": 184,
+      "width": 45,
+      "height": 43
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.small_pickup_toy.010",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 653,
+      "y": 183,
+      "width": 40,
+      "height": 45
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.small_pickup_toy.011",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 713,
+      "y": 185,
+      "width": 47,
+      "height": 42
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.small_pickup_toy.012",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 779,
+      "y": 185,
+      "width": 47,
+      "height": 42
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.small_pickup_toy.013",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 844,
+      "y": 184,
+      "width": 45,
+      "height": 44
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.small_pickup_toy.014",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 912,
+      "y": 186,
+      "width": 29,
+      "height": 40
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.small_pickup_toy.015",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 954,
+      "y": 193,
+      "width": 38,
+      "height": 39
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.001",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 23,
+      "y": 246,
+      "width": 37,
+      "height": 43
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.002",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 83,
+      "y": 246,
+      "width": 37,
+      "height": 43
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.003",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 144,
+      "y": 246,
+      "width": 37,
+      "height": 43
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.004",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 200,
+      "y": 246,
+      "width": 42,
+      "height": 40
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.005",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 248,
+      "y": 245,
+      "width": 33,
+      "height": 41
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.006",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 284,
+      "y": 245,
+      "width": 27,
+      "height": 42
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.007",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 320,
+      "y": 249,
+      "width": 42,
+      "height": 36
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.008",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 375,
+      "y": 238,
+      "width": 45,
+      "height": 57
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.009",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 434,
+      "y": 240,
+      "width": 61,
+      "height": 55
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.010",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 516,
+      "y": 246,
+      "width": 53,
+      "height": 38
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.011",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 595,
+      "y": 245,
+      "width": 40,
+      "height": 42
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.012",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 661,
+      "y": 245,
+      "width": 40,
+      "height": 50
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.013",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 717,
+      "y": 255,
+      "width": 39,
+      "height": 35
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.014",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 797,
+      "y": 251,
+      "width": 57,
+      "height": 73
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.015",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 857,
+      "y": 253,
+      "width": 53,
+      "height": 69
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.016",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 926,
+      "y": 246,
+      "width": 88,
+      "height": 74
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.017",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 12,
+      "y": 307,
+      "width": 59,
+      "height": 62
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.018",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 85,
+      "y": 318,
+      "width": 36,
+      "height": 44
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.019",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 137,
+      "y": 313,
+      "width": 71,
+      "height": 52
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.020",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 214,
+      "y": 312,
+      "width": 107,
+      "height": 45
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.021",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 327,
+      "y": 313,
+      "width": 72,
+      "height": 52
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.022",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 409,
+      "y": 313,
+      "width": 62,
+      "height": 56
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.023",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 469,
+      "y": 313,
+      "width": 63,
+      "height": 57
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.024",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 533,
+      "y": 318,
+      "width": 57,
+      "height": 50
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.electronics_book_stationery.025",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 598,
+      "y": 313,
+      "width": 53,
+      "height": 50
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.001",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 655,
+      "y": 336,
+      "width": 42,
+      "height": 48
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.002",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 705,
+      "y": 336,
+      "width": 33,
+      "height": 51
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.003",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 756,
+      "y": 336,
+      "width": 34,
+      "height": 53
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.004",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 808,
+      "y": 336,
+      "width": 32,
+      "height": 53
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.005",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 856,
+      "y": 338,
+      "width": 35,
+      "height": 54
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.006",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 899,
+      "y": 337,
+      "width": 68,
+      "height": 71
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.007",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 44,
+      "y": 389,
+      "width": 60,
+      "height": 62
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.008",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 122,
+      "y": 376,
+      "width": 66,
+      "height": 64
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.009",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 182,
+      "y": 379,
+      "width": 57,
+      "height": 71
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.010",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 248,
+      "y": 379,
+      "width": 53,
+      "height": 69
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.011",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 320,
+      "y": 378,
+      "width": 86,
+      "height": 70
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.012",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 421,
+      "y": 384,
+      "width": 110,
+      "height": 70
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.013",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 541,
+      "y": 392,
+      "width": 95,
+      "height": 66
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.014",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 676,
+      "y": 410,
+      "width": 110,
+      "height": 93
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.015",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 795,
+      "y": 419,
+      "width": 79,
+      "height": 81
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.soft_clothing_pet_item.016",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 886,
+      "y": 424,
+      "width": 110,
+      "height": 86
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.paper_book_small_clutter.001",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 29,
+      "y": 466,
+      "width": 73,
+      "height": 66
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.paper_book_small_clutter.002",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 130,
+      "y": 465,
+      "width": 71,
+      "height": 66
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.paper_book_small_clutter.003",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 220,
+      "y": 460,
+      "width": 98,
+      "height": 83
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.paper_book_small_clutter.004",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 347,
+      "y": 467,
+      "width": 62,
+      "height": 73
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.paper_book_small_clutter.005",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 433,
+      "y": 469,
+      "width": 82,
+      "height": 77
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.paper_book_small_clutter.006",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 534,
+      "y": 469,
+      "width": 76,
+      "height": 81
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.001",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 669,
+      "y": 554,
+      "width": 33,
+      "height": 24
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.paper_book_small_clutter.007",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 697,
+      "y": 529,
+      "width": 26,
+      "height": 27
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.002",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 705,
+      "y": 553,
+      "width": 32,
+      "height": 27
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.paper_book_small_clutter.008",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 759,
+      "y": 531,
+      "width": 51,
+      "height": 50
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.paper_book_small_clutter.009",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 814,
+      "y": 527,
+      "width": 66,
+      "height": 74
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.003",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 895,
+      "y": 554,
+      "width": 50,
+      "height": 39
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.004",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 18,
+      "y": 553,
+      "width": 100,
+      "height": 75
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.005",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 119,
+      "y": 559,
+      "width": 99,
+      "height": 74
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.006",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 227,
+      "y": 562,
+      "width": 87,
+      "height": 78
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.007",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 321,
+      "y": 569,
+      "width": 86,
+      "height": 76
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.008",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 412,
+      "y": 572,
+      "width": 82,
+      "height": 78
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.009",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 507,
+      "y": 571,
+      "width": 69,
+      "height": 70
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.010",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 588,
+      "y": 576,
+      "width": 55,
+      "height": 51
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.011",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 653,
+      "y": 574,
+      "width": 63,
+      "height": 54
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.012",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 18,
+      "y": 644,
+      "width": 95,
+      "height": 95
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.013",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 134,
+      "y": 648,
+      "width": 98,
+      "height": 92
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.014",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 252,
+      "y": 650,
+      "width": 107,
+      "height": 96
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.015",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 383,
+      "y": 657,
+      "width": 85,
+      "height": 88
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.016",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 488,
+      "y": 651,
+      "width": 107,
+      "height": 95
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.017",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 617,
+      "y": 643,
+      "width": 108,
+      "height": 103
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.018",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 743,
+      "y": 627,
+      "width": 120,
+      "height": 123
+    },
+    {
+      "sheet": "living_room_household_items",
+      "id": "household.basket_toy_box_storage.019",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 888,
+      "y": 641,
+      "width": 98,
+      "height": 105
+    }
+  ]
+}

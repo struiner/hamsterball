@@ -1,0 +1,5 @@
+import { DEFAULT_CONFIG,GameplayHostConfig,GameplayHostServer } from './gameplay-host.server.js';
+const number=(name:string,fallback:number)=>{const value=Number(process.env[name]);return Number.isFinite(value)&&value>=0?value:fallback;};
+const config:GameplayHostConfig={port:number('GAMEPLAY_PORT',DEFAULT_CONFIG.port),hostTickRateHz:number('GAMEPLAY_TICK_RATE_HZ',DEFAULT_CONFIG.hostTickRateHz),snapshotRateHz:number('GAMEPLAY_SNAPSHOT_RATE_HZ',DEFAULT_CONFIG.snapshotRateHz),maxRooms:number('GAMEPLAY_MAX_ROOMS',DEFAULT_CONFIG.maxRooms),maxPlayersPerRoom:number('GAMEPLAY_MAX_PLAYERS_PER_ROOM',DEFAULT_CONFIG.maxPlayersPerRoom),roomIdleTimeoutMs:number('GAMEPLAY_ROOM_IDLE_TIMEOUT_MS',DEFAULT_CONFIG.roomIdleTimeoutMs),clientInputRateLimitPerSecond:number('GAMEPLAY_INPUT_RATE_LIMIT',DEFAULT_CONFIG.clientInputRateLimitPerSecond),maxMessageBytes:number('GAMEPLAY_MAX_MESSAGE_BYTES',DEFAULT_CONFIG.maxMessageBytes)};
+const server=new GameplayHostServer(config);await server.start();
+for(const signal of ['SIGINT','SIGTERM'] as const)process.once(signal,async()=>{await server.stop();process.exit(0);});

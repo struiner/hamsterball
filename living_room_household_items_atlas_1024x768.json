@@ -1,0 +1,838 @@
+{
+  "id": "living_room_household_items_atlas_1024x768",
+  "description": "Living Room Household Items sprite atlas for 1024x768 optimized sheet.",
+  "image": "living_room_household_items.png",
+  "sourceImage": "cozy_household_and_toy_collection.png",
+  "sourceResolution": {
+    "width": 1448,
+    "height": 1086
+  },
+  "targetResolution": {
+    "width": 1024,
+    "height": 768
+  },
+  "scale": {
+    "x": 0.7071823204419889,
+    "y": 0.7071823204419889
+  },
+  "coordinateSpace": "pixels",
+  "assetCount": 102,
+  "assets": [
+    {
+      "id": "household.mug_snack_container.001",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 25,
+      "y": 16,
+      "width": 62,
+      "height": 65
+    },
+    {
+      "id": "household.mug_snack_container.002",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 104,
+      "y": 16,
+      "width": 64,
+      "height": 65
+    },
+    {
+      "id": "household.mug_snack_container.003",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 180,
+      "y": 16,
+      "width": 62,
+      "height": 65
+    },
+    {
+      "id": "household.mug_snack_container.004",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 253,
+      "y": 16,
+      "width": 62,
+      "height": 64
+    },
+    {
+      "id": "household.mug_snack_container.005",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 326,
+      "y": 16,
+      "width": 62,
+      "height": 65
+    },
+    {
+      "id": "household.mug_snack_container.006",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 400,
+      "y": 16,
+      "width": 63,
+      "height": 65
+    },
+    {
+      "id": "household.mug_snack_container.007",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 21,
+      "y": 91,
+      "width": 78,
+      "height": 72
+    },
+    {
+      "id": "household.mug_snack_container.008",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 106,
+      "y": 90,
+      "width": 78,
+      "height": 72
+    },
+    {
+      "id": "household.mug_snack_container.009",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 192,
+      "y": 98,
+      "width": 69,
+      "height": 62
+    },
+    {
+      "id": "household.mug_snack_container.010",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 269,
+      "y": 94,
+      "width": 71,
+      "height": 65
+    },
+    {
+      "id": "household.mug_snack_container.011",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 348,
+      "y": 95,
+      "width": 63,
+      "height": 60
+    },
+    {
+      "id": "household.mug_snack_container.012",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 420,
+      "y": 98,
+      "width": 60,
+      "height": 57
+    },
+    {
+      "id": "household.mug_snack_container.013",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 499,
+      "y": 36,
+      "width": 84,
+      "height": 128
+    },
+    {
+      "id": "household.mug_snack_container.014",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 592,
+      "y": 41,
+      "width": 85,
+      "height": 114
+    },
+    {
+      "id": "household.mug_snack_container.015",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 690,
+      "y": 56,
+      "width": 81,
+      "height": 108
+    },
+    {
+      "id": "household.mug_snack_container.016",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 787,
+      "y": 74,
+      "width": 57,
+      "height": 79
+    },
+    {
+      "id": "household.mug_snack_container.017",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 855,
+      "y": 75,
+      "width": 54,
+      "height": 78
+    },
+    {
+      "id": "household.mug_snack_container.018",
+      "description": "mug, bowl, snack box, jar or pantry prop",
+      "x": 926,
+      "y": 69,
+      "width": 61,
+      "height": 86
+    },
+    {
+      "id": "household.small_pickup_toy.001",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 23,
+      "y": 170,
+      "width": 76,
+      "height": 64
+    },
+    {
+      "id": "household.small_pickup_toy.002",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 105,
+      "y": 168,
+      "width": 75,
+      "height": 64
+    },
+    {
+      "id": "household.small_pickup_toy.003",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 187,
+      "y": 170,
+      "width": 79,
+      "height": 63
+    },
+    {
+      "id": "household.small_pickup_toy.004",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 272,
+      "y": 165,
+      "width": 52,
+      "height": 62
+    },
+    {
+      "id": "household.small_pickup_toy.005",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 332,
+      "y": 173,
+      "width": 52,
+      "height": 50
+    },
+    {
+      "id": "household.small_pickup_toy.006",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 397,
+      "y": 173,
+      "width": 52,
+      "height": 50
+    },
+    {
+      "id": "household.small_pickup_toy.007",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 462,
+      "y": 173,
+      "width": 53,
+      "height": 50
+    },
+    {
+      "id": "household.small_pickup_toy.008",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 528,
+      "y": 174,
+      "width": 54,
+      "height": 50
+    },
+    {
+      "id": "household.small_pickup_toy.009",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 595,
+      "y": 184,
+      "width": 45,
+      "height": 43
+    },
+    {
+      "id": "household.small_pickup_toy.010",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 653,
+      "y": 183,
+      "width": 40,
+      "height": 45
+    },
+    {
+      "id": "household.small_pickup_toy.011",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 713,
+      "y": 185,
+      "width": 47,
+      "height": 42
+    },
+    {
+      "id": "household.small_pickup_toy.012",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 779,
+      "y": 185,
+      "width": 47,
+      "height": 42
+    },
+    {
+      "id": "household.small_pickup_toy.013",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 844,
+      "y": 184,
+      "width": 45,
+      "height": 44
+    },
+    {
+      "id": "household.small_pickup_toy.014",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 912,
+      "y": 186,
+      "width": 29,
+      "height": 40
+    },
+    {
+      "id": "household.small_pickup_toy.015",
+      "description": "plate, pickup token, snack, toy block or small collectible",
+      "x": 954,
+      "y": 193,
+      "width": 38,
+      "height": 39
+    },
+    {
+      "id": "household.electronics_book_stationery.001",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 23,
+      "y": 246,
+      "width": 37,
+      "height": 43
+    },
+    {
+      "id": "household.electronics_book_stationery.002",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 83,
+      "y": 246,
+      "width": 37,
+      "height": 43
+    },
+    {
+      "id": "household.electronics_book_stationery.003",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 144,
+      "y": 246,
+      "width": 37,
+      "height": 43
+    },
+    {
+      "id": "household.electronics_book_stationery.004",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 200,
+      "y": 246,
+      "width": 42,
+      "height": 40
+    },
+    {
+      "id": "household.electronics_book_stationery.005",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 248,
+      "y": 245,
+      "width": 33,
+      "height": 41
+    },
+    {
+      "id": "household.electronics_book_stationery.006",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 284,
+      "y": 245,
+      "width": 27,
+      "height": 42
+    },
+    {
+      "id": "household.electronics_book_stationery.007",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 320,
+      "y": 249,
+      "width": 42,
+      "height": 36
+    },
+    {
+      "id": "household.electronics_book_stationery.008",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 375,
+      "y": 238,
+      "width": 45,
+      "height": 57
+    },
+    {
+      "id": "household.electronics_book_stationery.009",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 434,
+      "y": 240,
+      "width": 61,
+      "height": 55
+    },
+    {
+      "id": "household.electronics_book_stationery.010",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 516,
+      "y": 246,
+      "width": 53,
+      "height": 38
+    },
+    {
+      "id": "household.electronics_book_stationery.011",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 595,
+      "y": 245,
+      "width": 40,
+      "height": 42
+    },
+    {
+      "id": "household.electronics_book_stationery.012",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 661,
+      "y": 245,
+      "width": 40,
+      "height": 50
+    },
+    {
+      "id": "household.electronics_book_stationery.013",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 717,
+      "y": 255,
+      "width": 39,
+      "height": 35
+    },
+    {
+      "id": "household.electronics_book_stationery.014",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 797,
+      "y": 251,
+      "width": 57,
+      "height": 73
+    },
+    {
+      "id": "household.electronics_book_stationery.015",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 857,
+      "y": 253,
+      "width": 53,
+      "height": 69
+    },
+    {
+      "id": "household.electronics_book_stationery.016",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 926,
+      "y": 246,
+      "width": 88,
+      "height": 74
+    },
+    {
+      "id": "household.electronics_book_stationery.017",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 12,
+      "y": 307,
+      "width": 59,
+      "height": 62
+    },
+    {
+      "id": "household.electronics_book_stationery.018",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 85,
+      "y": 318,
+      "width": 36,
+      "height": 44
+    },
+    {
+      "id": "household.electronics_book_stationery.019",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 137,
+      "y": 313,
+      "width": 71,
+      "height": 52
+    },
+    {
+      "id": "household.electronics_book_stationery.020",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 214,
+      "y": 312,
+      "width": 107,
+      "height": 45
+    },
+    {
+      "id": "household.electronics_book_stationery.021",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 327,
+      "y": 313,
+      "width": 72,
+      "height": 52
+    },
+    {
+      "id": "household.electronics_book_stationery.022",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 409,
+      "y": 313,
+      "width": 62,
+      "height": 56
+    },
+    {
+      "id": "household.electronics_book_stationery.023",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 469,
+      "y": 313,
+      "width": 63,
+      "height": 57
+    },
+    {
+      "id": "household.electronics_book_stationery.024",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 533,
+      "y": 318,
+      "width": 57,
+      "height": 50
+    },
+    {
+      "id": "household.electronics_book_stationery.025",
+      "description": "remote, cable, phone, notebook, pen or small electronics clutter",
+      "x": 598,
+      "y": 313,
+      "width": 53,
+      "height": 50
+    },
+    {
+      "id": "household.soft_clothing_pet_item.001",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 655,
+      "y": 336,
+      "width": 42,
+      "height": 48
+    },
+    {
+      "id": "household.soft_clothing_pet_item.002",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 705,
+      "y": 336,
+      "width": 33,
+      "height": 51
+    },
+    {
+      "id": "household.soft_clothing_pet_item.003",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 756,
+      "y": 336,
+      "width": 34,
+      "height": 53
+    },
+    {
+      "id": "household.soft_clothing_pet_item.004",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 808,
+      "y": 336,
+      "width": 32,
+      "height": 53
+    },
+    {
+      "id": "household.soft_clothing_pet_item.005",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 856,
+      "y": 338,
+      "width": 35,
+      "height": 54
+    },
+    {
+      "id": "household.soft_clothing_pet_item.006",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 899,
+      "y": 337,
+      "width": 68,
+      "height": 71
+    },
+    {
+      "id": "household.soft_clothing_pet_item.007",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 44,
+      "y": 389,
+      "width": 60,
+      "height": 62
+    },
+    {
+      "id": "household.soft_clothing_pet_item.008",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 122,
+      "y": 376,
+      "width": 66,
+      "height": 64
+    },
+    {
+      "id": "household.soft_clothing_pet_item.009",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 182,
+      "y": 379,
+      "width": 57,
+      "height": 71
+    },
+    {
+      "id": "household.soft_clothing_pet_item.010",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 248,
+      "y": 379,
+      "width": 53,
+      "height": 69
+    },
+    {
+      "id": "household.soft_clothing_pet_item.011",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 320,
+      "y": 378,
+      "width": 86,
+      "height": 70
+    },
+    {
+      "id": "household.soft_clothing_pet_item.012",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 421,
+      "y": 384,
+      "width": 110,
+      "height": 70
+    },
+    {
+      "id": "household.soft_clothing_pet_item.013",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 541,
+      "y": 392,
+      "width": 95,
+      "height": 66
+    },
+    {
+      "id": "household.soft_clothing_pet_item.014",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 676,
+      "y": 410,
+      "width": 110,
+      "height": 93
+    },
+    {
+      "id": "household.soft_clothing_pet_item.015",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 795,
+      "y": 419,
+      "width": 79,
+      "height": 81
+    },
+    {
+      "id": "household.soft_clothing_pet_item.016",
+      "description": "sock, slipper, pet dish, litter tray, stool or soft household item",
+      "x": 886,
+      "y": 424,
+      "width": 110,
+      "height": 86
+    },
+    {
+      "id": "household.paper_book_small_clutter.001",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 29,
+      "y": 466,
+      "width": 73,
+      "height": 66
+    },
+    {
+      "id": "household.paper_book_small_clutter.002",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 130,
+      "y": 465,
+      "width": 71,
+      "height": 66
+    },
+    {
+      "id": "household.paper_book_small_clutter.003",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 220,
+      "y": 460,
+      "width": 98,
+      "height": 83
+    },
+    {
+      "id": "household.paper_book_small_clutter.004",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 347,
+      "y": 467,
+      "width": 62,
+      "height": 73
+    },
+    {
+      "id": "household.paper_book_small_clutter.005",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 433,
+      "y": 469,
+      "width": 82,
+      "height": 77
+    },
+    {
+      "id": "household.paper_book_small_clutter.006",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 534,
+      "y": 469,
+      "width": 76,
+      "height": 81
+    },
+    {
+      "id": "household.basket_toy_box_storage.001",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 669,
+      "y": 554,
+      "width": 33,
+      "height": 24
+    },
+    {
+      "id": "household.paper_book_small_clutter.007",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 697,
+      "y": 529,
+      "width": 26,
+      "height": 27
+    },
+    {
+      "id": "household.basket_toy_box_storage.002",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 705,
+      "y": 553,
+      "width": 32,
+      "height": 27
+    },
+    {
+      "id": "household.paper_book_small_clutter.008",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 759,
+      "y": 531,
+      "width": 51,
+      "height": 50
+    },
+    {
+      "id": "household.paper_book_small_clutter.009",
+      "description": "newspaper, magazine, book, tissue, paper ball or small clutter",
+      "x": 814,
+      "y": 527,
+      "width": 66,
+      "height": 74
+    },
+    {
+      "id": "household.basket_toy_box_storage.003",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 895,
+      "y": 554,
+      "width": 50,
+      "height": 39
+    },
+    {
+      "id": "household.basket_toy_box_storage.004",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 18,
+      "y": 553,
+      "width": 100,
+      "height": 75
+    },
+    {
+      "id": "household.basket_toy_box_storage.005",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 119,
+      "y": 559,
+      "width": 99,
+      "height": 74
+    },
+    {
+      "id": "household.basket_toy_box_storage.006",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 227,
+      "y": 562,
+      "width": 87,
+      "height": 78
+    },
+    {
+      "id": "household.basket_toy_box_storage.007",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 321,
+      "y": 569,
+      "width": 86,
+      "height": 76
+    },
+    {
+      "id": "household.basket_toy_box_storage.008",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 412,
+      "y": 572,
+      "width": 82,
+      "height": 78
+    },
+    {
+      "id": "household.basket_toy_box_storage.009",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 507,
+      "y": 571,
+      "width": 69,
+      "height": 70
+    },
+    {
+      "id": "household.basket_toy_box_storage.010",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 588,
+      "y": 576,
+      "width": 55,
+      "height": 51
+    },
+    {
+      "id": "household.basket_toy_box_storage.011",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 653,
+      "y": 574,
+      "width": 63,
+      "height": 54
+    },
+    {
+      "id": "household.basket_toy_box_storage.012",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 18,
+      "y": 644,
+      "width": 95,
+      "height": 95
+    },
+    {
+      "id": "household.basket_toy_box_storage.013",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 134,
+      "y": 648,
+      "width": 98,
+      "height": 92
+    },
+    {
+      "id": "household.basket_toy_box_storage.014",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 252,
+      "y": 650,
+      "width": 107,
+      "height": 96
+    },
+    {
+      "id": "household.basket_toy_box_storage.015",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 383,
+      "y": 657,
+      "width": 85,
+      "height": 88
+    },
+    {
+      "id": "household.basket_toy_box_storage.016",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 488,
+      "y": 651,
+      "width": 107,
+      "height": 95
+    },
+    {
+      "id": "household.basket_toy_box_storage.017",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 617,
+      "y": 643,
+      "width": 108,
+      "height": 103
+    },
+    {
+      "id": "household.basket_toy_box_storage.018",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 743,
+      "y": 627,
+      "width": 120,
+      "height": 123
+    },
+    {
+      "id": "household.basket_toy_box_storage.019",
+      "description": "basket, crate, toy box, laundry bin or storage container obstacle",
+      "x": 888,
+      "y": 641,
+      "width": 98,
+      "height": 105
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+import { VerticalTransitionKind } from './map.model';
+export interface VerticalPlaytestStats{transitionUsesByKind:Record<VerticalTransitionKind,number>;heightMismatchNearMisses:number;timeSpentByLevelMs:Record<number,number>;naturalFalls:number;bounceUses:number;failedSpeedGateAttempts:number;elevatorUses:number;tunnelUses:number;}
+export function createVerticalPlaytestStats():VerticalPlaytestStats{return{transitionUsesByKind:{ramp:0,elevator:0,tunnel:0,drop:0,bounce:0},heightMismatchNearMisses:0,timeSpentByLevelMs:{},naturalFalls:0,bounceUses:0,failedSpeedGateAttempts:0,elevatorUses:0,tunnelUses:0};}

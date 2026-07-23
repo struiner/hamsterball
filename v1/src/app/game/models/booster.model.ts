@@ -1,0 +1,3 @@
+import { BoosterPickupType } from './map.model';
+export interface BoosterConfig {id:BoosterPickupType;displayName:string;color:string;iconSpriteId?:string;respawnMs:number;durationMs?:number;healAmount?:number;maxHpIncrease?:number;speedMultiplier?:number;}
+export const BOOSTERS:Record<BoosterPickupType,BoosterConfig>={health:{id:'health',displayName:'Health Treat',color:'#ff6b8a',respawnMs:12000,healAmount:2},shield:{id:'shield',displayName:'Invincibility Bubble',color:'#7ee7ff',respawnMs:12000,durationMs:4200},'max-heart':{id:'max-heart',displayName:'Max Heart',color:'#ff9ac8',respawnMs:24000,maxHpIncrease:1},speed:{id:'speed',displayName:'Zoomies',color:'#b8ff72',respawnMs:12000,durationMs:5000,speedMultiplier:1.3}};

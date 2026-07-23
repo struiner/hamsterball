@@ -1,0 +1,49 @@
+<section class="flow-shell">
+  <app-sprite-panel class="flow-panel">
+    <div class="panel-header">
+      <h1>Settings</h1>
+      <button type="button" class="text-button" (click)="save(); back.emit()">Menu</button>
+    </div>
+
+    <label>
+      Volume
+      <input type="range" min="0" max="1" step="0.05" [(ngModel)]="settings.masterVolume" (change)="save()">
+    </label>
+    <label>SFX Volume <input type="range" min="0" max="1" step="0.05" [(ngModel)]="settings.sfxVolume" (change)="save()"></label>
+    <label class="row"><input type="checkbox" [(ngModel)]="settings.muted" (change)="save()"> Mute audio</label>
+    <h2>Accessibility</h2>
+    <label class="row"><input type="checkbox" [(ngModel)]="settings.accessibility.reducedMotion" (change)="save()"> Reduced motion</label>
+    <label class="row"><input type="checkbox" [(ngModel)]="settings.accessibility.screenShake" (change)="save()"> Screen shake</label>
+    <label class="row"><input type="checkbox" [(ngModel)]="settings.accessibility.highContrastUi" (change)="save()"> High contrast UI</label>
+    <label class="row"><input type="checkbox" [(ngModel)]="settings.debugOverlay" (change)="save()"> Performance/debug overlay (F3)</label>
+    <h2>Vertical play</h2>
+    <label>Height badges <select [(ngModel)]="settings.heightBadges.mode" (change)="save()"><option value="always">Always</option><option value="on-change">On height change</option><option value="off">Off</option></select></label>
+    <label>Transition hints <select [(ngModel)]="settings.verticalEffects.transitionHints" (change)="save()"><option value="normal">Normal</option><option value="reduced">Reduced</option><option value="off">Off</option></select></label>
+    <label>Height mismatch feedback <select [(ngModel)]="settings.verticalEffects.heightMismatchFeedback" (change)="save()"><option value="normal">Normal</option><option value="reduced">Reduced</option><option value="off">Off</option></select></label>
+    <label>Bounce shake <select [(ngModel)]="settings.verticalEffects.bounceShake" (change)="save()"><option value="normal">Normal</option><option value="reduced">Reduced</option><option value="off">Off</option></select></label>
+    <label class="row"><input type="checkbox" [(ngModel)]="settings.showVerticalStatsAfterMatch" (change)="save()"> Show vertical stats after matches</label>
+    <button type="button" (click)="resetVerticalTutorial()">Reset vertical-map tutorial</button>
+
+    <h2>Map generation</h2>
+    <label>Size <select [(ngModel)]="settings.map.size" (change)="save()"><option value="compact">Compact</option><option value="medium">Medium</option><option value="large">Large</option></select></label>
+    <label>Theme <select [(ngModel)]="settings.map.theme" (change)="save()"><option value="mixed-home">Mixed home</option><option value="living-room">Living room</option><option value="kitchen">Kitchen</option></select></label>
+    <label>Seed <input type="number" [(ngModel)]="settings.map.seed" (change)="save()"></label>
+    <label>Furniture <select [(ngModel)]="settings.map.furnitureDensity" (change)="save()"><option value="low">Low</option><option value="normal">Normal</option><option value="high">High</option></select></label>
+    <label>Clutter <select [(ngModel)]="settings.map.clutterDensity" (change)="save()"><option value="low">Low</option><option value="normal">Normal</option><option value="high">High</option></select></label>
+    <label>Hiding places <select [(ngModel)]="settings.map.hidingDensity" (change)="save()"><option value="low">Low</option><option value="normal">Normal</option><option value="high">High</option></select></label>
+
+    <label class="row">
+      <input type="checkbox" [(ngModel)]="settings.fullscreen" (change)="save()">
+      Fullscreen preference
+    </label>
+
+    <label>
+      Minimap Scale
+      <select [(ngModel)]="settings.minimapScale" (change)="save()">
+        <option [ngValue]="0.85">Compact</option>
+        <option [ngValue]="1">Standard</option>
+        <option [ngValue]="1.15">Large</option>
+      </select>
+    </label>
+  </app-sprite-panel>
+</section>

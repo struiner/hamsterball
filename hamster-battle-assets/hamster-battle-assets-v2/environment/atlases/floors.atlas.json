@@ -1,0 +1,781 @@
+{
+  "version": 2,
+  "image": "../sheets/floors.png",
+  "meta": {
+    "width": 512,
+    "height": 256,
+    "cellWidth": 64,
+    "cellHeight": 64,
+    "format": "RGBA8888"
+  },
+  "frames": {
+    "world.wood.light_oak": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "wood",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.wood.dark_oak": {
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "wood",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.wood.herringbone": {
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "wood",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.wood.worn_plank": {
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "wood",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.wood.painted_blue": {
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "wood",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.wood.painted_cream": {
+      "frame": {
+        "x": 320,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "wood",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.wood.parquet": {
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "wood",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.cork": {
+      "frame": {
+        "x": 448,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "cork",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.tile.kitchen_cream": {
+      "frame": {
+        "x": 0,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "tile",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.tile.kitchen_blue": {
+      "frame": {
+        "x": 64,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "tile",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.tile.terracotta": {
+      "frame": {
+        "x": 128,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "tile",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.tile.checker": {
+      "frame": {
+        "x": 192,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "tile",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.tile.gray_stone": {
+      "frame": {
+        "x": 256,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "tile",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.linoleum.speckled": {
+      "frame": {
+        "x": 320,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "linoleum",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.linoleum.retro_green": {
+      "frame": {
+        "x": 384,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "linoleum",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.vinyl.warm": {
+      "frame": {
+        "x": 448,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "vinyl",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.carpet.beige": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "carpet",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.carpet.teal": {
+      "frame": {
+        "x": 64,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "carpet",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.carpet.burgundy": {
+      "frame": {
+        "x": 128,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "carpet",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.rug.center": {
+      "frame": {
+        "x": 192,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "rug",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.rug.edge.north": {
+      "frame": {
+        "x": 256,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "rug",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.rug.edge.east": {
+      "frame": {
+        "x": 320,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "rug",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.rug.edge.south": {
+      "frame": {
+        "x": 384,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "rug",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.rug.edge.west": {
+      "frame": {
+        "x": 448,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "rug",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.concrete.light": {
+      "frame": {
+        "x": 0,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "concrete",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.concrete.basement": {
+      "frame": {
+        "x": 64,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "concrete",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.dirt.crawlspace": {
+      "frame": {
+        "x": 128,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "dirt",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.dirt.packed": {
+      "frame": {
+        "x": 192,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "dirt",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 0
+    },
+    "world.counter.metal": {
+      "frame": {
+        "x": 256,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "counter",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 1
+    },
+    "world.counter.marble": {
+      "frame": {
+        "x": 320,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "counter",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 1
+    },
+    "world.counter.laminate": {
+      "frame": {
+        "x": 384,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "counter",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 1
+    },
+    "world.counter.tile": {
+      "frame": {
+        "x": 448,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "floor",
+      "surface": "counter",
+      "collision": null,
+      "repeat": {
+        "x": true,
+        "y": true
+      },
+      "zLevel": 1
+    }
+  }
+}

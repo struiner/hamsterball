@@ -1,0 +1,909 @@
+{
+  "version": 2,
+  "image": "../sheets/furniture.png",
+  "meta": {
+    "width": 512,
+    "height": 256,
+    "cellWidth": 64,
+    "cellHeight": 64,
+    "format": "RGBA8888"
+  },
+  "frames": {
+    "world.living.sofa": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "high",
+      "blocksMovement": true,
+      "blocksProjectiles": true,
+      "hiding": false
+    },
+    "world.living.armchair": {
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "high",
+      "blocksMovement": true,
+      "blocksProjectiles": true,
+      "hiding": false
+    },
+    "world.living.coffee_table": {
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.living.tv_cabinet": {
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "high",
+      "blocksMovement": true,
+      "blocksProjectiles": true,
+      "hiding": false
+    },
+    "world.living.television": {
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "high",
+      "blocksMovement": true,
+      "blocksProjectiles": true,
+      "hiding": false
+    },
+    "world.living.floor_lamp": {
+      "frame": {
+        "x": 320,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.living.side_table": {
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.living.bookcase": {
+      "frame": {
+        "x": 448,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "high",
+      "blocksMovement": true,
+      "blocksProjectiles": true,
+      "hiding": false
+    },
+    "world.kitchen.table": {
+      "frame": {
+        "x": 0,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.kitchen.chair.south": {
+      "frame": {
+        "x": 64,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.kitchen.chair.east": {
+      "frame": {
+        "x": 128,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.kitchen.island": {
+      "frame": {
+        "x": 192,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.kitchen.lower_cabinet": {
+      "frame": {
+        "x": 256,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.kitchen.refrigerator": {
+      "frame": {
+        "x": 320,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "high",
+      "blocksMovement": true,
+      "blocksProjectiles": true,
+      "hiding": false
+    },
+    "world.kitchen.oven": {
+      "frame": {
+        "x": 384,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.kitchen.sink_cabinet": {
+      "frame": {
+        "x": 448,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.bedroom.single_bed": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.bedroom.double_bed": {
+      "frame": {
+        "x": 64,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.bedroom.nightstand": {
+      "frame": {
+        "x": 128,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.bedroom.wardrobe": {
+      "frame": {
+        "x": 192,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "high",
+      "blocksMovement": true,
+      "blocksProjectiles": true,
+      "hiding": false
+    },
+    "world.bedroom.dresser": {
+      "frame": {
+        "x": 256,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "high",
+      "blocksMovement": true,
+      "blocksProjectiles": true,
+      "hiding": false
+    },
+    "world.utility.laundry_basket": {
+      "frame": {
+        "x": 320,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.office.desk": {
+      "frame": {
+        "x": 384,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "high",
+      "blocksMovement": true,
+      "blocksProjectiles": true,
+      "hiding": false
+    },
+    "world.office.chair": {
+      "frame": {
+        "x": 448,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.storage.box_stack": {
+      "frame": {
+        "x": 0,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "high",
+      "blocksMovement": true,
+      "blocksProjectiles": true,
+      "hiding": false
+    },
+    "world.storage.wooden_crate": {
+      "frame": {
+        "x": 64,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.storage.toy_chest": {
+      "frame": {
+        "x": 128,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.storage.trunk": {
+      "frame": {
+        "x": 192,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.decor.tall_plant": {
+      "frame": {
+        "x": 256,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "high",
+      "blocksMovement": true,
+      "blocksProjectiles": true,
+      "hiding": false
+    },
+    "world.entry.shoe_rack": {
+      "frame": {
+        "x": 320,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "low",
+      "blocksMovement": true,
+      "blocksProjectiles": false,
+      "hiding": false
+    },
+    "world.utility.radiator": {
+      "frame": {
+        "x": 384,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "high",
+      "blocksMovement": true,
+      "blocksProjectiles": true,
+      "hiding": false
+    },
+    "world.living.room_divider": {
+      "frame": {
+        "x": 448,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "kind": "furniture",
+      "collision": {
+        "shape": "rect",
+        "x": 0.14,
+        "y": 0.58,
+        "w": 0.72,
+        "h": 0.28
+      },
+      "coverHeight": "high",
+      "blocksMovement": true,
+      "blocksProjectiles": true,
+      "hiding": false
+    }
+  }
+}

@@ -1,0 +1,1 @@
+export type VisualEffectType='hit-burst'|'pickup-sparkle'|'bubble-pop'|'speed-trail'|'victory-flourish'|'screen-shake';export interface VisualEffectState{id:string;type:VisualEffectType;x:number;y:number;color:string;ageMs:number;lifeMs:number;intensity:number;}

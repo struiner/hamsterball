@@ -1,0 +1,2 @@
+import { Observable,of } from 'rxjs';import { DonationInitiative,DonationProviderId } from '../support.model';import { DonationProviderAdapter } from './donation-provider.model';
+export class StaticDonationProvider implements DonationProviderAdapter{constructor(readonly providerId:DonationProviderId,private initiatives:readonly DonationInitiative[]){}listFeaturedInitiatives():Observable<DonationInitiative[]>{return of(this.initiatives.filter(x=>x.providerId===this.providerId&&x.featured));}}

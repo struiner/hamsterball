@@ -1,0 +1,3 @@
+import { CollisionRect,WorldObjectPlacement } from '../../game/models/map.model';import { EditableMapDocument } from '../models/editable-map-document.model';
+export function rotateObject(d:EditableMapDocument,o:WorldObjectPlacement,direction:1|-1=1){o.rotation=((((o.rotation??0)+direction*90)%360+360)%360) as 0|90|180|270;const generated=d.collisionRects.filter(c=>c.sourceObjectId===o.id&&c.generated!==false);for(const c of generated)rotateRect(c,o);o.collision=generated;}
+function rotateRect(c:CollisionRect,o:WorldObjectPlacement){const cx=c.x+c.w/2,cy=c.y+c.h/2,ox=o.x+o.w/2,oy=o.y+o.h/2,dx=cx-ox,dy=cy-oy;c.w=[c.h,c.h=c.w][0];c.x=ox-dy-c.w/2;c.y=oy+dx-c.h/2;}

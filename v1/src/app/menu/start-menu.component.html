@@ -1,0 +1,16 @@
+<section class="menu-shell">
+  <app-sprite-panel spriteId="dialog.panel.large" class="menu-panel">
+    <canvas #logoCanvas class="logo-canvas"></canvas>
+
+    <div class="button-stack">
+      <app-sprite-button
+        *ngFor="let item of actions"
+        [spriteId]="item.spriteId"
+        (pressed)="onSelect(item)">
+        {{ item.label }}
+      </app-sprite-button>
+    </div>
+
+    <p class="status">{{ status }}</p>
+  </app-sprite-panel>
+</section>
