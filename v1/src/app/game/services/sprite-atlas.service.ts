@@ -25,6 +25,7 @@ export interface DrawSpriteOptions {
 interface AtlasData {
   sprites?: SpriteAtlasEntry[];
   assets?: SpriteAtlasEntry[];
+  frames?: Record<string, { frame: { x: number; y: number; w: number; h: number }; pivot?: { x: number; y: number } }>;
 }
 
 export type SpriteAtlasLoadStatus = 'idle' | 'loading' | 'ready' | 'error';
@@ -55,15 +56,20 @@ export class SpriteAtlasService {
     }
 
     this.status$.next('loading');
-    this.readyPromise = Promise.all([this.loadAtlas(this.atlasUrl), this.loadAtlas(ASSET_MANIFEST.worldAtlasUrl),this.loadAtlas(ASSET_MANIFEST.verticality.atlasUrl), this.loadImage(this.imageUrl),this.loadImage(ASSET_MANIFEST.verticality.imageUrl), ...ASSET_MANIFEST.worldSheets.map(sheet => this.loadImage(sheet.url).then(image => ({id:sheet.id,image})))])
-      .then(([primary, world,vertical, image,verticalImage, ...worldImages]) => {
+    const battleLoads=ASSET_MANIFEST.battleSheets.map(async sheet=>({sheet,atlas:await this.loadAtlas(sheet.atlasUrl),image:await this.loadImage(sheet.imageUrl)}));
+    this.readyPromise = Promise.all([this.loadAtlas(this.atlasUrl), this.loadAtlas(ASSET_MANIFEST.worldAtlasUrl),this.loadAtlas(ASSET_MANIFEST.verticality.atlasUrl), this.loadImage(this.imageUrl),this.loadImage(ASSET_MANIFEST.verticality.imageUrl), ...ASSET_MANIFEST.worldSheets.map(sheet => this.loadImage(sheet.url).then(image => ({id:sheet.id,image}))),...battleLoads])
+      .then(([primary, world,vertical, image,verticalImage, ...rest]) => {
         this.spriteMap.clear();
         for (const sprite of primary.sprites ?? primary.assets ?? []) {
           this.spriteMap.set(sprite.id, sprite);
         }
         for (const sprite of world.sprites ?? world.assets ?? []) this.spriteMap.set(sprite.id, sprite);
         for (const sprite of vertical.sprites ?? vertical.assets ?? []) this.spriteMap.set(sprite.id, sprite);
-        this.worldImages.clear();this.worldImages.set(ASSET_MANIFEST.verticality.sheetId,verticalImage as HTMLImageElement); for (const item of worldImages as Array<{id:string;image:HTMLImageElement}>) this.worldImages.set(item.id,item.image);
+        this.worldImages.clear();this.worldImages.set(ASSET_MANIFEST.verticality.sheetId,verticalImage as HTMLImageElement);
+        const worldImages=rest.slice(0,ASSET_MANIFEST.worldSheets.length) as Array<{id:string;image:HTMLImageElement}>;
+        for (const item of worldImages) this.worldImages.set(item.id,item.image);
+        const battle=rest.slice(ASSET_MANIFEST.worldSheets.length) as Array<{sheet:{id:string};atlas:AtlasData;image:HTMLImageElement}>;
+        for(const item of battle){this.worldImages.set(item.sheet.id,item.image);for(const sprite of this.entries(item.atlas,item.sheet.id))this.spriteMap.set(sprite.id,sprite);}
         this.image = image;
         this.status$.next('ready');
         this.lastErrorMessage = '';
@@ -146,11 +152,17 @@ export class SpriteAtlasService {
     }
 
     const data = (await response.json()) as Partial<AtlasData>;
-    if (!Array.isArray(data.sprites) && !Array.isArray(data.assets)) {
-      throw new Error('Sprite atlas is malformed: missing sprites/assets array');
+    if (!Array.isArray(data.sprites) && !Array.isArray(data.assets) && (!data.frames || typeof data.frames!=='object')) {
+      throw new Error('Sprite atlas is malformed: missing sprites/assets/frames');
     }
 
-    return { sprites: data.sprites?.filter(isSpriteEntry), assets: data.assets?.filter(isSpriteEntry) };
+    return { sprites: data.sprites?.filter(isSpriteEntry), assets: data.assets?.filter(isSpriteEntry),frames:data.frames };
+  }
+
+  private entries(atlas:AtlasData,sheet:string):SpriteAtlasEntry[]{
+    const flat=[...(atlas.sprites??[]),...(atlas.assets??[])].map(entry=>({...entry,sheet:entry.sheet??sheet}));
+    const framed=Object.entries(atlas.frames??{}).map(([id,value])=>({id,x:value.frame.x,y:value.frame.y,width:value.frame.w,height:value.frame.h,sheet}));
+    return [...flat,...framed];
   }
 
   private loadImage(src: string): Promise<HTMLImageElement> {

@@ -15,7 +15,7 @@ export const WEAPONS: Record<WeaponId, WeaponConfig> = {
   bubble: {
     id: 'bubble',
     name: 'Bubble Popper',
-    iconSpriteId: 'icon.bubble_weapon',
+    iconSpriteId: 'weapon.bubble.pickup',
     cooldownMs: 220,
     speed: 540,
     projectileRadius: 7,
@@ -25,7 +25,7 @@ export const WEAPONS: Record<WeaponId, WeaponConfig> = {
   jam: {
     id: 'jam',
     name: 'Jam Splat',
-    iconSpriteId: 'icon.jam_splat',
+    iconSpriteId: 'weapon.jam.pickup',
     cooldownMs: 520,
     speed: 330,
     projectileRadius: 10,
@@ -35,7 +35,7 @@ export const WEAPONS: Record<WeaponId, WeaponConfig> = {
   crumb: {
     id: 'crumb',
     name: 'Crumb Mine',
-    iconSpriteId: 'icon.crumb_mine',
+    iconSpriteId: 'weapon.crumb.pickup',
     cooldownMs: 780,
     speed: 0,
     projectileRadius: 13,

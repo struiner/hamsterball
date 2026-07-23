@@ -10,6 +10,7 @@ import { WorldRenderer } from './world-renderer';
 import { EffectsRenderer } from './effects-renderer';
 import { DEFAULT_HEIGHT_BADGES,DEFAULT_VERTICAL_EFFECTS,HeightBadgeSettings,VerticalEffectsSettings } from '../models/vertical-readability.model';
 import { effectScale } from '../models/vertical-readability.helpers';
+import { CameraMode,DemoPlayerSnapshot,MULTIPLAYER_CAPACITY } from '../../multiplayer/models/multiplayer-demo.model';
 
 interface Viewport extends Rect {
   camera: Camera;
@@ -20,23 +21,31 @@ interface Viewport extends Rect {
 export class GameRenderer {
   private readonly worldRenderer: WorldRenderer;
   private readonly playerRenderer:PlayerRenderer;
-  private readonly projectileRenderer = new ProjectileRenderer();
+  private readonly projectileRenderer:ProjectileRenderer;
   private readonly effectsRenderer=new EffectsRenderer();
   private readonly minimapRenderer: MinimapRenderer;
   private readonly uiRenderer: UiRenderer;
 
   constructor(atlas: SpriteAtlasService,private readonly motion={reducedMotion:false,screenShake:true},private readonly readability:{heightBadges:HeightBadgeSettings;verticalEffects:VerticalEffectsSettings}={heightBadges:DEFAULT_HEIGHT_BADGES,verticalEffects:DEFAULT_VERTICAL_EFFECTS}) {
     this.playerRenderer=new PlayerRenderer(atlas);
+    this.projectileRenderer=new ProjectileRenderer(atlas);
     this.worldRenderer = new WorldRenderer(atlas);
     this.minimapRenderer = new MinimapRenderer(atlas);
     this.uiRenderer = new UiRenderer(atlas);
   }
 
-  render(context: CanvasRenderingContext2D, state: GameState, width: number, height: number): void {
+  render(context: CanvasRenderingContext2D, state: GameState, width: number, height: number, cameraMode:CameraMode='split-screen',demoPlayers:DemoPlayerSnapshot[]=[]): void {
     context.clearRect(0, 0, width, height);
     context.fillStyle = '#070a10';
     context.fillRect(0, 0, width, height);
 
+    if(cameraMode==='single-local-player'){
+      const camera=cameraForPlayer(state.players.p1,width,height,state);
+      const visible=demoPlayers.slice(0,MULTIPLAYER_CAPACITY.maxPlayersRendered);this.drawViewport(context,state,{x:0,y:0,w:width,h:height,camera,label:'Nibbles · Mock Host Client',playerId:'p1'},visible);
+      this.uiRenderer.drawSinglePlayerHud(context,state,width,visible);
+      this.minimapRenderer.draw(context,state,this.singleMinimapRect(width,height),{p1:camera},visible);
+      return;
+    }
     const halfWidth = Math.floor(width / 2);
     const leftCamera = cameraForPlayer(state.players.p1, halfWidth, height, state);
     const rightCamera = cameraForPlayer(state.players.p2, width - halfWidth, height, state);
@@ -61,7 +70,7 @@ export class GameRenderer {
     });
   }
 
-  private drawViewport(context: CanvasRenderingContext2D, state: GameState, viewport: Viewport): void {
+  private drawViewport(context: CanvasRenderingContext2D, state: GameState, viewport: Viewport,demoPlayers?:DemoPlayerSnapshot[]): void {
     context.save();
     context.beginPath();
     context.rect(viewport.x, viewport.y, viewport.w, viewport.h);
@@ -85,9 +94,8 @@ export class GameRenderer {
       this.projectileRenderer.drawProjectile(context, projectile, state.elapsedMs);
     }
 
-    for (const player of Object.values(state.players).filter(p=>p.zLevel<=0)) {
-      this.playerRenderer.draw(context, player,state.elapsedMs,this.readability.heightBadges);
-    }
+    if(!demoPlayers)for (const player of Object.values(state.players).filter(p=>p.zLevel<=0))this.playerRenderer.draw(context, player,state.elapsedMs,this.readability.heightBadges);
+    else for(const player of demoPlayers.filter(p=>p.zLevel<=0))this.playerRenderer.drawDemoPlayer(context,player,state.elapsedMs);
 
     // Furniture canopies render over actors so traversing their concealment
     // zones genuinely hides an entire hamsterball.
@@ -96,7 +104,8 @@ export class GameRenderer {
     // Elevated actors render after furniture canopies: they are standing on
     // the authored platform surface, never underneath the level-0 furniture.
     for(const projectile of state.projectiles.filter(p=>(p.zLevel??0)>0))this.projectileRenderer.drawProjectile(context,projectile,state.elapsedMs);
-    for(const player of Object.values(state.players).filter(p=>p.zLevel>0))this.playerRenderer.draw(context,player,state.elapsedMs,this.readability.heightBadges);
+    if(!demoPlayers)for(const player of Object.values(state.players).filter(p=>p.zLevel>0))this.playerRenderer.draw(context,player,state.elapsedMs,this.readability.heightBadges);
+    else for(const player of demoPlayers.filter(p=>p.zLevel>0))this.playerRenderer.drawDemoPlayer(context,player,state.elapsedMs);
 
     for (const impact of state.impacts) {
       this.projectileRenderer.drawImpact(context, impact);
@@ -124,4 +133,5 @@ export class GameRenderer {
       h: mapHeight
     };
   }
+  private singleMinimapRect(width:number,height:number):Rect{const w=Math.min(260,Math.max(190,width*.22)),h=Math.round(w*.62);return{x:width-w-20,y:height-h-20,w,h};}
 }

@@ -11,6 +11,25 @@ const asset = (spriteId: string, sheetId: string, type: WorldAssetDefinition['ty
 });
 
 const CURATED_ASSETS: readonly WorldAssetDefinition[] = [
+  asset('world.living.sofa','battle-furniture','sofa',64,64,['large','living-room'],true),
+  asset('world.living.armchair','battle-furniture','chair',64,64,['living-room'],true),
+  asset('world.living.coffee_table','battle-furniture','table',64,64,['living-room'],true),
+  asset('world.living.tv_cabinet','battle-furniture','cabinet',64,64,['living-room'],true),
+  asset('world.living.bookcase','battle-furniture','cabinet',64,64,['living-room'],true),
+  asset('world.kitchen.table','battle-furniture','table',64,64,['kitchen'],true),
+  asset('world.kitchen.island','battle-furniture','cabinet',64,64,['large','kitchen'],true),
+  asset('world.kitchen.lower_cabinet','battle-furniture','cabinet',64,64,['kitchen'],true),
+  asset('world.kitchen.refrigerator','battle-furniture','cabinet',64,64,['large','kitchen'],true),
+  asset('world.kitchen.oven','battle-furniture','cabinet',64,64,['kitchen'],false),
+  asset('world.storage.toy_chest','battle-furniture','toy',64,64,['play-corner','living-room'],true),
+  asset('world.decor.tall_plant','battle-furniture','plant',64,64,['living-room'],true),
+  asset('world.plant.succulent','battle-decorations','plant',64,64,['living-room'],false),
+  asset('world.decor.books','battle-decorations','clutter',64,64,['living-room'],false),
+  asset('world.toy.blocks','battle-decorations','toy',64,64,['play-corner','living-room'],false),
+  asset('world.toy.car','battle-decorations','toy',64,64,['play-corner','living-room'],false),
+  asset('world.food.cereal_box','battle-decorations','snack',64,64,['kitchen'],false),
+  asset('world.food.fruit_bowl','battle-decorations','snack',64,64,['kitchen'],false),
+  asset('world.decal.crumbs','battle-decorations','decoration',64,64,['kitchen','living-room'],false),
   asset('furniture.sofa.001','living_room_furniture','sofa',260,145,['large','living-room'],true),
   asset('furniture.sofa.002','living_room_furniture','sofa',230,140,['large','living-room'],true),
   asset('furniture.table.001','living_room_furniture','table',170,105,['medium','living-room'],true),
@@ -33,8 +52,10 @@ const furniturePool: WorldAssetDefinition[] = [
   ...variants('bench_chest_lamp',12,'cabinet',145,135,false)
 ];
 export const WORLD_ASSETS: readonly WorldAssetDefinition[] = [
-  ...CURATED_ASSETS,
-  ...furniturePool.filter(candidate=>!CURATED_ASSETS.some(curated=>curated.spriteId===candidate.spriteId))
+  // Preserve the established seeded-map sequence while extending its pool.
+  ...CURATED_ASSETS.filter(asset=>!asset.sheetId.startsWith('battle-')),
+  ...furniturePool.filter(candidate=>!CURATED_ASSETS.some(curated=>curated.spriteId===candidate.spriteId)),
+  ...CURATED_ASSETS.filter(asset=>asset.sheetId.startsWith('battle-')&&!asset.blocksMovement)
 ];
 
 function variants(prefix:string,count:number,type:WorldAssetDefinition['type'],w:number,h:number,hide:boolean):WorldAssetDefinition[]{return Array.from({length:count},(_,i)=>asset(`furniture.${prefix}.${String(i+1).padStart(3,'0')}`,'living_room_furniture',type,w+(i%3)*12,h+(i%2)*10,[type==='cabinet'?'kitchen':'living-room','furniture','variant'],hide));}

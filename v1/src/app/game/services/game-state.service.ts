@@ -35,7 +35,7 @@ export class GameStateService {
   startState(state:GameState):GameState{this.currentState=state;return state;}
 
   step(inputs: PlayerInputMap, dtMs: number): GameState {
-    const projectileCount=this.currentState.projectiles.length,hp1=this.currentState.players.p1.hp,hp2=this.currentState.players.p2.hp,taken=new Set(this.currentState.pickups.filter(p=>p.taken).map(p=>p.id));
+    const projectileCount=this.currentState.projectiles.length,hp1=this.currentState.players.p1.hp,hp2=this.currentState.players.p2.hp,score1=this.currentState.players.p1.score,score2=this.currentState.players.p2.score,respawn1=this.currentState.players.p1.respawnTimerMs,respawn2=this.currentState.players.p2.respawnTimerMs,taken=new Set(this.currentState.pickups.filter(p=>p.taken).map(p=>p.id));
     this.currentState.elapsedMs += dtMs;
     for (const player of Object.values(this.currentState.players)) {player.invincibleTimerMs=Math.max(0,player.invincibleTimerMs-dtMs);player.speedBoostTimerMs=Math.max(0,player.speedBoostTimerMs-dtMs);}
     updateMovement(this.currentState, inputs, dtMs);
@@ -44,7 +44,12 @@ export class GameStateService {
     updateWeapons(this.currentState, inputs, dtMs);
     resolveDefeats(this.currentState);
     updateVisualEffects(this.currentState.visualEffects,dtMs);
-    if(this.currentState.projectiles.length>projectileCount){const w=this.currentState.projectiles.at(-1)?.weaponId;if(w)this.audio.play(w==='bubble'?'weapon.bubble.fire':w==='jam'?'weapon.jam.fire':'weapon.crumb.place');}if(this.currentState.players.p1.hp<hp1||this.currentState.players.p2.hp<hp2)this.audio.play('player.damage');for(const p of this.currentState.pickups)if(p.taken&&!taken.has(p.id))this.audio.play(p.kind==='booster'?'pickup.booster':'pickup.weapon');
+    if(this.currentState.projectiles.length>projectileCount){const w=this.currentState.projectiles.at(-1)?.weaponId;if(w)this.audio.play(w==='bubble'?'weapon.bubble.fire':w==='jam'?'weapon.jam.fire':'weapon.crumb.place');}
+    if(this.currentState.players.p1.hp<hp1||this.currentState.players.p2.hp<hp2)this.audio.play('weapon.hit');
+    if((respawn1===0&&this.currentState.players.p1.respawnTimerMs>0)||(respawn2===0&&this.currentState.players.p2.respawnTimerMs>0))this.audio.play('player.down');
+    if(this.currentState.players.p1.score>score1||this.currentState.players.p2.score>score2)this.audio.play('player.score');
+    if((respawn1>0&&this.currentState.players.p1.respawnTimerMs===0)||(respawn2>0&&this.currentState.players.p2.respawnTimerMs===0))this.audio.play('player.respawn');
+    for(const p of this.currentState.pickups)if(p.taken&&!taken.has(p.id)){if(p.kind==='weapon')this.audio.play(p.weaponId==='bubble'?'pickup.weapon.bubble':p.weaponId==='jam'?'pickup.weapon.jam':'pickup.weapon.crumb');else this.audio.play(p.boosterId==='shield'?'pickup.booster.shield':p.boosterId==='speed'?'pickup.booster.turbo':'pickup.booster');}
     this.currentState.tick += 1;
     return this.currentState;
   }

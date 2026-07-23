@@ -2684,3 +2684,456 @@
          ╵                    [32m~~~~~~~~[0m
 
 [39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type '"counter"' is not assignable to parameter of type 'WorldAssetType'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/world-asset-catalog.service.ts:20:50:
+[37m      20 │ ...island','battle-furniture',[32m'counter'[37m,64,64,['large','kitchen'],...
+         ╵                               [32m~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2300: Duplicate identifier 'applySnapshot'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:5:182:
+[37m      5 │ ...k-match.service';import { [32mapplySnapshot[37m,hostInputs } from './net...
+        ╵                              [32m~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2300: Duplicate identifier 'applySnapshot'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:19:9:
+[37m      19 │ import { [32mapplySnapshot[37m } from './network/net-sync.system';
+         ╵          [32m~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2322: Type '{ id: PlayerId; displayName: string; x: number; y: number; vx: number; vy: number; zLevel: number; airborne: boolean; zOffset: number; action: "idle" | "moving" | "ko" | "transitioning"; ... 5 more ...; speedBoostActive: boolean; }[]' is not assignable to type 'DemoPlayerSnapshot[]'.
+  Type '{ id: PlayerId; displayName: string; x: number; y: number; vx: number; vy: number; zLevel: number; airborne: boolean; zOffset: number; action: "idle" | "moving" | "ko" | "transitioning"; ... 5 more ...; speedBoostActive: boolean; }' is missing the following properties from type 'DemoPlayerSnapshot': score, hamsterId[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/multiplayer/mock-host/mock-host.service.ts:46:213:
+[37m      46 │ ...ng',state:toSnapshot(state),[32mplayers[37m:Object.values(state.players...
+         ╵                                [32m~~~~~~~[0m
+
+  The expected type comes from property 'players' which is declared here on type 'AuthoritativeMatchSnapshot'
+
+    src/app/multiplayer/models/multiplayer-demo.model.ts:42:2:
+[37m      42 │   [32mplayers[37m: DemoPlayerSnapshot[];
+         ╵   [32m~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'selection' does not exist on type '{ kind: "offline-local"; selection: MapSelection; } | { kind: "websocket-hosted"; config: WebSocketHostedConfig; }'.
+  Property 'selection' does not exist on type '{ kind: "websocket-hosted"; config: WebSocketHostedConfig; }'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:68:685:
+[37m      68 │ ...mode.config.selection:mode.[32mselection[37m;const result=await firstVa...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type 'SerializableRuntimeState | undefined' is not assignable to parameter of type 'SerializableRuntimeState'.
+  Type 'undefined' is not assignable to type 'SerializableRuntimeState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:68:1244:
+[37m      68 │ ...(this.stateService.state,[32msnapshot.state[37m);});}}else this.stateSe...
+         ╵                             [32m~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'selection' does not exist on type '{ kind: "offline-local"; selection: MapSelection; } | { kind: "websocket-hosted"; config: WebSocketHostedConfig; }'.
+  Property 'selection' does not exist on type '{ kind: "websocket-hosted"; config: WebSocketHostedConfig; }'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:68:685:
+[37m      68 │ ...mode.config.selection:mode.[32mselection[37m;const result=await firstVa...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type 'SerializableRuntimeState | undefined' is not assignable to parameter of type 'SerializableRuntimeState'.
+  Type 'undefined' is not assignable to type 'SerializableRuntimeState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:68:1244:
+[37m      68 │ ...(this.stateService.state,[32msnapshot.state[37m);});}}else this.stateSe...
+         ╵                             [32m~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'selection' does not exist on type '{ kind: "offline-local"; selection: MapSelection; } | { kind: "websocket-hosted"; config: WebSocketHostedConfig; }'.
+  Property 'selection' does not exist on type '{ kind: "websocket-hosted"; config: WebSocketHostedConfig; }'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:69:685:
+[37m      69 │ ...mode.config.selection:mode.[32mselection[37m;const result=await firstVa...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type 'SerializableRuntimeState | undefined' is not assignable to parameter of type 'SerializableRuntimeState'.
+  Type 'undefined' is not assignable to type 'SerializableRuntimeState'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:69:1244:
+[37m      69 │ ...(this.stateService.state,[32msnapshot.state[37m);});}}else this.stateSe...
+         ╵                             [32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS18048: 'config.selection.premade' is possibly 'undefined'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/multiplayer/websocket/websocket-client-transport.ts:9:389:
+[37m      9 │ ...ype:'premade',mapId:[32mconfig.selection.premade[37m.mapId}:{sourceType:...
+        ╵                        [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS18048: 'config.selection.procedural' is possibly 'undefined'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/multiplayer/websocket/websocket-client-transport.ts:9:451:
+[37m      9 │ ...:'procedural',seed:[32mconfig.selection.procedural[37m.seed}});else this...
+        ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2551: Property 'acceptDemoSnapshot' does not exist on type 'GameCanvasComponent'. Did you mean 'latestDemoSnapshot'?[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:69:1063:
+[37m      69 │ ...bscribe(snapshot=>this.[32macceptDemoSnapshot[37m(snapshot));}else if(m...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+  'latestDemoSnapshot' is declared here.
+
+    src/app/game/game-canvas.component.ts:50:75:
+[37m      50 │ ...lationBuffer();private [32mlatestDemoSnapshot[37m?:AuthoritativeMatchSn...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2551: Property 'acceptDemoSnapshot' does not exist on type 'GameCanvasComponent'. Did you mean 'latestDemoSnapshot'?[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:69:1273:
+[37m      69 │ ...bscribe(snapshot=>this.[32macceptDemoSnapshot[37m(snapshot));this.webso...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+  'latestDemoSnapshot' is declared here.
+
+    src/app/game/game-canvas.component.ts:50:75:
+[37m      50 │ ...lationBuffer();private [32mlatestDemoSnapshot[37m?:AuthoritativeMatchSn...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS18048: 'config.selection.premade' is possibly 'undefined'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/multiplayer/websocket/websocket-client-transport.ts:9:389:
+[37m      9 │ ...ype:'premade',mapId:[32mconfig.selection.premade[37m.mapId}:{sourceType:...
+        ╵                        [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS18048: 'config.selection.procedural' is possibly 'undefined'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/multiplayer/websocket/websocket-client-transport.ts:9:451:
+[37m      9 │ ...:'procedural',seed:[32mconfig.selection.procedural[37m.seed}});else this...
+        ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'config' does not exist on type 'MatchMode'.
+  Property 'config' does not exist on type '{ kind: "offline-local"; selection: MapSelection; }'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:130:240:
+[37m      130 │ ...onst delay=this.activeMode!.[32mconfig[37m.interpolationDelayMs,sample...
+          ╵                                [32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS18048: 'config.selection.premade' is possibly 'undefined'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/multiplayer/websocket/websocket-client-transport.ts:9:389:
+[37m      9 │ ...ype:'premade',mapId:[32mconfig.selection.premade[37m.mapId}:{sourceType:...
+        ╵                        [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS18048: 'config.selection.procedural' is possibly 'undefined'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/multiplayer/websocket/websocket-client-transport.ts:9:451:
+[37m      9 │ ...:'procedural',seed:[32mconfig.selection.procedural[37m.seed}});else this...
+        ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:14:106:
+[37m      14 │ ...age.service';import { AudioService } from [32m'./audio/audio.service'[37m;
+         ╵                                              [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '../audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:16:93:
+[37m      16 │ ...cts.system';import { AudioService } from [32m'../audio/audio.service'[37m;
+         ╵                                             [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '../../../game/audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/ui/sprite-button/sprite-button.component.ts:4:29:
+[37m      4 │ import { AudioService } from [32m'../../../game/audio/audio.service'[37m;
+        ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./audio/audio.service"[0m
+
+    src/app/game/game-canvas.component.ts:19:20:
+[37m      19 │ import * as i8 from [32m"./audio/audio.service"[37m;
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "../audio/audio.service"[0m
+
+    src/app/game/services/game-state.service.ts:13:20:
+[37m      13 │ import * as i2 from [32m"../audio/audio.service"[37m;
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "../../../game/audio/audio.service"[0m
+
+    src/app/shared/ui/sprite-button/sprite-button.component.ts:5:20:
+[37m      5 │ import * as i2 from [32m"../../../game/audio/audio.service"[37m;
+        ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:14:106:
+[37m      14 │ ...age.service';import { AudioService } from [32m'./audio/audio.service'[37m;
+         ╵                                              [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '../audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:16:93:
+[37m      16 │ ...cts.system';import { AudioService } from [32m'../audio/audio.service'[37m;
+         ╵                                             [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '../../../game/audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/ui/sprite-button/sprite-button.component.ts:4:29:
+[37m      4 │ import { AudioService } from [32m'../../../game/audio/audio.service'[37m;
+        ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./audio/audio.service"[0m
+
+    src/app/game/game-canvas.component.ts:19:20:
+[37m      19 │ import * as i8 from [32m"./audio/audio.service"[37m;
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "../audio/audio.service"[0m
+
+    src/app/game/services/game-state.service.ts:13:20:
+[37m      13 │ import * as i2 from [32m"../audio/audio.service"[37m;
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "../../../game/audio/audio.service"[0m
+
+    src/app/shared/ui/sprite-button/sprite-button.component.ts:5:20:
+[37m      5 │ import * as i2 from [32m"../../../game/audio/audio.service"[37m;
+        ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:14:106:
+[37m      14 │ ...age.service';import { AudioService } from [32m'./audio/audio.service'[37m;
+         ╵                                              [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '../audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:16:93:
+[37m      16 │ ...cts.system';import { AudioService } from [32m'../audio/audio.service'[37m;
+         ╵                                             [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '../../../game/audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/ui/sprite-button/sprite-button.component.ts:4:29:
+[37m      4 │ import { AudioService } from [32m'../../../game/audio/audio.service'[37m;
+        ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./audio/audio.service"[0m
+
+    src/app/game/game-canvas.component.ts:19:20:
+[37m      19 │ import * as i8 from [32m"./audio/audio.service"[37m;
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "../audio/audio.service"[0m
+
+    src/app/game/services/game-state.service.ts:13:20:
+[37m      13 │ import * as i2 from [32m"../audio/audio.service"[37m;
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "../../../game/audio/audio.service"[0m
+
+    src/app/shared/ui/sprite-button/sprite-button.component.ts:5:20:
+[37m      5 │ import * as i2 from [32m"../../../game/audio/audio.service"[37m;
+        ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:14:106:
+[37m      14 │ ...age.service';import { AudioService } from [32m'./audio/audio.service'[37m;
+         ╵                                              [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '../audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:16:93:
+[37m      16 │ ...cts.system';import { AudioService } from [32m'../audio/audio.service'[37m;
+         ╵                                             [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '../../../game/audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/ui/sprite-button/sprite-button.component.ts:4:29:
+[37m      4 │ import { AudioService } from [32m'../../../game/audio/audio.service'[37m;
+        ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./audio/audio.service"[0m
+
+    src/app/game/game-canvas.component.ts:19:20:
+[37m      19 │ import * as i8 from [32m"./audio/audio.service"[37m;
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "../audio/audio.service"[0m
+
+    src/app/game/services/game-state.service.ts:13:20:
+[37m      13 │ import * as i2 from [32m"../audio/audio.service"[37m;
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "../../../game/audio/audio.service"[0m
+
+    src/app/shared/ui/sprite-button/sprite-button.component.ts:5:20:
+[37m      5 │ import * as i2 from [32m"../../../game/audio/audio.service"[37m;
+        ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:14:106:
+[37m      14 │ ...age.service';import { AudioService } from [32m'./audio/audio.service'[37m;
+         ╵                                              [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '../audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:16:93:
+[37m      16 │ ...cts.system';import { AudioService } from [32m'../audio/audio.service'[37m;
+         ╵                                             [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '../../../game/audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/ui/sprite-button/sprite-button.component.ts:4:29:
+[37m      4 │ import { AudioService } from [32m'../../../game/audio/audio.service'[37m;
+        ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./audio/audio.service"[0m
+
+    src/app/game/game-canvas.component.ts:19:20:
+[37m      19 │ import * as i8 from [32m"./audio/audio.service"[37m;
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "../audio/audio.service"[0m
+
+    src/app/game/services/game-state.service.ts:13:20:
+[37m      13 │ import * as i2 from [32m"../audio/audio.service"[37m;
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "../../../game/audio/audio.service"[0m
+
+    src/app/shared/ui/sprite-button/sprite-button.component.ts:5:20:
+[37m      5 │ import * as i2 from [32m"../../../game/audio/audio.service"[37m;
+        ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:14:106:
+[37m      14 │ ...age.service';import { AudioService } from [32m'./audio/audio.service'[37m;
+         ╵                                              [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '../audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:16:93:
+[37m      16 │ ...cts.system';import { AudioService } from [32m'../audio/audio.service'[37m;
+         ╵                                             [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '../../../game/audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/ui/sprite-button/sprite-button.component.ts:4:29:
+[37m      4 │ import { AudioService } from [32m'../../../game/audio/audio.service'[37m;
+        ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./audio/audio.service"[0m
+
+    src/app/game/game-canvas.component.ts:19:20:
+[37m      19 │ import * as i8 from [32m"./audio/audio.service"[37m;
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "../audio/audio.service"[0m
+
+    src/app/game/services/game-state.service.ts:13:20:
+[37m      13 │ import * as i2 from [32m"../audio/audio.service"[37m;
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "../../../game/audio/audio.service"[0m
+
+    src/app/shared/ui/sprite-button/sprite-button.component.ts:5:20:
+[37m      5 │ import * as i2 from [32m"../../../game/audio/audio.service"[37m;
+        ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/game-canvas.component.ts:14:106:
+[37m      14 │ ...age.service';import { AudioService } from [32m'./audio/audio.service'[37m;
+         ╵                                              [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '../audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/game/services/game-state.service.ts:16:93:
+[37m      16 │ ...cts.system';import { AudioService } from [32m'../audio/audio.service'[37m;
+         ╵                                             [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '../../../game/audio/audio.service' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/ui/sprite-button/sprite-button.component.ts:4:29:
+[37m      4 │ import { AudioService } from [32m'../../../game/audio/audio.service'[37m;
+        ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./audio/audio.service"[0m
+
+    src/app/game/game-canvas.component.ts:19:20:
+[37m      19 │ import * as i8 from [32m"./audio/audio.service"[37m;
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "../audio/audio.service"[0m
+
+    src/app/game/services/game-state.service.ts:13:20:
+[37m      13 │ import * as i2 from [32m"../audio/audio.service"[37m;
+         ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "../../../game/audio/audio.service"[0m
+
+    src/app/shared/ui/sprite-button/sprite-button.component.ts:5:20:
+[37m      5 │ import * as i2 from [32m"../../../game/audio/audio.service"[37m;
+        ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m

@@ -1,0 +1,5 @@
+import { describe,expect,it } from 'vitest';import { WebSocket } from 'ws';
+import { RoomManager } from '../room-manager.js';
+const options={maxRooms:3,maxPlayersPerRoom:2,roomIdleTimeoutMs:10,hostTickRateHz:60,snapshotRateHz:15};
+const socket=()=>({readyState:0,send(){},close(){}}) as unknown as WebSocket;
+describe('room manager',()=>{it('creates, joins, rejects full rooms, and cleans idle rooms',()=>{const m=new RoomManager(options),a=socket(),b=socket(),c=socket(),created=m.create(a,'A','nibbles',{sourceType:'procedural',seed:1});expect(created.room.roomCode).toMatch(/^HBB-/);m.join(b,created.room.roomCode,'B','pickles');expect(()=>m.join(c,created.room.roomCode,'C','mochi')).toThrow('room-full');created.room.remove(a);created.room.remove(b);m.cleanup(Date.now()+20);expect(m.rooms.size).toBe(0);m.close();});it('generates unique room codes',()=>{const m=new RoomManager(options),a=m.create(socket(),'A','a',{sourceType:'procedural'}),b=m.create(socket(),'B','b',{sourceType:'procedural'});expect(a.room.roomCode).not.toBe(b.room.roomCode);m.close();});});

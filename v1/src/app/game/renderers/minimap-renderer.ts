@@ -2,11 +2,12 @@ import { Rect } from '../models/arena.model';
 import { GameState } from '../models/game-state.model';
 import { Camera, projectRectToMinimap, projectToMinimap } from '../systems/minimap.system';
 import { SpriteAtlasService } from '../services/sprite-atlas.service';
+import { DemoPlayerSnapshot } from '../../multiplayer/models/multiplayer-demo.model';
 
 export class MinimapRenderer {
   constructor(private readonly atlas: SpriteAtlasService) {}
 
-  draw(context: CanvasRenderingContext2D, state: GameState, outer: Rect, cameras: { p1: Camera; p2: Camera }): void {
+  draw(context: CanvasRenderingContext2D, state: GameState, outer: Rect, cameras: { p1: Camera; p2?: Camera },demoPlayers?:DemoPlayerSnapshot[]): void {
     this.atlas.draw(context, 'hud.minimap_frame', outer.x, outer.y, {
       width: outer.w,
       height: outer.h,
@@ -49,10 +50,9 @@ export class MinimapRenderer {
     }
 
     this.drawCamera(context, projectRectToMinimap(cameras.p1, state.map.width, state.map.height, map), '#55b7ff');
-    this.drawCamera(context, projectRectToMinimap(cameras.p2, state.map.width, state.map.height, map), '#ff73b7');
+    if(cameras.p2)this.drawCamera(context, projectRectToMinimap(cameras.p2, state.map.width, state.map.height, map), '#ff73b7');
 
-    this.drawPlayer(context, state, 'p1', map, '#55b7ff');
-    this.drawPlayer(context, state, 'p2', map, '#ff73b7');
+    if(demoPlayers)for(const [index,player] of demoPlayers.entries()){const point=projectToMinimap(player.x,player.y,state.map.width,state.map.height,map);context.fillStyle=index===0?'#55b7ff':index%2?'#ff73b7':'#ffe27a';context.beginPath();context.arc(point.x,point.y,index===0?5:3.5,0,Math.PI*2);context.fill();}else{this.drawPlayer(context, state, 'p1', map, '#55b7ff');this.drawPlayer(context, state, 'p2', map, '#ff73b7');}
     context.restore();
   }
 

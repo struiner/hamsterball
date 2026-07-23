@@ -8,7 +8,10 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test --watch=false --browsers=ChromeHeadless --progress=true",
     "signaling": "node server/signaling-server.mjs",
-    "test:signaling": "node server/signaling-server.test.mjs"
+    "test:signaling": "node server/signaling-server.test.mjs",
+    "start:gameplay-host": "npm --prefix server/gameplay-host start",
+    "test:gameplay-host": "npm --prefix server/gameplay-host test",
+    "typecheck:gameplay-host": "npm --prefix server/gameplay-host run typecheck"
   },
   "private": true,
   "dependencies": {

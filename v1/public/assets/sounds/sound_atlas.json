@@ -1,0 +1,637 @@
+{
+    "hamster-battle-assets/hamster-battle-sounds/a_bubble_cannon_firi_#2-1784648826962.mp3":  {
+                                                                                                  "title":  "bubble_cannon_firing",
+                                                                                                  "description":  "Firing of a bubble cannon.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "weapon-use",
+                                                                                                                    "bubble-gun"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  2,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/a_single_tick_on_a_s_#1-1784648984789.mp3":  {
+                                                                                                  "title":  "a_single_tick_on_a_s_1_1784648984789",
+                                                                                                  "description":  "a single tick on a s sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "ui-action",
+                                                                                                                    "settings-change"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/a_single_tick_on_a_s_#2-1784648977913.mp3":  {
+                                                                                                  "title":  "a_single_tick_on_a_s_2_1784648977913",
+                                                                                                  "description":  "a single tick on a s sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "ui-action",
+                                                                                                                    "main-menu"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/a_single_tick_on_a_s_#4-1784648971804.mp3":  {
+                                                                                                  "title":  "a_single_tick_on_a_s_4_1784648971804",
+                                                                                                  "description":  "a single tick on a s sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "ui-action",
+                                                                                                                    "game-menu"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/a_slime_cannon_firin_#2-1784648874316.mp3":  {
+                                                                                                  "title":  "a_slime_cannon_firin_2_1784648874316",
+                                                                                                  "description":  "a slime cannon firin sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "weapon-use",
+                                                                                                                    "goo-gun"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/a_slime_cannon_firin_#3-1784648869184.mp3":  {
+                                                                                                  "title":  "a_slime_cannon_firin_3_1784648869184",
+                                                                                                  "description":  "a slime cannon firin sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "weapon-use",
+                                                                                                                    "goo-gun" 
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/a_spring_uncoiling_#4-1784649046753.mp3":  {
+                                                                                                "title":  "a_spring_uncoiling_4_1784649046753",
+                                                                                                "description":  "a spring uncoiling sound variant.",
+                                                                                                "appliedAt":  [
+                                                                                                                  "ui-action",
+                                                                                                                  "game-map-change"
+                                                                                                              ],
+                                                                                                "volume":  100,
+                                                                                                "speed":  1,
+                                                                                                "loop":  0
+                                                                                            },
+    "hamster-battle-assets/hamster-battle-sounds/Announcer_declaring__#1-1784651782449.mp3":  {
+                                                                                                  "title":  "announcer_declaring_1_1784651782449",
+                                                                                                  "description":  "Announcer declaring sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "game-event",
+                                                                                                                    "match-start-countdown-end"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Bariton_gameshow_hos_#1-1784649858447.mp3":  {
+                                                                                                  "title":  "bariton_gameshow_hos_1_1784649858447",
+                                                                                                  "description":  "Bariton gameshow hos sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "weapon-pickup",
+                                                                                                                    "goo-gun"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Bariton_gameshow_hos_#2-1784649779427.mp3":  {
+                                                                                                  "title":  "bariton_gameshow_hos_2_1784649779427",
+                                                                                                  "description":  "Bariton gameshow hos sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "weapon-pickup",
+                                                                                                                    "mines"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Bariton_gameshow_hos_#2-1784649800878.mp3":  {
+                                                                                                  "title":  "bariton_gameshow_hos_2_1784649800878",
+                                                                                                  "description":  "Bariton gameshow hos sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "weapon-pickup",
+                                                                                                                    "bubble-gun"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Bariton_gameshow_hos_#2-1784649838056.mp3":  {
+                                                                                                  "title":  "bariton_gameshow_hos_2_1784649838056",
+                                                                                                  "description":  "Bariton gameshow hos sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "weapon-pickup",
+                                                                                                                    "goo-gun"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Bariton_gameshow_hos_#3-1784649805580.mp3":  {
+                                                                                                  "title":  "bariton_gameshow_hos_3_1784649805580",
+                                                                                                  "description":  "Bariton gameshow hos sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "weapon-pickup",
+                                                                                                                    "bubble-gun"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Bariton_gameshow_hos_#4-1784649733877.mp3":  {
+                                                                                                  "title":  "bariton_gameshow_hos_4_1784649733877",
+                                                                                                  "description":  "Bariton gameshow hos sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "booster-pickup",
+                                                                                                                    "shield"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Bariton_gameshow_hos_#4-1784649887487.mp3":  {
+                                                                                                  "title":  "bariton_gameshow_hos_4_1784649887487",
+                                                                                                  "description":  "Bariton gameshow hos sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "booster-pickup",
+                                                                                                                    "turbo"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Booming_male_announc_#1-1784651753275.mp3":  {
+                                                                                                  "title":  "booming_male_announc_1_1784651753275",
+                                                                                                  "description":  "Booming male announc sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "game-event",
+                                                                                                                    "player-action",
+                                                                                                                    "hit"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Booming_male_announc_#3-1784651747059.mp3":  {
+                                                                                                  "title":  "booming_male_announc_3_1784651747059",
+                                                                                                  "description":  "Booming male announc sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "game-event",
+                                                                                                                    "player-action",
+                                                                                                                    "hit"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/boooooing._#1-1784649508484.mp3":  {
+                                                                                        "title":  "boooooing_1_1784649508484",
+                                                                                        "description":  "boooooing. sound variant.",
+                                                                                        "appliedAt":  [
+                                                                                                          
+                                                                                                                    "game-event",
+                                                                                                                    "player-action",
+                                                                                                                    "hit"
+                                                                                                      ],
+                                                                                        "volume":  100,
+                                                                                        "speed":  1,
+                                                                                        "loop":  0
+                                                                                    },
+    "hamster-battle-assets/hamster-battle-sounds/Circus_director_thea_#2-1784650040797.mp3":  {
+                                                                                                  "title":  "circus_director_thea_2_1784650040797",
+                                                                                                  "description":  "Circus director thea sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "main-menu",
+                                                                                                                    "menu-open"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1.2,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Circus_director_thea_#2-1784650118058.mp3":  {
+                                                                                                  "title":  "circus_director_thea_2_1784650118058",
+                                                                                                  "description":  "Circus director thea sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "game-event",
+                                                                                                                    "match-start-countdown-end"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Circus_director_thea_#3-1784650052290.mp3":  {
+                                                                                                  "title":  "circus_director_thea_3_1784650052290",
+                                                                                                  "description":  "Circus director thea sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "main-menu",
+                                                                                                                    "menu-open"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Circus_director_thea_#4-1784650057030.mp3":  {
+                                                                                                  "title":  "circus_director_thea_4_1784650057030",
+                                                                                                  "description":  "Circus director thea sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "main-menu",
+                                                                                                                    "menu-open"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Clear,_resonant_bell_#3-1784651561602.mp3":  {
+                                                                                                  "title":  "clear_resonant_bell_3_1784651561602",
+                                                                                                  "description":  "Clear, resonant bell sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    
+                                                                                                                    "ui-action",
+                                                                                                                    "accept",
+                                                                                                                    "confirm",
+                                                                                                                    "approve"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/crowd_goes_aaah_#1-1784649557475.mp3":  {
+                                                                                             "title":  "crowd_goes_aaah_1_1784649557475",
+                                                                                             "description":  "crowd goes aaah sound variant.",
+                                                                                             "appliedAt":  [
+                                                                                                               "game-event",
+                                                                                                               "random_chance_0.2",
+                                                                                                               "player_down"
+                                                                                                           ],
+                                                                                             "volume":  100,
+                                                                                             "speed":  1,
+                                                                                             "loop":  0
+                                                                                         },
+    "hamster-battle-assets/hamster-battle-sounds/crowd_goes_aaah_#3-1784649561803.mp3":  {
+                                                                                             "title":  "crowd_goes_aaah_3_1784649561803",
+                                                                                             "description":  "crowd goes aaah sound variant.",
+                                                                                             "appliedAt":  [
+                                                                                                               
+                                                                                                               "game-event",
+                                                                                                               "random_chance_0.1",
+                                                                                                               "player_down"
+                                                                                                           ],
+                                                                                             "volume":  100,
+                                                                                             "speed":  1,
+                                                                                             "loop":  0
+                                                                                         },
+    "hamster-battle-assets/hamster-battle-sounds/crowd_goes_aaah_#4-1784649565904.mp3":  {
+                                                                                             "title":  "crowd_goes_aaah_4_1784649565904",
+                                                                                             "description":  "crowd goes aaah sound variant.",
+                                                                                             "appliedAt":  [
+                                                                                                               
+                                                                                                               "game-event",
+                                                                                                               "random_chance_0.1",
+                                                                                                               "player_down"
+                                                                                                           ],
+                                                                                             "volume":  100,
+                                                                                             "speed":  1,
+                                                                                             "loop":  0
+                                                                                         },
+    "hamster-battle-assets/hamster-battle-sounds/crowd_goes_oooh_#1-1784649527075.mp3":  {
+                                                                                             "title":  "crowd_goes_oooh_1_1784649527075",
+                                                                                             "description":  "crowd goes oooh sound variant.",
+                                                                                             "appliedAt":  [
+                                                                                                               
+                                                                                                               "game-event",
+                                                                                                               "random_chance_0.1",
+                                                                                                               "player_down"
+                                                                                                           ],
+                                                                                             "volume":  100,
+                                                                                             "speed":  1,
+                                                                                             "loop":  0
+                                                                                         },
+    "hamster-battle-assets/hamster-battle-sounds/crowd_goes_oooh_#2-1784649531984.mp3":  {
+                                                                                             "title":  "crowd_goes_oooh_2_1784649531984",
+                                                                                             "description":  "crowd goes oooh sound variant.",
+                                                                                             "appliedAt":  [
+                                                                                                               "game-event",
+                                                                                                               "random_chance_0.1",
+                                                                                                               "player_down"
+                                                                                                           ],
+                                                                                             "volume":  100,
+                                                                                             "speed":  1,
+                                                                                             "loop":  0
+                                                                                         },
+    "hamster-battle-assets/hamster-battle-sounds/crowd_goes_oooh_#4-1784649537787.mp3":  {
+                                                                                             "title":  "crowd_goes_oooh_4_1784649537787",
+                                                                                             "description":  "crowd goes oooh sound variant.",
+                                                                                             "appliedAt":  [
+                                                                                                               "game-event",
+                                                                                                               "random_chance_0.1",
+                                                                                                               "player_down"
+                                                                                                           ],
+                                                                                             "volume":  100,
+                                                                                             "speed":  1,
+                                                                                             "loop":  0
+                                                                                         },
+    "hamster-battle-assets/hamster-battle-sounds/deploy_machine_drill_#3-1784649367281.mp3":  {
+                                                                                                  "title":  "deploy_machine_drill_3_1784649367281",
+                                                                                                  "description":  "deploy machine drill sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "weapon-use",
+                                                                                                                    "mines"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/deploy_machine_drill_#4-1784649367282.mp3":  {
+                                                                                                  "title":  "deploy_machine_drill_4_1784649367282",
+                                                                                                  "description":  "deploy machine drill sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "weapon-use",
+                                                                                                                    "mines"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/electric_guitar_meta_#2-1784649196629.mp3":  {
+                                                                                                  "title":  "electric_guitar_meta_2_1784649196629",
+                                                                                                  "description":  "electric guitar meta sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "music-stinger"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Gameshow_host_goes_S_#3-1784649656211.mp3":  {
+                                                                                                  "title":  "gameshow_host_goes_s_3_1784649656211",
+                                                                                                  "description":  "Gameshow host goes S sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "game-event",
+                                                                                                                    "match-start-countdown-1"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Gameshow_host_goes_T_#2-1784649621144.mp3":  {
+                                                                                                  "title":  "gameshow_host_goes_t_2_1784649621144",
+                                                                                                  "description":  "Gameshow host yells get ready.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "game-event",
+                                                                                                                    "match-start-countdown-start"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Gameshow_host_yells__#3-1784649685084.mp3":  {
+                                                                                                  "title":  "gameshow_host_yells_3_1784649685084",
+                                                                                                  "description":  "Gameshow host yells score.",
+                                                                                                  "appliedAt":  [
+                                                                                                               "game-event",
+                                                                                                               "random_chance_0.1",
+                                                                                                               "player_score"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Gameshow_host_yells__#4-1784649689424.mp3":  {
+                                                                                                  "title":  "gameshow_host_yells_4_1784649689424",
+                                                                                                  "description":  "Gameshow host yells sound score.",
+                                                                                                  "appliedAt":  [
+                                                                                                               "game-event",
+                                                                                                               "random_chance_0.1",
+                                                                                                               "player_score"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Gentleman_anounces_w_#3-1784649963265.mp3":  {
+                                                                                                  "title":  "gentleman_anounces_w_3_1784649963265",
+                                                                                                  "description":  "Gentleman anounces Mamuschka.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "game-event"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Gentleman_theatrical_#3-1784650012406.mp3":  {
+                                                                                                  "title":  "gentleman_theatrical_3_1784650012406",
+                                                                                                  "description":  "Gentleman theatrical sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "main-menu",
+                                                                                                                    "menu-open"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Gentleman_theatrical_#4-1784650018074.mp3":  {
+                                                                                                  "title":  "gentleman_theatrical_4_1784650018074",
+                                                                                                  "description":  "Gentleman theatrical sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "main-menu",
+                                                                                                                    "menu-open"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Girl_yelling_Victory_#1-1784651826405.mp3":  {
+                                                                                                  "title":  "girl_yelling_victory_1_1784651826405",
+                                                                                                  "description":  "Girl yelling Victory sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                               "game-event",
+                                                                                                               "random_chance_0.1",
+                                                                                                               "player_score"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/hamster_pushing_a_bu_#1-1784648740649.mp3":  {
+                                                                                                  "title":  "hamster_pushing_a_bu_1_1784648740649",
+                                                                                                  "description":  "hamster pushing a bu sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                               "game-event",
+                                                                                                               "random_chance_0.6",
+                                                                                                               "player_score"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/hamster_pushing_a_bu_#2-1784648788082.mp3":  {
+                                                                                                  "title":  "hamster_pushing_a_bu_2_1784648788082",
+                                                                                                  "description":  "hamster pushing a bu sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "player-action"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Hamster_yelling_Ah,__#3-1784650579530.mp3":  {
+                                                                                                  "title":  "hamster_yelling_ah_3_1784650579530",
+                                                                                                  "description":  "Hamster yelling Ah, sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "game-event"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Hooligans_chanting_B_#1-1784651670009.mp3":  {
+                                                                                                  "title":  "hooligans_chanting_b_1_1784651670009",
+                                                                                                  "description":  "Hooligans chanting B sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "weapon-pickup",
+                                                                                                                    "bubble-gun"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Hooligans_chanting_B_#4-1784651664192.mp3":  {
+                                                                                                  "title":  "hooligans_chanting_b_4_1784651664192",
+                                                                                                  "description":  "Hooligans chanting B sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "weapon-pickup",
+                                                                                                                    "bubble-gun"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Queen_guitar_strike_#3-1784649289051.mp3":  {
+                                                                                                 "title":  "queen_guitar_strike_3_1784649289051",
+                                                                                                 "description":  "Queen guitar strike sound variant.",
+                                                                                                 "appliedAt":  [
+                                                                                                                   "music-stinger"
+                                                                                                               ],
+                                                                                                 "volume":  100,
+                                                                                                 "speed":  1,
+                                                                                                 "loop":  0
+                                                                                             },
+    "hamster-battle-assets/hamster-battle-sounds/Quick,_sharp_pop_of__#4-1784651619886.mp3":  {
+                                                                                                  "title":  "quick_sharp_pop_of_4_1784651619886",
+                                                                                                  "description":  "Quick, sharp pop of sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "ui-action",
+                                                                                                                    "dialog-open"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Sharp,_distinct_clic_#2-1784651634360.mp3":  {
+                                                                                                  "title":  "sharp_distinct_clic_2_1784651634360",
+                                                                                                  "description":  "Sharp, distinct clic sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "ui-action",
+                                                                                                                    "cancel"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Sharp,_distinct_clic_#3-1784651644290.mp3":  {
+                                                                                                  "title":  "sharp_distinct_clic_3_1784651644290",
+                                                                                                  "description":  "Sharp, distinct clic sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    
+                                                                                                                    "ui-action",
+                                                                                                                    "button-click"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Tiny,_squeaky_hamste_#2-1784651736849.mp3":  {
+                                                                                                  "title":  "tiny_squeaky_hamste_2_1784651736849",
+                                                                                                  "description":  "Tiny, squeaky hamste sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "unassigned"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Uplifting_synth_melo_#1-1784649336858.mp3":  {
+                                                                                                  "title":  "uplifting_synth_melo_1_1784649336858",
+                                                                                                  "description":  "Uplifting synth melo sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "music-stinger"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Uplifting_synth_melo_#2-1784649320372.mp3":  {
+                                                                                                  "title":  "uplifting_synth_melo_2_1784649320372",
+                                                                                                  "description":  "Uplifting synth melo sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "music-stinger"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Uplifting_synth_melo_#3-1784649325167.mp3":  {
+                                                                                                  "title":  "uplifting_synth_melo_3_1784649325167",
+                                                                                                  "description":  "Uplifting synth melo sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "music-stinger"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Uplifting_synth_melo_#4-1784649330407.mp3":  {
+                                                                                                  "title":  "uplifting_synth_melo_4_1784649330407",
+                                                                                                  "description":  "Uplifting synth melo sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "music-stinger"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Wrestlemania_voiceov_#4-1784650222135.mp3":  {
+                                                                                                  "title":  "wrestlemania_voiceov_4_1784650222135",
+                                                                                                  "description":  "Wrestlemania voiceov sound variant.",
+                                                                                                  "appliedAt":  [
+                                                                                                                    "game-event"
+                                                                                                                ],
+                                                                                                  "volume":  100,
+                                                                                                  "speed":  1,
+                                                                                                  "loop":  0
+                                                                                              },
+    "hamster-battle-assets/hamster-battle-sounds/Young_girl\u0027s_excited_#3-1784651805256.mp3":  {
+                                                                                                       "title":  "young_girl_s_excited_3_1784651805256",
+                                                                                                       "description":  "Young girl\u0027s excited sound variant.",
+                                                                                                       "appliedAt":  [
+                                                                                                                         "game-event"
+                                                                                                                     ],
+                                                                                                       "volume":  100,
+                                                                                                       "speed":  1,
+                                                                                                       "loop":  0
+                                                                                                   },
+    "hamster-battle-assets/hamster-battle-sounds/Young_girl\u0027s_excited_#4-1784651817132.mp3":  {
+                                                                                                       "title":  "young_girl_s_excited_4_1784651817132",
+                                                                                                       "description":  "Young girl\u0027s excited sound variant.",
+                                                                                                       "appliedAt":  [
+                                                                                                                         "game-event"
+                                                                                                                     ],
+                                                                                                       "volume":  100,
+                                                                                                       "speed":  1,
+                                                                                                       "loop":  0
+                                                                                                   }
+}

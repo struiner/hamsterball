@@ -1,6 +1,8 @@
 import { ImpactEffect, ProjectileState, SplatState } from '../models/projectile.model';
+import { SpriteAtlasService } from '../services/sprite-atlas.service';
 
 export class ProjectileRenderer {
+  constructor(private readonly atlas?:SpriteAtlasService){}
   drawSplat(context: CanvasRenderingContext2D, splat: SplatState): void {
     context.save();
     context.fillStyle = 'rgba(255, 95, 160, 0.34)';
@@ -15,6 +17,13 @@ export class ProjectileRenderer {
 
   drawProjectile(context: CanvasRenderingContext2D, projectile: ProjectileState, elapsedMs: number): void {
     context.save();
+    const spriteId=`projectile.${projectile.weaponId}`;
+    if(this.atlas?.has(spriteId)){
+      const size=Math.max(24,projectile.radius*2.8);
+      this.atlas.draw(context,spriteId,projectile.x-size/2,projectile.y-size/2,{width:size,height:size});
+      if(projectile.weaponId==='crumb'&&elapsedMs>=projectile.armedAtMs){context.strokeStyle='rgba(255,232,153,.65)';context.lineWidth=2;context.beginPath();context.arc(projectile.x,projectile.y,projectile.radius+7,0,Math.PI*2);context.stroke();}
+      context.restore();return;
+    }
     if (projectile.weaponId === 'bubble') {
       context.fillStyle = 'rgba(148, 226, 255, 0.42)';
       context.strokeStyle = '#d6f7ff';
